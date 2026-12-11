@@ -1,0 +1,5 @@
+.env
+.venv/
+data/*
+!data/daily/
+__pycache__/
