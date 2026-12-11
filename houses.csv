@@ -1,0 +1,16 @@
+house_id,ruleset,ruleset_label,faction,source,confirmed
+110,pvp,PvP,alliance,umbral_market_2026-12-11,false
+113,pvp,PvP,horde,umbral_market_2026-12-11,false
+116,pvp,PvP,blackwater,umbral_market_2026-12-11,false
+111,normal,PvE,alliance,umbral_market_2026-12-11,false
+114,normal,PvE,horde,umbral_market_2026-12-11,false
+117,normal,PvE,blackwater,umbral_market_2026-12-11,false
+112,reserved,Reserved (empty),alliance,umbral_market_2026-12-11,false
+115,reserved,Reserved (empty),horde,umbral_market_2026-12-11,false
+118,reserved,Reserved (empty),blackwater,umbral_market_2026-12-11,false
+119,rp,Roleplay,alliance,umbral_market_2026-12-11,false
+120,rp,Roleplay,horde,umbral_market_2026-12-11,false
+121,rp,Roleplay,blackwater,umbral_market_2026-12-11,false
+123,rppvp,Roleplay PvP,alliance,umbral_market_2026-12-11,false
+124,rppvp,Roleplay PvP,horde,umbral_market_2026-12-11,false
+125,rppvp,Roleplay PvP,blackwater,umbral_market_2026-12-11,false
