@@ -2,4 +2,5 @@
 .venv/
 data/*
 !data/daily/
+!data/snapshots/
 __pycache__/

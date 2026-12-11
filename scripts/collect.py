@@ -1,10 +1,16 @@
 """Hourly collector: one snapshot of every WoW: Forever auction house.
 
+What the API showed (Dec 11, 2026):
+- Every ruleset returns the same 15 house ids, so houses are listed once.
+- /ruleset/{r}/auctions/{house} only holds items that don't stack (quantity 1).
+- Stackable items (potions, elixirs, food...) are at
+  /ruleset/{r}/auctions/{house}/commodities.
+
 Keeps only the items listed in basket.md and stores one summary row per
-item, auction house and snapshot. Raw snapshots are too big for git
+item, auction house, source and snapshot. Raw snapshots are too big for git
 (about 15 MB per house), so they are not kept.
 
-Output: data/daily/YYYY-MM-DD.csv (one file per UTC day, appended every hour)
+Output: data/snapshots/YYYY-MM-DD.csv (one file per UTC day, appended every hour)
 """
 
 import csv
@@ -27,7 +33,7 @@ NS = f"dynamic-forever-{REGION}"
 ROOT = Path(__file__).resolve().parent.parent
 
 FIELDS = [
-    "snapshot_utc", "region", "ruleset_id", "house_id", "house_name", "item_id",
+    "snapshot_utc", "region", "house_id", "house_name", "source", "item_id",
     "n_auctions", "total_quantity", "min_unit_price", "p25_unit_price", "median_unit_price",
 ]
 
@@ -74,16 +80,23 @@ def get(path: str, token: str, tries: int = 3) -> dict | None:
 
 
 def summarize(auctions: list[dict], basket: set[int]) -> dict[int, dict]:
-    """Unit price = buyout / quantity. Auctions without buyout are skipped."""
+    """Unit price = unit_price (commodities) or buyout / quantity (items).
+    Auctions without a price are skipped."""
     prices = defaultdict(list)
     qty = defaultdict(int)
     count = defaultdict(int)
     for a in auctions:
         item_id = a["item"]["id"]
-        if item_id not in basket or not a.get("buyout"):
+        if item_id not in basket:
             continue
         q = a.get("quantity", 1) or 1
-        prices[item_id].append(a["buyout"] / q)
+        if a.get("unit_price"):
+            unit = a["unit_price"]
+        elif a.get("buyout"):
+            unit = a["buyout"] / q
+        else:
+            continue
+        prices[item_id].append(unit)
         qty[item_id] += q
         count[item_id] += 1
 
@@ -106,23 +119,29 @@ def main() -> None:
     snapshot = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     rows = []
 
-    rulesets = get("/data/wow/ruleset/index", token) or {"rulesets": []}
-    for rs in rulesets["rulesets"]:
-        rid = rs["id"]
-        houses = get(f"/data/wow/ruleset/{rid}/auctions/", token) or {"auctions": []}
-        for h in houses["auctions"]:
-            data = get(f"/data/wow/ruleset/{rid}/auctions/{h['id']}", token)
-            if not data or not data.get("auctions"):
+    # Every ruleset lists the same houses, so one index is enough.
+    houses = get("/data/wow/ruleset/2/auctions/", token) or {"auctions": []}
+    for h in houses["auctions"]:
+        hid = h["id"]
+        for source, path in [
+            ("item", f"/data/wow/ruleset/2/auctions/{hid}"),
+            ("commodity", f"/data/wow/ruleset/2/auctions/{hid}/commodities"),
+        ]:
+            data = get(path, token)
+            auctions = (data or {}).get("auctions", [])
+            if not auctions:
                 continue
-            for item_id, stats in summarize(data["auctions"], basket).items():
+            if source == "commodity" and hid == houses["auctions"][0]["id"]:
+                print("example commodity auction:", auctions[0])
+            for item_id, stats in summarize(auctions, basket).items():
                 rows.append({
-                    "snapshot_utc": snapshot, "region": REGION, "ruleset_id": rid,
-                    "house_id": h["id"], "house_name": h.get("name", ""),
+                    "snapshot_utc": snapshot, "region": REGION, "house_id": hid,
+                    "house_name": h.get("name", ""), "source": source,
                     "item_id": item_id, **stats,
                 })
-            print(f"ruleset {rid} house {h['id']}: {len(data['auctions'])} auctions")
+            print(f"house {hid} {source}: {len(auctions)} auctions")
 
-    out = ROOT / "data" / "daily" / f"{snapshot[:10]}.csv"
+    out = ROOT / "data" / "snapshots" / f"{snapshot[:10]}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     new_file = not out.exists()
     with out.open("a", newline="", encoding="utf-8") as f:
