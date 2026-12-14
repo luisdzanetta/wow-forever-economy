@@ -20,7 +20,7 @@ import statistics
 import sys
 import time
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -113,7 +113,28 @@ def summarize(auctions: list[dict], basket: set[int]) -> dict[int, dict]:
     return out
 
 
+def recent_snapshot_exists(minutes: int = 40) -> bool:
+    """Skip collection if a snapshot timestamp is recent enough."""
+    latest = None
+    for path in (ROOT / "data" / "snapshots").glob("*.csv"):
+        with path.open("r", newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                try:
+                    stamp = datetime.fromisoformat(row["snapshot_utc"].replace("Z", "+00:00"))
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if latest is None or stamp > latest:
+                    latest = stamp
+    if latest is None:
+        return False
+    return datetime.now(timezone.utc) - latest < timedelta(minutes=minutes)
+
+
 def main() -> None:
+    if recent_snapshot_exists():
+        print("snapshot from the last 40 minutes exists; skipping")
+        return
     basket = load_basket()
     token = get_token()
     snapshot = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
