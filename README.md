@@ -24,3 +24,12 @@ Prediction (written before looking at the data): prices increase in the raid's o
 2. Copy `.env.example` to `.env` and fill in your client id and secret
 3. `pip install -r requirements.txt`
 4. `python scripts/check_api.py`
+
+## Confirm the PvE auction house
+
+To confirm the Alliance PvE house without relying only on the Umbral Market:
+
+1. Log in to WoW: Forever and select an Alliance character.
+2. Open the Normal/PvE Alliance auction house in game.
+3. Compare several visible listings with `house 111` in the Umbral Market.
+4. If they match, set `confirmed=true` for house ID `111` in `houses.csv`.
