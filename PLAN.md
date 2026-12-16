@@ -29,7 +29,7 @@ Ritmo sugerido: fases 0 a 2 nesta semana, fases 3 e 4 até o fim de dezembro, fa
 
 Garante que o Copilot conhece o projeto e que a coleta em corrente (6 coletas por execução, a próxima disparada no final) está rodando.
 
-- [ ] **0.1 Colocar o handover.** Salve o `copilot-instructions.md` em `.github/copilot-instructions.md` e faça commit e push. Teste no chat do Copilot:
+- [x] **0.1 Colocar o handover.** Salve o `copilot-instructions.md` em `.github/copilot-instructions.md` e faça commit e push. Teste no chat do Copilot:
 
     > Leia o .github/copilot-instructions.md e me resuma em 5 linhas onde o projeto está e qual é o próximo passo. Não edite nada.
 
