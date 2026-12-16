@@ -74,9 +74,10 @@ def get(path: str, token: str, tries: int = 3) -> dict | None:
             return r.json()
         if r.status_code == 404:
             return None
+        if r.status_code == 403:
+            r.raise_for_status()
         time.sleep(5 * (attempt + 1))  # 429 or 5xx: wait and retry
-    print(f"gave up on {path} (HTTP {r.status_code})", file=sys.stderr)
-    return None
+    r.raise_for_status()
 
 
 def summarize(auctions: list[dict], basket: set[int]) -> dict[int, dict]:
