@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: collect
@@ -47,3 +48,8 @@ jobs:
           git commit -m "Snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase
           git push
+
+      - name: Start next collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --ref "${GITHUB_REF_NAME}"

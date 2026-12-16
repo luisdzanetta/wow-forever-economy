@@ -35,7 +35,7 @@ Garante que o Copilot conhece o projeto e que a coleta em corrente (6 coletas po
 
     Pronto quando: o resumo cita a pergunta (antes e depois de 09/12 mais a cauda longa), a cesta e a coleta horária.
 
-- [ ] **0.2 Conferir a versão da coleta.**
+- [x] **0.2 Conferir a versão da coleta.**
 
     > Abra .github/workflows/collect.yml e scripts/collect.py e me diga: (1) se o workflow coleta 6 vezes por execução e dispara a próxima com gh workflow run; (2) se o collect.py pula quando já existe snapshot dos últimos 40 minutos. Só responda, não edite.
 
