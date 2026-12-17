@@ -63,7 +63,7 @@ Mede quantas horas a coleta pegou e quais faltaram. Esse número entra no relat�
 
 A nossa coleta começou em 11/12, dois dias depois das raides. O histórico diário da Umbral Market pode cobrir de 04/11 a 10/12. Regra fixa: onde os dados deles aparecerem, mostrar o link "Data by Umbral Market" para https://umbralmarket.com/forever.
 
-- [ ] **2.1 Explorar a API de histórico.**
+- [x] **2.1 Explorar a API de histórico.**
 
     > Crie scripts/umbral_probe.py. Ele chama https://umbralmarket.com/api/forever/v1/history/13510?region=us&house=111 testando period=7d, 30d, 60d e all, e imprime para cada um: status HTTP, número de pontos, primeira e última data, e os nomes dos campos de um ponto. Use requests com timeout. Não salve nada ainda.
 
