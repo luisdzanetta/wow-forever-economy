@@ -3,4 +3,6 @@
 data/*
 !data/daily/
 !data/snapshots/
+!data/umbral/
+!data/umbral/**
 __pycache__/
