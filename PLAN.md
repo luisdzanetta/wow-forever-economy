@@ -83,6 +83,12 @@ A nossa coleta começou em 11/12, dois dias depois das raides. O histórico diá
 
 **Decisão (22/12):** série principal = campo `med` da Umbral Market, de 19/11 em diante. Motivo: na validação contra a nossa coleta (11.971 pares), a diferença mediana foi ~0% (sem viés); usar uma fonte só evita um degrau artificial em 11/12, perto do evento analisado. A nossa coleta fica para validação e análise hora a hora. Linha de base: 02 a 08/12. O ruído se concentra em mercados rasos (casas RP e itens pouco negociados), então a Fase 3 terá um filtro de liquidez.
 
+- [ ] **2.4 Automatizar a coleta da Umbral Market.**
+
+    > Crie `.github/workflows/umbral.yml`. Rode uma vez por dia às 05:23 UTC e também por `workflow_dispatch`. Instale `requirements.txt`, execute `python scripts/fetch_umbral.py`, faça commit de `data/umbral` com a mensagem `Umbral history update`, depois execute `git pull --rebase` e `git push`. Use o concurrency group `umbral`, `permissions: contents: write` e `timeout-minutes: 40`. Use o estilo de `.github/workflows/collect.yml`.
+
+    Pronto quando: a execução diária está agendada e uma execução manual completa o commit dos arquivos acumulados.
+
 ## Fase 3: tabela de análise diária
 
 Junta as duas fontes numa tabela só, com uma linha por dia, item e casa. É a base da análise e do dashboard.

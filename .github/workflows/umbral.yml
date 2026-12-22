@@ -1,0 +1,39 @@
+name: Collect Umbral Market history
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: umbral
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect Umbral history
+        run: python scripts/fetch_umbral.py
+
+      - name: Commit data
+        run: |
+          git config user.name "auction-bot"
+          git config user.email "auction-bot@users.noreply.github.com"
+          git add data/umbral
+          git diff --cached --quiet && exit 0
+          git commit -m "Umbral history update"
+          git pull --rebase
+          git push
