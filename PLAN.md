@@ -75,11 +75,13 @@ A nossa coleta começou em 11/12, dois dias depois das raides. O histórico diá
 
     Pronto quando: o CSV existe e o script lista quantos itens e casas vieram.
 
-- [ ] **2.3 Validar contra a nossa coleta.**
+- [x] **2.3 Validar contra a nossa coleta.**
 
     > Crie scripts/validate_umbral.py. Para os dias em que existem dados nossos (data/snapshots) e da Umbral (data/umbral/history.csv), compare por item e casa o preço mediano diário nosso com o deles. Mostre a diferença percentual mediana e os 10 itens com maior diferença.
 
 **Ponto de decisão (Claude):** leve a saída do 2.1 e do 2.3. Decidimos se o histórico da Umbral serve como "antes" e qual janela usar como linha de base (proposta: 02 a 08/12, a semana anterior às raides).
+
+**Decisão (22/12):** série principal = campo `med` da Umbral Market, de 19/11 em diante. Motivo: na validação contra a nossa coleta (11.971 pares), a diferença mediana foi ~0% (sem viés); usar uma fonte só evita um degrau artificial em 11/12, perto do evento analisado. A nossa coleta fica para validação e análise hora a hora. Linha de base: 02 a 08/12. O ruído se concentra em mercados rasos (casas RP e itens pouco negociados), então a Fase 3 terá um filtro de liquidez.
 
 ## Fase 3: tabela de análise diária
 
