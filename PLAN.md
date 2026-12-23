@@ -137,6 +137,8 @@ Responde a pergunta com números e gráficos. Cada tarefa gera uma figura em `fi
 
 - [x] **4.5 Efeito do hotfix de 11/12 (diff-in-diff).** Comparar os 25 itens que tiveram o custo cortado (data/dec11_treated_items.csv) com os itens não afetados das mesmas categorias (Flask, Elixir, Potion), antes e depois de 12/12.
 
+- [x] **4.6 Efeito do hotfix das ervas (17/12) e os insumos.** (a) Quais insumos subiram depois de 18/12, com preço e quantidade. (b) Diff-in-diff: consumíveis feitos com ervas (Flask, Elixir, Potion) contra consumíveis que não usam ervas (Explosive, Oil / stone, Food), antes e depois de 18/12.
+
 **Ponto de decisão (Claude):** leve as figuras e tabelas. Interpretamos juntos e escolhemos as 2 ou 3 descobertas principais para o relatório e o dashboard. A pergunta que precisa de resposta: a sua previsão (os preços sobem com as raides) se confirmou?
 
 ## Fase 5: dashboard no BigQuery e Looker Studio
