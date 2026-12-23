@@ -135,7 +135,7 @@ Responde a pergunta com números e gráficos. Cada tarefa gera uma figura em `fi
 
     > Crie scripts/comparisons.py com três gráficos de índice ao longo do tempo: (a) Greater Fire Protection contra as outras poções de proteção; (b) frascos clássicos contra Natural Flasks; (c) frascos contra poções e elixires. Salve em figures/ com nomes claros.
 
-- [ ] **4.5 Efeito do hotfix de 11/12 (diff-in-diff).** Comparar os 25 itens que tiveram o custo cortado (data/dec11_treated_items.csv) com os itens não afetados das mesmas categorias (Flask, Elixir, Potion), antes e depois de 12/12.
+- [x] **4.5 Efeito do hotfix de 11/12 (diff-in-diff).** Comparar os 25 itens que tiveram o custo cortado (data/dec11_treated_items.csv) com os itens não afetados das mesmas categorias (Flask, Elixir, Potion), antes e depois de 12/12.
 
 **Ponto de decisão (Claude):** leve as figuras e tabelas. Interpretamos juntos e escolhemos as 2 ou 3 descobertas principais para o relatório e o dashboard. A pergunta que precisa de resposta: a sua previsão (os preços sobem com as raides) se confirmou?
 
