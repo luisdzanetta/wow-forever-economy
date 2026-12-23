@@ -93,6 +93,12 @@ A nossa coleta começou em 11/12, dois dias depois das raides. O histórico diá
 
 Junta as duas fontes numa tabela só, com uma linha por dia, item e casa. É a base da análise e do dashboard.
 
+- [x] **3.0 Perfil de liquidez.**
+
+    > Crie `scripts/liquidity_profile.py`, só com a biblioteca padrão. Use `data/umbral/daily.csv` e a linha de base de 02 a 08/12/2026. Para cada par house_id + item_id, calcule quantos dias-base têm dado e a mediana de qty nesses dias. Mostre cobertura por quantidade de dias, percentis da mediana de qty e os pares que restam em quatro filtros de liquidez. Para o filtro dias >= 6 e qty >= 10, conte os itens distintos restantes por categoria do basket.md. Não salve arquivos.
+
+    Pronto quando: a saída mostra os percentis e os tamanhos dos filtros antes da decisão de quais casas e itens entram na Fase 3.
+
 **Ponto de decisão antes de começar (Claude):** definir três coisas, que mudam o resultado:
 
 1. Métrica de preço do dia: mediana por anúncio, percentil 25 ou mediana ponderada por quantidade.
