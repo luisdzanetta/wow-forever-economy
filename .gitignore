@@ -1,6 +1,8 @@
 .env
 .venv/
 data/*
+!data/events.csv
+!data/dec11_treated_items.csv
 !data/daily/
 !data/snapshots/
 !data/umbral/

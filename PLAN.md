@@ -111,7 +111,7 @@ Junta as duas fontes numa tabela só, com uma linha por dia, item e casa. É a b
 
     Pronto quando: o arquivo existe, não tem linhas duplicadas por dia, item e casa, e um item conhecido (Flask of the Titans, casa 111) tem uma série contínua.
 
-- [ ] **3.2 Checar a tabela.**
+- [x] **3.2 Checar a tabela.** (checagem feita na saída de `scripts/build_daily.py`)
 
     > Crie scripts/check_daily.py que mostre: número de linhas, intervalo de datas, quantos itens por categoria, e dias com item faltando por categoria.
 
@@ -119,9 +119,9 @@ Junta as duas fontes numa tabela só, com uma linha por dia, item e casa. É a b
 
 Responde a pergunta com números e gráficos. Cada tarefa gera uma figura em `figures/`. A interpretação é feita no Claude, não no Copilot.
 
-- [ ] **4.1 Índice de preços da cesta.**
+- [x] **4.1 Índice de preços da cesta.**
 
-    > Crie scripts/price_index.py. A partir de data/processed/daily_prices.csv, calcule para cada item o preço diário dividido pela média da linha de base [colar a janela decidida, ex. 02 a 08/12], vezes 100. Depois faça a mediana desses índices por categoria e por dia. Salve data/processed/index_by_category.csv e um gráfico de linhas (matplotlib) em figures/index_by_category.png, com uma linha por categoria e uma linha vertical em 09/12.
+    > Use apenas linhas com `liquid = true` de `data/processed/daily_prices.csv`. Para cada par casa-item, calcule o índice diário usando a média de preço de 02 a 08/12/2026 como linha de base; agregue pela mediana diária de cada categoria, agrupando Alcohol, Chili, Scroll e Rune / regen como Other. Salve `data/processed/index_by_category.csv` com date, category, index e n_pairs, e o gráfico `figures/index_by_category.png`. Repita com as casas 110, 111, 113 e 114 para `index_by_category_big4.csv` e `figures/index_by_category_big4.png`.
 
 - [ ] **4.2 Antes e depois.**
 
@@ -134,6 +134,8 @@ Responde a pergunta com números e gráficos. Cada tarefa gera uma figura em `fi
 - [ ] **4.4 Comparações entre itens.**
 
     > Crie scripts/comparisons.py com três gráficos de índice ao longo do tempo: (a) Greater Fire Protection contra as outras poções de proteção; (b) frascos clássicos contra Natural Flasks; (c) frascos contra poções e elixires. Salve em figures/ com nomes claros.
+
+- [ ] **4.5 Efeito do hotfix de 11/12 (diff-in-diff).** Comparar os 25 itens que tiveram o custo cortado (data/dec11_treated_items.csv) com os itens não afetados das mesmas categorias (Flask, Elixir, Potion), antes e depois de 12/12.
 
 **Ponto de decisão (Claude):** leve as figuras e tabelas. Interpretamos juntos e escolhemos as 2 ou 3 descobertas principais para o relatório e o dashboard. A pergunta que precisa de resposta: a sua previsão (os preços sobem com as raides) se confirmou?
 

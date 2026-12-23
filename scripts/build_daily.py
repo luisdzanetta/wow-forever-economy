@@ -237,33 +237,66 @@ def print_summary(umbral_rows, profiles):
     print(f"Liquid pairs: {liquid_pairs}")
 
     item_dimensions = load_item_dimensions()
-    items_without_baseline = {}
+    items = {}
     for (house_id, item_id), profile in profiles.items():
-        if profile["has_baseline"]:
-            continue
         item_id_int = int(item_id)
-        first_seen = profile["first_seen"]
-        if (
-            item_id_int not in items_without_baseline
-            or first_seen < items_without_baseline[item_id_int]["first_seen"]
-        ):
-            dimensions = item_dimensions.get(
-                item_id_int,
-                {"item_name": ""},
-            )
-            items_without_baseline[item_id_int] = {
-                "item_name": dimensions["item_name"],
-                "first_seen": first_seen,
-            }
+        item = items.setdefault(
+            item_id_int,
+            {
+                "houses": set(),
+                "houses_with_baseline": 0,
+                "first_seen_any": profile["first_seen"],
+                "has_pair_without_baseline": False,
+            },
+        )
+        item["houses"].add(house_id)
+        if profile["has_baseline"]:
+            item["houses_with_baseline"] += 1
+        else:
+            item["has_pair_without_baseline"] = True
+        item["first_seen_any"] = min(
+            item["first_seen_any"],
+            profile["first_seen"],
+        )
 
-    print("Items with has_baseline=false:")
-    print(f"{'item_id':>8} {'item_name':<35} {'first_seen':<10}")
-    for item_id in sorted(items_without_baseline):
-        item = items_without_baseline[item_id]
+    items_without_baseline = []
+    for item_id, item in items.items():
+        if not item["has_pair_without_baseline"]:
+            continue
+        if item["first_seen_any"] >= "2026-12-09":
+            item_class = "new_after_raids"
+        elif item["houses_with_baseline"] > 0:
+            item_class = "partial"
+        else:
+            item_class = "intermittent"
+        dimensions = item_dimensions.get(item_id, {"item_name": ""})
+        items_without_baseline.append(
+            {
+                "item_id": item_id,
+                "item_name": dimensions["item_name"],
+                "houses_total": len(item["houses"]),
+                "houses_with_baseline": item["houses_with_baseline"],
+                "first_seen_any": item["first_seen_any"],
+                "class": item_class,
+            }
+        )
+
+    items_without_baseline.sort(
+        key=lambda item: (item["class"], item["first_seen_any"])
+    )
+    print("Items with at least one pair without baseline:")
+    print(
+        f"{'item_id':>8} {'item_name':<35} {'houses_total':>12} "
+        f"{'houses_with_baseline':>20} {'first_seen_any':<14} {'class':<16}"
+    )
+    for item in items_without_baseline:
         print(
-            f"{item_id:>8} "
+            f"{item['item_id']:>8} "
             f"{item['item_name']:<35} "
-            f"{item['first_seen']:<10}"
+            f"{item['houses_total']:>12} "
+            f"{item['houses_with_baseline']:>20} "
+            f"{item['first_seen_any']:<14} "
+            f"{item['class']:<16}"
         )
 
 

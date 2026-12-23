@@ -1,0 +1,26 @@
+item_id,item_name,reagent_change,duration_change
+13510,Flask of the Titans,30 Gromsblood + 10 Stonescale Oil -> 20 + 6,
+13511,Flask of Distilled Wisdom,30 Dreamfoil + 10 Icecap -> 20 + 6,
+13512,Flask of Supreme Power,30 Dreamfoil + 10 Mountain Silversage -> 20 + 6,
+13513,Flask of Chromatic Resistance,30 Icecap + 10 Mountain Silversage -> 20 + 6,
+250341,Greater Mageblood Elixir,3 Blindweed + 2 Arthas' Tears -> 2 + 1,
+250329,Elixir of the Phalanx,4 Sungrass -> 2,
+250350,Elixir of Ferocity,3 Gromsblood -> 2,30 min -> 1 h
+250328,Elixir of Cunning,2 Gromsblood -> 1,30 min -> 1 h
+250351,Elixir of the Grizzly,3 Gromsblood -> 2,30 min -> 1 h
+250348,Elixir of the Whale,3 Dreamfoil -> 2,30 min -> 1 h
+250338,Elixir of Sages,4 Dreamfoil + Imbued Vial -> 3 + Crystal Vial,30 min -> 1 h
+250337,Elixir of the Owl,4 Dreamfoil + Imbued Vial -> 3 + Crystal Vial,30 min -> 1 h
+9264,Elixir of Shadow Power,3 Ghost Mushroom -> 2,
+13454,Greater Arcane Elixir,3 Dreamfoil -> 2,
+250343,Elixir of Nature Power,4 Golden Sansam + 2 Sungrass -> 3 + 1,
+250336,Elixir of Wicked Regeneration,2 Dreamfoil -> 1,
+250347,Elixir of Greater Spirit,3 Arthas' Tears -> 2,
+250333,Greater Cleric's Elixir,3 Arthas' Tears -> 2,
+250335,Elixir of Greater Fortitude,4 Sungrass -> 3,
+246948,Distilled Firewater,2 Gromsblood -> 1,20 min -> 30 min
+13444,Major Mana Potion,3 Dreamfoil + 2 Icecap -> 2 + 1,
+13442,Mighty Rage Potion,3 Gromsblood -> 2,
+250949,Major Mender's Potion,3 Dreamfoil + Imbued Vial -> 2 + Crystal Vial,
+250943,Major Frenzy Potion,3 Plaguebloom + Imbued Vial -> 2 + Crystal Vial,
+250937,Major Spellblasting Potion,Imbued Vial -> Crystal Vial,
