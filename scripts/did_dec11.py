@@ -31,15 +31,22 @@ TREATED = "Treated"
 CONTROL = "Control"
 
 
-def load_treated_item_ids():
+def load_treated_items():
     with TREATED_PATH.open("r", newline="", encoding="utf-8") as file:
         reader = csv.DictReader(file)
-        if "item_id" not in (reader.fieldnames or ()):
-            raise ValueError(f"{TREATED_PATH} is missing the item_id column")
-        return {int(row["item_id"]) for row in reader}
+        required = {"item_id", "duration_change"}
+        missing = required - set(reader.fieldnames or ())
+        if missing:
+            raise ValueError(
+                f"{TREATED_PATH} is missing columns: {', '.join(sorted(missing))}"
+            )
+        return {
+            int(row["item_id"]): bool(row["duration_change"].strip())
+            for row in reader
+        }
 
 
-def load_daily_rows(treated_item_ids):
+def load_daily_rows(treated_items):
     rows = []
     seen_daily_pairs = set()
     with INPUT_PATH.open("r", newline="", encoding="utf-8") as file:
@@ -87,8 +94,9 @@ def load_daily_rows(treated_item_ids):
                     "item_id": item_id,
                     "category": row["category"],
                     "group": (
-                        TREATED if item_id in treated_item_ids else CONTROL
+                        TREATED if item_id in treated_items else CONTROL
                     ),
+                    "duration_change": treated_items.get(item_id, False),
                     "price_gold": price,
                 }
             )
@@ -125,6 +133,7 @@ def build_pair_cohort(rows):
         cohort[pair] = {
             "group": group,
             "item_id": pair[1],
+            "duration_change": observations[0]["duration_change"],
             "delta_log": after_log_mean - before_log_mean,
             "baseline_price": statistics.mean(before_prices),
         }
@@ -173,7 +182,78 @@ def bootstrap_diff_in_diff(treated_deltas, control_deltas):
     return estimate, confidence_interval
 
 
-def print_summary(cohort, excluded, estimate, confidence_interval):
+def bootstrap_diff_in_diff_by_item(treated_records, control_records):
+    if not treated_records or not control_records:
+        raise ValueError("Both treated and control groups need eligible items")
+
+    treated_by_item = defaultdict(list)
+    control_by_item = defaultdict(list)
+    for record in treated_records:
+        treated_by_item[record["item_id"]].append(record["delta_log"])
+    for record in control_records:
+        control_by_item[record["item_id"]].append(record["delta_log"])
+
+    estimate = (
+        statistics.mean(record["delta_log"] for record in treated_records)
+        - statistics.mean(record["delta_log"] for record in control_records)
+    )
+    randomizer = random.Random(BOOTSTRAP_SEED)
+    treated_item_ids = list(treated_by_item)
+    control_item_ids = list(control_by_item)
+    bootstrap_estimates = []
+    for _ in range(BOOTSTRAP_REPLICATES):
+        treated_sample = [
+            delta
+            for item_id in (
+                randomizer.choice(treated_item_ids)
+                for _ in range(len(treated_item_ids))
+            )
+            for delta in treated_by_item[item_id]
+        ]
+        control_sample = [
+            delta
+            for item_id in (
+                randomizer.choice(control_item_ids)
+                for _ in range(len(control_item_ids))
+            )
+            for delta in control_by_item[item_id]
+        ]
+        bootstrap_estimates.append(
+            statistics.mean(treated_sample) - statistics.mean(control_sample)
+        )
+
+    confidence_interval = (
+        percentile(bootstrap_estimates, 0.025),
+        percentile(bootstrap_estimates, 0.975),
+    )
+    return estimate, confidence_interval
+
+
+def as_percent_interval(confidence_interval):
+    lower, upper = confidence_interval
+    return math.expm1(lower) * 100, math.expm1(upper) * 100
+
+
+def summarize_subgroup(treated_records, control_records):
+    estimate = (
+        statistics.mean(record["delta_log"] for record in treated_records)
+        - statistics.mean(record["delta_log"] for record in control_records)
+    )
+    _, confidence_interval = bootstrap_diff_in_diff_by_item(
+        treated_records,
+        control_records,
+    )
+    return estimate, confidence_interval
+
+
+def print_summary(
+    cohort,
+    excluded,
+    estimate,
+    pair_interval,
+    item_interval,
+    subgroup_results,
+):
     groups = {
         TREATED: [
             value for value in cohort.values() if value["group"] == TREATED
@@ -189,6 +269,10 @@ def print_summary(cohort, excluded, estimate, confidence_interval):
         f"Bootstrap: {BOOTSTRAP_REPLICATES} pair-level resamples; "
         f"seed={BOOTSTRAP_SEED}"
     )
+    print(
+        f"Item bootstrap: {BOOTSTRAP_REPLICATES} item-level resamples "
+        f"(all pairs per sampled item); seed={BOOTSTRAP_SEED}"
+    )
     print(f"{'group':<10} {'n_pairs':>8} {'n_items':>8} {'mean_delta_log':>16}")
     for group, values in groups.items():
         mean_delta = statistics.mean(value["delta_log"] for value in values)
@@ -200,16 +284,46 @@ def print_summary(cohort, excluded, estimate, confidence_interval):
         if excluded[group]:
             print(f"  Excluded pairs without both windows: {excluded[group]}")
 
-    lower, upper = confidence_interval
     percent_effect = math.expm1(estimate) * 100
-    percent_interval = (math.expm1(lower) * 100, math.expm1(upper) * 100)
     print(f"Diff-in-diff (log points): {estimate:.6f}")
-    print(f"95% bootstrap CI (log points): [{lower:.6f}, {upper:.6f}]")
     print(f"exp(DiD) - 1: {percent_effect:.2f}%")
+    print("95% bootstrap confidence intervals:")
     print(
-        "95% bootstrap CI (percent): "
-        f"[{percent_interval[0]:.2f}%, {percent_interval[1]:.2f}%]"
+        f"{'unit':<8} {'log points':<27} {'percent':<27}"
     )
+    for unit, confidence_interval in (
+        ("Pair", pair_interval),
+        ("Item", item_interval),
+    ):
+        lower, upper = confidence_interval
+        percent_interval = as_percent_interval(confidence_interval)
+        print(
+            f"{unit:<8} [{lower:.6f}, {upper:.6f}]"
+            f"{'':<5}[{percent_interval[0]:.2f}%, "
+            f"{percent_interval[1]:.2f}%]"
+        )
+
+    print("Duration-change treated subgroups vs. full control:")
+    print(
+        f"{'subgroup':<23} {'items':>7} {'pairs':>7} "
+        f"{'control_items':>14} {'control_pairs':>14} "
+        f"{'DiD_log':>10} {'DiD_%':>9} {'95% item CI_%':>24}"
+    )
+    control_values = groups[CONTROL]
+    control_records = [
+        value for value in control_values
+    ]
+    for label, treated_records, subgroup_estimate, confidence_interval in subgroup_results:
+        percent_interval = as_percent_interval(confidence_interval)
+        n_items = len({value["item_id"] for value in treated_records})
+        mean_effect_percent = math.expm1(subgroup_estimate) * 100
+        print(
+            f"{label:<23} {n_items:>7} {len(treated_records):>7} "
+            f"{len({value['item_id'] for value in control_records}):>14} "
+            f"{len(control_records):>14} "
+            f"{subgroup_estimate:>10.6f} {mean_effect_percent:>8.2f}% "
+            f"[{percent_interval[0]:.2f}%, {percent_interval[1]:.2f}%]"
+        )
 
 
 def save_chart(rows, cohort):
@@ -274,24 +388,59 @@ def save_chart(rows, cohort):
 
 
 def main():
-    treated_item_ids = load_treated_item_ids()
-    rows = load_daily_rows(treated_item_ids)
+    treated_items = load_treated_items()
+    rows = load_daily_rows(treated_items)
     cohort, excluded = build_pair_cohort(rows)
-    treated_deltas = [
-        value["delta_log"]
+    treated_records = [
+        value
         for value in cohort.values()
         if value["group"] == TREATED
     ]
-    control_deltas = [
-        value["delta_log"]
+    control_records = [
+        value
         for value in cohort.values()
         if value["group"] == CONTROL
     ]
-    estimate, confidence_interval = bootstrap_diff_in_diff(
-        treated_deltas,
-        control_deltas,
+    treated_deltas = [value["delta_log"] for value in treated_records]
+    control_deltas = [value["delta_log"] for value in control_records]
+    estimate, pair_interval = bootstrap_diff_in_diff(
+        treated_deltas, control_deltas
     )
-    print_summary(cohort, excluded, estimate, confidence_interval)
+    _, item_interval = bootstrap_diff_in_diff_by_item(
+        treated_records, control_records
+    )
+
+    subgroup_results = []
+    for label, duration_changed in (
+        ("Duration change", True),
+        ("No duration change", False),
+    ):
+        subgroup_records = [
+            value
+            for value in treated_records
+            if value["duration_change"] == duration_changed
+        ]
+        subgroup_estimate, subgroup_interval = summarize_subgroup(
+            subgroup_records,
+            control_records,
+        )
+        subgroup_results.append(
+            (
+                label,
+                subgroup_records,
+                subgroup_estimate,
+                subgroup_interval,
+            )
+        )
+
+    print_summary(
+        cohort,
+        excluded,
+        estimate,
+        pair_interval,
+        item_interval,
+        subgroup_results,
+    )
     save_chart(rows, cohort)
 
 
