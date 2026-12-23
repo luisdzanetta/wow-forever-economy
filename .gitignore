@@ -5,4 +5,6 @@ data/*
 !data/snapshots/
 !data/umbral/
 !data/umbral/**
+!data/processed/
+!data/processed/**
 __pycache__/

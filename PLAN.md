@@ -105,7 +105,7 @@ Junta as duas fontes numa tabela só, com uma linha por dia, item e casa. É a b
 2. Quais casas entram: só PvE (111, 114, 117), todas, ou as quatro grandes (PvP e PvE).
 3. Regra para dias com poucos snapshots ou item sem anúncio.
 
-- [ ] **3.1 Montar a tabela.** (adapte o pedido com as decisões acima)
+- [x] **3.1 Montar a tabela.** (adapte o pedido com as decisões acima)
 
     > Crie scripts/build_daily.py. Ele lê data/snapshots/*.csv e data/umbral/history.csv e gera data/processed/daily_prices.csv com: date, house_id, ruleset, faction, item_id, item_name, category, group, tag, source (ours ou umbral), price_gold, quantity, n_snapshots. Regras: [colar aqui as decisões]. Pegue nome, categoria, grupo e tag do basket.md e ruleset e facção do houses.csv. Preço em ouro (cobre dividido por 10.000). Nos dias com as duas fontes, use a nossa. Libere data/processed/ no .gitignore.
 
