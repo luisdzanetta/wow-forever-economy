@@ -67,10 +67,10 @@ Source: Umbral Market `/houses`, which marks it `confirmed: false`. To do: Luis 
 | `houses.csv` | Dimension table: house_id → ruleset, faction. |
 | `scripts/collect.py` | Hourly collector. Skips if a snapshot from the last 40 minutes exists. Writes `data/snapshots/YYYY-MM-DD.csv`. |
 | `scripts/quick_look.py` | Snapshots per day and median daily price of 8 items. |
-| `scripts/investigate.py` | API exploration (rulesets, houses, commodities). |
-| `scripts/check_*.py`, `item_names.py`, `list_realms.py`, `save_snapshot.py` | Early exploration scripts, kept as history. |
+| `scripts/exploration/investigate.py` | API exploration (rulesets, houses, commodities). |
+| `scripts/exploration/check_*.py`, `scripts/exploration/item_names.py`, `scripts/exploration/list_realms.py`, `scripts/exploration/save_snapshot.py` | Early exploration scripts, kept as history. |
 | `.github/workflows/collect.yml` | Self-chaining collector (see below). |
-| `.github/workflows/investigate.yml` | Runs `investigate.py` on GitHub (useful when a network blocks battle.net). |
+| `.github/workflows/investigate.yml` | Runs `scripts/exploration/investigate.py` on GitHub (useful when a network blocks battle.net). |
 | `data/snapshots/` | Collected data (v2). |
 | `data/daily/` | First version of the data (Dec 11): duplicated 4 times by ruleset and missing commodities. Keep as a record, don't analyze. |
 
@@ -102,6 +102,7 @@ One row per snapshot × house × source × item (basket items only).
 - Main series: Umbral Market `med`, Nov 19 onward (validated vs. our hourly data: 11,971 pairs, median diff ~0%). Our collector is for validation and hourly detail.
 - Baseline: Dec 2–8. Liquidity filter: pair listed on >= 6 of 7 baseline days with median qty >= 10 (1,144 of 1,496 pairs).
 - Findings: prices rose 2–3 days before raids opened (Dec 9, 23:00 UTC) and peaked Dec 10; Dec 11 hotfix (reagent cuts) = -17% for 25 affected items vs. control (item CI -24% to -9%); Dec 17 herb hotfix = -29% herb-based vs. non-herb consumables (CI -35% to -23%); 6 items first listed only after the raids (4 Natural Flasks, Elemental Sharpening Stone, Elixir of Frost Power).
+- Full write-up: REPORT.md.
 - Events and sources: data/events.csv. Treated items: data/dec11_treated_items.csv.
 
 ## Next steps

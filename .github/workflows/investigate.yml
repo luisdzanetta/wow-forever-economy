@@ -18,4 +18,4 @@ jobs:
           BNET_CLIENT_ID: ${{ secrets.BNET_CLIENT_ID }}
           BNET_CLIENT_SECRET: ${{ secrets.BNET_CLIENT_SECRET }}
           BNET_REGION: us
-        run: python scripts/investigate.py
+        run: python scripts/exploration/investigate.py

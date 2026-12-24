@@ -43434,6 +43434,7 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,116,pvp,blackwater,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.6238,1.5877,125,false,true,2026-11-20
 2026-12-23,116,pvp,blackwater,250943,Major Frenzy Potion,Potion,Attack power,raid,1.3799,1.1998,91,false,true,2026-11-19
 2026-12-23,116,pvp,blackwater,250949,Major Mender's Potion,Potion,Healing power,raid,2.1411,1.7576,123,false,true,2026-12-04
+2026-12-23,116,pvp,blackwater,250950,Potion of Venomous Blood,Potion,AoE damage,raid,1.5099,1.5099,4,false,true,2026-11-24
 2026-12-23,116,pvp,blackwater,250951,Caustic Smog Potion,Potion,AoE damage,raid,1.1945,1.1922,12,false,false,2026-11-22
 2026-12-23,116,pvp,blackwater,250953,Dragonfire Potion,Potion,AoE damage,raid,0.8038,0.8038,6,true,true,2026-11-20
 2026-12-23,116,pvp,blackwater,250954,Potion of Elemental Purging,Potion,Creature,raid,1.8989,1.8972,16,false,false,2026-11-21
@@ -43633,6 +43634,7 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,119,rp,alliance,18045,Tender Wolf Steak,Food,Agility,both,0.1182,0.0999,174,true,true,2026-11-19
 2026-12-23,119,rp,alliance,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.4861,2.22,4,true,true,2026-11-20
 2026-12-23,119,rp,alliance,18256,Imbued Vial,Input,Natural flasks,raid,0.5612,0.5,11,true,true,2026-11-19
+2026-12-23,119,rp,alliance,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,6.5,6.5,16,false,false,2026-12-23
 2026-12-23,119,rp,alliance,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.1814,0.1516,44,true,true,2026-11-19
 2026-12-23,119,rp,alliance,18641,Dense Dynamite,Explosive,-,raid,0.2177,0.0986,46,true,true,2026-11-22
 2026-12-23,119,rp,alliance,20452,Smoked Desert Dumplings,Food,Strength,raid,0.3315,0.32,192,true,true,2026-11-19
@@ -43831,6 +43833,7 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,121,rp,blackwater,5633,Great Rage Potion,Potion,Rage,both,0.05,0.05,10,true,true,2026-11-22
 2026-12-23,121,rp,blackwater,5634,Free Action Potion,Potion,Utility,both,0.99,0.99,77,false,true,2026-11-19
 2026-12-23,121,rp,blackwater,6373,Elixir of Fire Power,Elixir,Fire,both,0.0068,0.0068,15,true,true,2026-11-19
+2026-12-23,121,rp,blackwater,9036,Magic Resistance Potion,Potion,Protection,both,1.66,1.66,5,false,true,2026-11-22
 2026-12-23,121,rp,blackwater,9144,Wildvine Potion,Potion,Health and mana,both,0.2,0.2,4,false,true,2026-11-19
 2026-12-23,121,rp,blackwater,9187,Elixir of Greater Agility,Elixir,Agility,both,0.8,0.12,16,false,true,2026-11-19
 2026-12-23,121,rp,blackwater,9224,Potion of Demon Slaying,Potion,Creature,raid,0.65,0.65,1,false,false,2026-11-30
@@ -43843,6 +43846,7 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,121,rp,blackwater,13445,Elixir of Greater Defense,Elixir,Armor,both,0.1,0.1,10,false,true,2026-11-20
 2026-12-23,121,rp,blackwater,13446,Major Healing Potion,Potion,Healing,raid,0.5406,0.3999,84,false,true,2026-11-19
 2026-12-23,121,rp,blackwater,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,1.49,1.49,15,false,false,2026-11-26
+2026-12-23,121,rp,blackwater,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.8937,0.3,28,false,false,2026-12-10
 2026-12-23,121,rp,blackwater,13459,Greater Shadow Protection Potion,Potion,Protection,raid,1.99,1.99,3,false,true,2026-12-03
 2026-12-23,121,rp,blackwater,13511,Flask of Distilled Wisdom,Flask,-,raid,26,26,8,false,false,2026-12-18
 2026-12-23,121,rp,blackwater,13928,Grilled Squid,Food,Crit,raid,0.045,0.045,20,false,false,2026-12-11
@@ -43851,19 +43855,28 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,121,rp,blackwater,18045,Tender Wolf Steak,Food,Agility,both,0.0519,0.0519,5,true,true,2026-11-20
 2026-12-23,121,rp,blackwater,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2,2,1,false,true,2026-11-30
 2026-12-23,121,rp,blackwater,18256,Imbued Vial,Input,Natural flasks,raid,0.5485,0.5485,20,false,false,2026-11-21
+2026-12-23,121,rp,blackwater,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,2.9999,2.9999,80,false,false,2026-12-14
 2026-12-23,121,rp,blackwater,20520,Dark Rune,Rune / regen,Mana,raid,4,4,18,false,true,2026-11-23
+2026-12-23,121,rp,blackwater,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,1,1,3,false,true,2026-11-27
+2026-12-23,121,rp,blackwater,20750,Wizard Oil,Oil / stone,Spell power,both,0.73,0.73,1,false,true,2026-12-02
 2026-12-23,121,rp,blackwater,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.076,0.01,6,true,true,2026-11-19
 2026-12-23,121,rp,blackwater,241650,Major Discolored Healing Potion,Potion,Healing,raid,1.6999,1.6999,17,false,true,2026-11-19
 2026-12-23,121,rp,blackwater,246948,Distilled Firewater,Elixir,Attack power,raid,2.04,2.04,9,false,false,2026-12-23
 2026-12-23,121,rp,blackwater,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.3,0.3,5,false,true,2026-12-05
+2026-12-23,121,rp,blackwater,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.01,0.01,52,true,true,2026-11-20
 2026-12-23,121,rp,blackwater,248821,Demonsage,Input,"Accuracy, Aggression",raid,4.1169,4.04,7,false,true,2026-11-24
 2026-12-23,121,rp,blackwater,248822,Death Lotus,Input,Natural flasks,raid,3.23,3.23,1,false,false,2026-12-12
 2026-12-23,121,rp,blackwater,249875,Spicy Smoothie,Food,Spirit,both,0.25,0.25,6,false,false,2026-12-23
 2026-12-23,121,rp,blackwater,250070,Bear Bruscitti,Food,Strength,raid,0.4597,0.4597,18,false,false,2026-12-11
 2026-12-23,121,rp,blackwater,250329,Elixir of the Phalanx,Elixir,Max health,raid,1.6733,1.5,5,false,false,2026-12-14
 2026-12-23,121,rp,blackwater,250333,Greater Cleric's Elixir,Elixir,Healing,raid,1,1,2,false,false,2026-12-16
+2026-12-23,121,rp,blackwater,250337,Elixir of the Owl,Elixir,Crit,raid,2.22,2.22,7,false,false,2026-12-21
+2026-12-23,121,rp,blackwater,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.2,0.2,12,false,true,2026-11-19
+2026-12-23,121,rp,blackwater,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,2.25,2.25,8,false,false,2026-12-21
+2026-12-23,121,rp,blackwater,250348,Elixir of the Whale,Elixir,Crit,raid,3,2.5,12,false,false,2026-12-23
 2026-12-23,121,rp,blackwater,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.65,1.65,3,false,false,2026-12-23
 2026-12-23,121,rp,blackwater,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.99,1.99,5,false,false,2026-12-14
+2026-12-23,121,rp,blackwater,250943,Major Frenzy Potion,Potion,Attack power,raid,2.22,2.22,10,false,false,2026-12-13
 2026-12-23,121,rp,blackwater,250955,Potion of Beast Slaying,Potion,Creature,raid,0.01,0.01,2,false,true,2026-11-21
 2026-12-23,123,rppvp,alliance,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0094,0.0044,102,true,true,2026-11-19
 2026-12-23,123,rppvp,alliance,2459,Swiftness Potion,Potion,Utility,both,0.0926,0.067,635,true,true,2026-11-19
@@ -44115,6 +44128,7 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,124,rppvp,horde,250954,Potion of Elemental Purging,Potion,Creature,raid,1.2113,1.2048,111,false,true,2026-11-27
 2026-12-23,124,rppvp,horde,250955,Potion of Beast Slaying,Potion,Creature,raid,0.1912,0.1599,499,true,true,2026-11-19
 2026-12-23,124,rppvp,horde,260814,SAF-T Clever Dynamite,Explosive,-,raid,2.0769,2,22,true,true,2026-12-03
+2026-12-23,124,rppvp,horde,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,3.6666,2,20,true,true,2026-11-28
 2026-12-23,124,rppvp,horde,274273,Flask of Natural Accuracy,Flask,-,raid,37.2307,36.9999,13,false,false,2026-12-15
 2026-12-23,124,rppvp,horde,274274,Flask of Natural Aggression,Flask,-,raid,41.65,39.5975,45,false,false,2026-12-11
 2026-12-23,124,rppvp,horde,274275,Flask of Natural Precision,Flask,-,raid,36.7584,36.75,4,false,false,2026-12-12
@@ -44133,6 +44147,7 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,125,rppvp,blackwater,9172,Invisibility Potion,Potion,Utility,both,0.4298,0.4298,4,false,true,2026-11-22
 2026-12-23,125,rppvp,blackwater,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.8792,0.75,59,false,true,2026-11-19
 2026-12-23,125,rppvp,blackwater,9187,Elixir of Greater Agility,Elixir,Agility,both,0.408,0.39,26,false,true,2026-11-19
+2026-12-23,125,rppvp,blackwater,9264,Elixir of Shadow Power,Elixir,Shadow,raid,1.6474,1.6474,20,false,true,2026-11-23
 2026-12-23,125,rppvp,blackwater,12190,Dreamless Sleep Potion,Potion,Health and mana,both,1,1,8,false,true,2026-11-21
 2026-12-23,125,rppvp,blackwater,12217,Dragonbreath Chili,Chili,-,raid,1,1,7,false,true,2026-11-19
 2026-12-23,125,rppvp,blackwater,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.3736,0.29,32,false,true,2026-11-19
@@ -44141,13 +44156,16 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,125,rppvp,blackwater,13445,Elixir of Greater Defense,Elixir,Armor,both,0.4,0.2,3,false,true,2026-11-27
 2026-12-23,125,rppvp,blackwater,13446,Major Healing Potion,Potion,Healing,raid,0.7771,0.74,85,false,true,2026-11-19
 2026-12-23,125,rppvp,blackwater,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,3.4132,3,8,false,true,2026-11-22
+2026-12-23,125,rppvp,blackwater,13510,Flask of the Titans,Flask,-,raid,15,15,18,false,false,2026-12-13
 2026-12-23,125,rppvp,blackwater,13511,Flask of Distilled Wisdom,Flask,-,raid,32.26,30.76,1,false,false,2026-12-21
 2026-12-23,125,rppvp,blackwater,13512,Flask of Supreme Power,Flask,-,raid,16.5,16.5,2,false,false,2026-11-30
 2026-12-23,125,rppvp,blackwater,13931,Nightfin Soup,Food,Spell power,raid,0.25,0.25,20,false,true,2026-11-19
 2026-12-23,125,rppvp,blackwater,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.4201,0.4064,44,false,true,2026-11-19
+2026-12-23,125,rppvp,blackwater,17222,Spider Sausage,Food,Stamina,both,0.21,0.21,8,false,true,2026-11-19
 2026-12-23,125,rppvp,blackwater,17708,Elixir of Frost Power,Elixir,Frost,raid,1.01,1.01,2,false,false,2026-12-20
 2026-12-23,125,rppvp,blackwater,18045,Tender Wolf Steak,Food,Agility,both,0.225,0.225,69,true,true,2026-11-22
 2026-12-23,125,rppvp,blackwater,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.99,2.99,2,false,true,2026-12-04
+2026-12-23,125,rppvp,blackwater,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.1833,0.18,26,false,true,2026-11-24
 2026-12-23,125,rppvp,blackwater,20520,Dark Rune,Rune / regen,Mana,raid,3.0215,3.02,15,false,true,2026-11-24
 2026-12-23,125,rppvp,blackwater,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.9599,0.9598,27,false,true,2026-11-25
 2026-12-23,125,rppvp,blackwater,20750,Wizard Oil,Oil / stone,Spell power,both,3.7615,3.3,20,false,true,2026-11-28
@@ -44158,10 +44176,1387 @@ date,house_id,ruleset,faction,item_id,item_name,category,group,tag,price_gold,mi
 2026-12-23,125,rppvp,blackwater,249876,Wicked Smoothie,Food,Spirit,raid,2.01,2.01,1,false,false,2026-12-14
 2026-12-23,125,rppvp,blackwater,250065,Savory Stag Sliders,Food,Strength,both,0.2,0.2,1,false,true,2026-11-20
 2026-12-23,125,rppvp,blackwater,250069,Flank au Poivre,Food,Agility,raid,0.69,0.69,20,false,true,2026-12-06
+2026-12-23,125,rppvp,blackwater,250329,Elixir of the Phalanx,Elixir,Max health,raid,1,1,1,false,false,2026-11-26
 2026-12-23,125,rppvp,blackwater,250333,Greater Cleric's Elixir,Elixir,Healing,raid,3.618,3.2499,4,false,true,2026-12-07
 2026-12-23,125,rppvp,blackwater,250334,Elixir of Fortitude,Elixir,Max health,both,0.25,0.25,8,false,true,2026-11-19
 2026-12-23,125,rppvp,blackwater,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,5.4242,5.0199,18,false,true,2026-11-25
+2026-12-23,125,rppvp,blackwater,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,1,1,1,false,false,2026-12-22
 2026-12-23,125,rppvp,blackwater,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.303,0.303,15,false,true,2026-11-20
 2026-12-23,125,rppvp,blackwater,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,1.3057,1.02,5,false,true,2026-11-23
 2026-12-23,125,rppvp,blackwater,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.25,0.25,18,false,true,2026-11-20
+2026-12-23,125,rppvp,blackwater,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.75,0.75,11,false,true,2026-11-22
+2026-12-23,125,rppvp,blackwater,250954,Potion of Elemental Purging,Potion,Creature,raid,2.25,2.25,10,false,false,2026-12-11
 2026-12-23,125,rppvp,blackwater,274275,Flask of Natural Precision,Flask,-,raid,35,35,20,false,false,2026-12-23
+2026-12-24,110,pvp,alliance,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0052,0.0021,2548,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,2459,Swiftness Potion,Potion,Utility,both,0.1007,0.09,2340,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,2633,Jungle Remedy,Potion,Utility,leveling,0.0693,0.0368,876,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,3387,Limited Invulnerability Potion,Potion,Utility,raid,1.029,0.7899,543,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,3824,Shadow Oil,Oil / stone,Proc,raid,0.2929,0.2662,999,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.0837,0.0643,841,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0796,0.0463,1525,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,3829,Frost Oil,Oil / stone,Proc,raid,0.5102,0.31,396,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,5206,Bogling Root,Elixir,Physical damage,leveling,0.1266,0.1069,1072,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,5633,Great Rage Potion,Potion,Rage,both,0.041,0.032,729,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,5634,Free Action Potion,Potion,Utility,both,0.298,0.2499,1230,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,6373,Elixir of Fire Power,Elixir,Fire,both,0.1587,0.0448,1837,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,7676,Thistle Tea,Rune / regen,Energy,raid,0.0602,0.0597,4008,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9036,Magic Resistance Potion,Potion,Protection,both,0.1666,0.1398,703,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9088,Gift of Arthas,Elixir,Damage taken,raid,0.5292,0.4674,782,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9144,Wildvine Potion,Potion,Health and mana,both,0.1305,0.1,470,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9155,Arcane Elixir,Elixir,Spell power,both,0.3818,0.3588,951,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9172,Invisibility Potion,Potion,Utility,both,0.4553,0.4455,284,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.4252,0.3328,1105,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1985,0.1399,932,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9206,Elixir of Greater Strength,Elixir,Strength,both,0.6424,0.5926,2948,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9224,Potion of Demon Slaying,Potion,Creature,raid,1.0188,0.7886,970,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.6019,0.5421,1784,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,10309,Scroll of Agility IV,Scroll,Agility,both,0.1776,0.11,297,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,10646,Goblin Sapper Charge,Explosive,-,raid,0.7415,0.5549,1249,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.118,0.0248,214,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,12217,Dragonbreath Chili,Chili,-,raid,0.7558,0.6287,3005,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.1261,0.12,2799,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.1391,0.118,2091,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,12820,Winterfall Firewater,Elixir,Attack power,raid,1.7162,1.2999,2491,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13442,Mighty Rage Potion,Potion,Rage,raid,0.977,0.9052,729,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13444,Major Mana Potion,Potion,Mana,raid,1.2015,1,3000,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13445,Elixir of Greater Defense,Elixir,Armor,both,0.1446,0.1207,612,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13446,Major Healing Potion,Potion,Healing,raid,0.3129,0.2688,2398,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.6528,0.5,240,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.4557,0.41,3721,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.6666,1.2374,68,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.0348,0.979,1502,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.3681,0.27,1102,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.5027,0.4,319,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.7609,0.66,779,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13458,Greater Nature Protection Potion,Potion,Protection,raid,2.5919,1.43,423,true,true,2026-11-20
+2026-12-24,110,pvp,alliance,13459,Greater Shadow Protection Potion,Potion,Protection,raid,0.9534,0.8289,1181,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13461,Greater Arcane Protection Potion,Potion,Protection,raid,1.21,0.7075,297,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13506,Flask of Petrification,Flask,-,raid,8.4,8,40,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13510,Flask of the Titans,Flask,-,raid,16.3687,15.0574,309,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13511,Flask of Distilled Wisdom,Flask,-,raid,17.2104,16.2039,468,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13512,Flask of Supreme Power,Flask,-,raid,16.664,15,536,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13513,Flask of Chromatic Resistance,Flask,-,raid,12.8485,9.99,61,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13928,Grilled Squid,Food,Crit,raid,0.0401,0.0279,3818,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13931,Nightfin Soup,Food,Spell power,raid,0.0163,0.0144,3461,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.047,0.0411,3788,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13933,Lobster Stew,Food,Spell power,raid,0.0864,0.0779,2899,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13934,Mightfish Steak,Food,Attack power,raid,0.1277,0.1235,1091,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,13935,Baked Salmon,Food,Spell power,raid,0.0962,0.0904,2904,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,15993,Thorium Grenade,Explosive,-,raid,0.6667,0.4999,294,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,16005,Dark Iron Bomb,Explosive,-,raid,1.8998,1.89,28,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,16040,Arcane Bomb,Explosive,-,raid,10.5406,7.9899,17,true,true,2026-12-02
+2026-12-24,110,pvp,alliance,17222,Spider Sausage,Food,Stamina,both,0.0472,0.033,507,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,17708,Elixir of Frost Power,Elixir,Frost,raid,0.6062,0.4,202,false,false,2026-12-15
+2026-12-24,110,pvp,alliance,18045,Tender Wolf Steak,Food,Agility,both,0.041,0.0399,1305,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.1056,1.6759,149,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,18256,Imbued Vial,Input,Natural flasks,raid,0.5018,0.4274,201,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,5.2268,4.8945,586,false,false,2026-12-10
+2026-12-24,110,pvp,alliance,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.6495,0.1998,1376,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,18641,Dense Dynamite,Explosive,-,raid,0.3657,0.3537,1451,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,20452,Smoked Desert Dumplings,Food,Strength,raid,0.3709,0.35,1064,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,20520,Dark Rune,Rune / regen,Mana,raid,2.806,2.15,965,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.3848,0.2589,720,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,20750,Wizard Oil,Oil / stone,Spell power,both,1.621,1.24,606,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.6179,0.3574,1459,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,21546,Elixir of Holy Power,Elixir,Fire,raid,0.5218,0.4066,1033,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.2968,0.2465,1368,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,246948,Distilled Firewater,Elixir,Attack power,raid,1.6011,1.3948,885,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.2453,0.2,633,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0071,0.0042,944,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.009,0.0045,3063,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,248821,Demonsage,Input,"Accuracy, Aggression",raid,2.5353,2.2,1713,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,248822,Death Lotus,Input,Natural flasks,raid,1.0967,0.5369,1406,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,248823,Marefoil,Input,"Precision, Swiftness",raid,2.5836,2.2895,1218,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,249869,Sunny Tea,Food,Healing,both,0.2379,0.2,317,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,249870,Sage's Tea,Food,Healing,raid,0.1549,0.0999,11533,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,249875,Spicy Smoothie,Food,Spirit,both,0.9412,0.7097,144,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,249876,Wicked Smoothie,Food,Spirit,raid,0.1245,0.1,607,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250065,Savory Stag Sliders,Food,Strength,both,0.1398,0.139,462,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250067,Bat Hachee,Food,Intellect,raid,0.2449,0.2395,558,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250068,Savory Turtle Stew,Food,Stamina,raid,0.1374,0.1298,1201,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250069,Flank au Poivre,Food,Agility,raid,0.1518,0.1396,5522,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250070,Bear Bruscitti,Food,Strength,raid,0.2313,0.2312,1720,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250071,Steaming Stag Steak,Food,Strength,raid,0.2075,0.2063,1918,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250072,Swiftstrike Steak,Food,Agility,raid,0.4408,0.3427,2062,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.1652,0.1249,2064,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250076,Raptor Rouladen,Food,Intellect,both,0.1267,0.1265,691,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250081,Clam Linguine,Food,Stamina,raid,0.1133,0.0997,3142,true,true,2026-11-20
+2026-12-24,110,pvp,alliance,250327,Potion of Predatory Senses,Potion,Utility,both,0.2914,0.23,257,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250328,Elixir of Cunning,Elixir,Agility,raid,2.1706,1.6885,180,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.6344,0.58,1765,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.4267,0.3857,2308,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250334,Elixir of Fortitude,Elixir,Max health,both,0.1826,0.1721,272,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.4336,0.3899,1052,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,0.9974,0.8983,372,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250337,Elixir of the Owl,Elixir,Crit,raid,1.5569,1.4646,677,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250338,Elixir of Sages,Elixir,Crit,raid,1.7231,1.7041,463,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0193,0.0176,371,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0889,0.076,1329,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.7676,0.699,2264,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.1335,0.0821,562,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250343,Elixir of Nature Power,Elixir,Nature,raid,0.7047,0.678,1232,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.3666,0.3295,495,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250348,Elixir of the Whale,Elixir,Crit,raid,1.6368,1.3917,874,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.1995,1.1044,863,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.2556,1.14,392,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.0952,0.0897,855,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.112,0.0908,179,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.0794,1.0128,1669,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250943,Major Frenzy Potion,Potion,Attack power,raid,0.9077,0.8533,2017,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250949,Major Mender's Potion,Potion,Healing power,raid,1.0772,1.0499,393,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250950,Potion of Venomous Blood,Potion,AoE damage,raid,1.3392,1.3387,43,true,true,2026-11-21
+2026-12-24,110,pvp,alliance,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.8771,0.831,459,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250953,Dragonfire Potion,Potion,AoE damage,raid,0.3876,0.38,171,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250954,Potion of Elemental Purging,Potion,Creature,raid,0.8946,0.8469,1046,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,250955,Potion of Beast Slaying,Potion,Creature,raid,0.4407,0.3,2418,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,260814,SAF-T Clever Dynamite,Explosive,-,raid,1.4906,1.45,194,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,3.9582,3.49,16,true,true,2026-11-19
+2026-12-24,110,pvp,alliance,260817,EZ-Thro Dark Bomb,Explosive,-,raid,7.1692,6,7,true,true,2026-11-23
+2026-12-24,110,pvp,alliance,260818,EZ-Thro Mana Bomb,Explosive,-,raid,17.61,17.61,4,false,true,2026-12-07
+2026-12-24,110,pvp,alliance,274273,Flask of Natural Accuracy,Flask,-,raid,37.8777,34.74,69,false,false,2026-12-10
+2026-12-24,110,pvp,alliance,274274,Flask of Natural Aggression,Flask,-,raid,50.1699,47.8875,107,false,false,2026-12-10
+2026-12-24,110,pvp,alliance,274275,Flask of Natural Precision,Flask,-,raid,40.3061,36.2554,75,false,false,2026-12-10
+2026-12-24,110,pvp,alliance,274276,Flask of Natural Swiftness,Flask,-,raid,52.7799,47,13,false,false,2026-12-10
+2026-12-24,110,pvp,alliance,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.4264,0.1199,1766,true,true,2026-11-19
+2026-12-24,111,normal,alliance,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0038,0.0018,2739,true,true,2026-11-19
+2026-12-24,111,normal,alliance,2459,Swiftness Potion,Potion,Utility,both,0.0427,0.03,2232,true,true,2026-11-19
+2026-12-24,111,normal,alliance,2633,Jungle Remedy,Potion,Utility,leveling,0.0325,0.0222,648,true,true,2026-11-19
+2026-12-24,111,normal,alliance,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.577,0.55,255,true,true,2026-11-19
+2026-12-24,111,normal,alliance,3824,Shadow Oil,Oil / stone,Proc,raid,0.1408,0.1217,955,true,true,2026-11-19
+2026-12-24,111,normal,alliance,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.0566,0.0442,494,true,true,2026-11-19
+2026-12-24,111,normal,alliance,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0466,0.032,2731,true,true,2026-11-19
+2026-12-24,111,normal,alliance,3829,Frost Oil,Oil / stone,Proc,raid,0.2208,0.1897,621,true,true,2026-11-19
+2026-12-24,111,normal,alliance,5206,Bogling Root,Elixir,Physical damage,leveling,0.0364,0.0198,698,true,true,2026-11-19
+2026-12-24,111,normal,alliance,5633,Great Rage Potion,Potion,Rage,both,0.0341,0.02,530,true,true,2026-11-19
+2026-12-24,111,normal,alliance,5634,Free Action Potion,Potion,Utility,both,0.0957,0.07,990,true,true,2026-11-19
+2026-12-24,111,normal,alliance,6373,Elixir of Fire Power,Elixir,Fire,both,0.0137,0.01,781,true,true,2026-11-19
+2026-12-24,111,normal,alliance,7676,Thistle Tea,Rune / regen,Energy,raid,0.0304,0.0215,3446,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9036,Magic Resistance Potion,Potion,Protection,both,0.3097,0.0897,896,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9088,Gift of Arthas,Elixir,Damage taken,raid,0.5762,0.39,1135,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9144,Wildvine Potion,Potion,Health and mana,both,0.1109,0.08,241,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9155,Arcane Elixir,Elixir,Spell power,both,0.3661,0.3,513,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9172,Invisibility Potion,Potion,Utility,both,0.3857,0.322,403,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.2875,0.2575,143,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1851,0.1295,1550,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9206,Elixir of Greater Strength,Elixir,Strength,both,0.5307,0.49,1355,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9224,Potion of Demon Slaying,Potion,Creature,raid,0.6499,0.5,205,true,true,2026-11-19
+2026-12-24,111,normal,alliance,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.5211,0.4742,1000,true,true,2026-11-19
+2026-12-24,111,normal,alliance,10309,Scroll of Agility IV,Scroll,Agility,both,0.1479,0.098,773,true,true,2026-11-19
+2026-12-24,111,normal,alliance,10646,Goblin Sapper Charge,Explosive,-,raid,0.6433,0.5892,1143,true,true,2026-11-19
+2026-12-24,111,normal,alliance,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.0688,0.025,470,true,true,2026-11-19
+2026-12-24,111,normal,alliance,12217,Dragonbreath Chili,Chili,-,raid,0.339,0.2998,1759,true,true,2026-11-19
+2026-12-24,111,normal,alliance,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.091,0.0626,3001,true,true,2026-11-19
+2026-12-24,111,normal,alliance,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.0941,0.06,1738,true,true,2026-11-19
+2026-12-24,111,normal,alliance,12820,Winterfall Firewater,Elixir,Attack power,raid,1.2922,1,880,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13442,Mighty Rage Potion,Potion,Rage,raid,0.8626,0.719,1256,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13444,Major Mana Potion,Potion,Mana,raid,0.9894,0.86,1546,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13445,Elixir of Greater Defense,Elixir,Armor,both,0.1169,0.089,657,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13446,Major Healing Potion,Potion,Healing,raid,0.2559,0.2146,2166,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.7875,0.45,529,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.4062,0.3814,2249,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.0517,0.9998,282,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13454,Greater Arcane Elixir,Elixir,Spell power,raid,0.9841,0.9259,1062,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.4188,0.38,725,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.5106,0.47,148,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.665,0.61,543,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13458,Greater Nature Protection Potion,Potion,Protection,raid,1.3259,1,272,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13459,Greater Shadow Protection Potion,Potion,Protection,raid,0.7221,0.6896,489,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.7298,0.7253,144,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13506,Flask of Petrification,Flask,-,raid,9.7229,9.6998,14,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13510,Flask of the Titans,Flask,-,raid,18.3535,17,198,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13511,Flask of Distilled Wisdom,Flask,-,raid,19.6401,17.9799,343,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13512,Flask of Supreme Power,Flask,-,raid,18.9339,17.9898,435,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13513,Flask of Chromatic Resistance,Flask,-,raid,11.8367,10.0009,51,true,true,2026-11-21
+2026-12-24,111,normal,alliance,13928,Grilled Squid,Food,Crit,raid,0.023,0.0191,1281,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13931,Nightfin Soup,Food,Spell power,raid,0.0112,0.0097,503,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0317,0.024,3749,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13933,Lobster Stew,Food,Spell power,raid,0.0618,0.0519,4091,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13934,Mightfish Steak,Food,Attack power,raid,0.2377,0.205,2358,true,true,2026-11-19
+2026-12-24,111,normal,alliance,13935,Baked Salmon,Food,Spell power,raid,0.0946,0.0624,4479,true,true,2026-11-19
+2026-12-24,111,normal,alliance,15993,Thorium Grenade,Explosive,-,raid,0.6128,0.6096,130,true,true,2026-11-19
+2026-12-24,111,normal,alliance,16005,Dark Iron Bomb,Explosive,-,raid,2.0095,2.0095,17,true,true,2026-11-19
+2026-12-24,111,normal,alliance,16040,Arcane Bomb,Explosive,-,raid,11.2869,8.61,21,false,true,2026-12-06
+2026-12-24,111,normal,alliance,17222,Spider Sausage,Food,Stamina,both,0.0445,0.034,1050,true,true,2026-11-19
+2026-12-24,111,normal,alliance,17708,Elixir of Frost Power,Elixir,Frost,raid,0.3687,0.21,751,false,false,2026-12-15
+2026-12-24,111,normal,alliance,18045,Tender Wolf Steak,Food,Agility,both,0.0446,0.0344,973,true,true,2026-11-19
+2026-12-24,111,normal,alliance,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.2283,1.89,76,true,true,2026-11-19
+2026-12-24,111,normal,alliance,18256,Imbued Vial,Input,Natural flasks,raid,0.6435,0.4995,134,true,true,2026-11-19
+2026-12-24,111,normal,alliance,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,4.5192,4.2599,419,false,false,2026-12-10
+2026-12-24,111,normal,alliance,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.1888,0.1878,343,true,true,2026-11-19
+2026-12-24,111,normal,alliance,18641,Dense Dynamite,Explosive,-,raid,0.2541,0.2243,665,true,true,2026-11-19
+2026-12-24,111,normal,alliance,20452,Smoked Desert Dumplings,Food,Strength,raid,0.2839,0.2495,602,true,true,2026-11-19
+2026-12-24,111,normal,alliance,20520,Dark Rune,Rune / regen,Mana,raid,1.5935,1.08,1009,true,true,2026-11-19
+2026-12-24,111,normal,alliance,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.2621,0.1584,569,true,true,2026-11-19
+2026-12-24,111,normal,alliance,20750,Wizard Oil,Oil / stone,Spell power,both,0.9652,0.65,606,true,true,2026-11-19
+2026-12-24,111,normal,alliance,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.3451,0.09,2542,true,true,2026-11-19
+2026-12-24,111,normal,alliance,21546,Elixir of Holy Power,Elixir,Fire,raid,0.3524,0.2989,1695,true,true,2026-11-19
+2026-12-24,111,normal,alliance,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.2117,0.19,410,true,true,2026-11-19
+2026-12-24,111,normal,alliance,246948,Distilled Firewater,Elixir,Attack power,raid,1.2519,1.1097,624,true,true,2026-11-19
+2026-12-24,111,normal,alliance,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.1974,0.16,124,true,true,2026-11-19
+2026-12-24,111,normal,alliance,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.006,0.003,1139,true,true,2026-11-19
+2026-12-24,111,normal,alliance,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0062,0.003,847,true,true,2026-11-19
+2026-12-24,111,normal,alliance,248821,Demonsage,Input,"Accuracy, Aggression",raid,1.9709,1.69,2498,true,true,2026-11-19
+2026-12-24,111,normal,alliance,248822,Death Lotus,Input,Natural flasks,raid,0.6425,0.4,845,true,true,2026-11-19
+2026-12-24,111,normal,alliance,248823,Marefoil,Input,"Precision, Swiftness",raid,1.7358,1.509,899,true,true,2026-11-19
+2026-12-24,111,normal,alliance,249869,Sunny Tea,Food,Healing,both,0.1703,0.1346,552,true,true,2026-11-19
+2026-12-24,111,normal,alliance,249870,Sage's Tea,Food,Healing,raid,0.1139,0.1051,6940,true,true,2026-11-19
+2026-12-24,111,normal,alliance,249875,Spicy Smoothie,Food,Spirit,both,0.4681,0.4299,182,true,true,2026-11-19
+2026-12-24,111,normal,alliance,249876,Wicked Smoothie,Food,Spirit,raid,0.1726,0.1172,851,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250065,Savory Stag Sliders,Food,Strength,both,0.0874,0.0869,814,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250067,Bat Hachee,Food,Intellect,raid,0.1546,0.1424,684,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250068,Savory Turtle Stew,Food,Stamina,raid,0.2642,0.1899,3647,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250069,Flank au Poivre,Food,Agility,raid,0.1324,0.1319,2743,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250070,Bear Bruscitti,Food,Strength,raid,0.1894,0.1388,1775,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250071,Steaming Stag Steak,Food,Strength,raid,0.1504,0.149,1191,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250072,Swiftstrike Steak,Food,Agility,raid,0.2691,0.1799,1526,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.2998,0.1362,2663,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250076,Raptor Rouladen,Food,Intellect,both,0.1066,0.0995,158,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250081,Clam Linguine,Food,Stamina,raid,0.0812,0.0717,1729,true,true,2026-11-21
+2026-12-24,111,normal,alliance,250327,Potion of Predatory Senses,Potion,Utility,both,0.1281,0.0199,141,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250328,Elixir of Cunning,Elixir,Agility,raid,1.94,1.4797,221,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.4964,0.4799,2215,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.4028,0.3,1807,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250334,Elixir of Fortitude,Elixir,Max health,both,0.1459,0.1401,282,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.3581,0.3497,720,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,0.7899,0.6098,429,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250337,Elixir of the Owl,Elixir,Crit,raid,1.4081,1.29,433,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250338,Elixir of Sages,Elixir,Crit,raid,1.4582,1.41,145,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0207,0.016,1250,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0416,0.0335,4286,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.7403,0.6898,2152,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.054,0.0489,1686,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250343,Elixir of Nature Power,Elixir,Nature,raid,0.5493,0.54,541,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.4349,0.3,458,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250348,Elixir of the Whale,Elixir,Crit,raid,1.2763,1.19,906,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,0.985,0.93,448,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.0424,0.9798,319,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.0338,0.0258,751,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.1119,0.0799,934,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250937,Major Spellblasting Potion,Potion,Spell damage,raid,0.9591,0.9291,1398,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250943,Major Frenzy Potion,Potion,Attack power,raid,0.9339,0.8,1742,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250949,Major Mender's Potion,Potion,Healing power,raid,0.8283,0.65,321,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250950,Potion of Venomous Blood,Potion,AoE damage,raid,1.2748,1.1487,56,true,true,2026-11-25
+2026-12-24,111,normal,alliance,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.5996,0.5996,168,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250953,Dragonfire Potion,Potion,AoE damage,raid,0.3295,0.3287,181,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250954,Potion of Elemental Purging,Potion,Creature,raid,0.6843,0.556,980,true,true,2026-11-19
+2026-12-24,111,normal,alliance,250955,Potion of Beast Slaying,Potion,Creature,raid,0.5029,0.1099,3477,true,true,2026-11-19
+2026-12-24,111,normal,alliance,260814,SAF-T Clever Dynamite,Explosive,-,raid,1.9751,1.693,198,true,true,2026-11-19
+2026-12-24,111,normal,alliance,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,3.6138,3.3,25,true,true,2026-11-19
+2026-12-24,111,normal,alliance,260817,EZ-Thro Dark Bomb,Explosive,-,raid,4.455,4.455,2,true,true,2026-11-28
+2026-12-24,111,normal,alliance,260818,EZ-Thro Mana Bomb,Explosive,-,raid,30.5,30.5,1,false,true,2026-11-30
+2026-12-24,111,normal,alliance,274273,Flask of Natural Accuracy,Flask,-,raid,29.5026,25.25,60,false,false,2026-12-10
+2026-12-24,111,normal,alliance,274274,Flask of Natural Aggression,Flask,-,raid,38.5727,37.95,58,false,false,2026-12-10
+2026-12-24,111,normal,alliance,274275,Flask of Natural Precision,Flask,-,raid,29.4911,24.0084,71,false,false,2026-12-10
+2026-12-24,111,normal,alliance,274276,Flask of Natural Swiftness,Flask,-,raid,36.9544,35.99,45,false,false,2026-12-11
+2026-12-24,111,normal,alliance,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.3663,0.1,978,true,true,2026-11-19
+2026-12-24,113,pvp,horde,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0119,0.0039,1213,true,true,2026-11-19
+2026-12-24,113,pvp,horde,2459,Swiftness Potion,Potion,Utility,both,0.1028,0.0887,3244,true,true,2026-11-19
+2026-12-24,113,pvp,horde,2633,Jungle Remedy,Potion,Utility,leveling,0.0269,0.0176,182,true,true,2026-11-19
+2026-12-24,113,pvp,horde,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.9188,0.7998,462,true,true,2026-11-19
+2026-12-24,113,pvp,horde,3824,Shadow Oil,Oil / stone,Proc,raid,0.4979,0.3791,2200,true,true,2026-11-19
+2026-12-24,113,pvp,horde,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.1409,0.0814,3893,true,true,2026-11-19
+2026-12-24,113,pvp,horde,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0585,0.0477,1811,true,true,2026-11-19
+2026-12-24,113,pvp,horde,3829,Frost Oil,Oil / stone,Proc,raid,0.3561,0.336,711,true,true,2026-11-19
+2026-12-24,113,pvp,horde,5206,Bogling Root,Elixir,Physical damage,leveling,0.4205,0.1743,251,true,true,2026-11-19
+2026-12-24,113,pvp,horde,5633,Great Rage Potion,Potion,Rage,both,0.0752,0.0497,1374,true,true,2026-11-19
+2026-12-24,113,pvp,horde,5634,Free Action Potion,Potion,Utility,both,0.3608,0.3384,1595,true,true,2026-11-19
+2026-12-24,113,pvp,horde,6373,Elixir of Fire Power,Elixir,Fire,both,0.1191,0.0473,1792,true,true,2026-11-19
+2026-12-24,113,pvp,horde,7676,Thistle Tea,Rune / regen,Energy,raid,0.0617,0.0615,3879,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9036,Magic Resistance Potion,Potion,Protection,both,0.1763,0.1199,1767,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9088,Gift of Arthas,Elixir,Damage taken,raid,0.6036,0.4942,1550,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9144,Wildvine Potion,Potion,Health and mana,both,0.0969,0.075,335,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9155,Arcane Elixir,Elixir,Spell power,both,0.4239,0.3675,1216,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9172,Invisibility Potion,Potion,Utility,both,0.5135,0.4099,703,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.5384,0.3478,1514,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9187,Elixir of Greater Agility,Elixir,Agility,both,0.2098,0.1992,657,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9206,Elixir of Greater Strength,Elixir,Strength,both,0.6944,0.6091,2106,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9224,Potion of Demon Slaying,Potion,Creature,raid,0.8429,0.7199,1011,true,true,2026-11-19
+2026-12-24,113,pvp,horde,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.636,0.5859,1805,true,true,2026-11-19
+2026-12-24,113,pvp,horde,10309,Scroll of Agility IV,Scroll,Agility,both,0.2049,0.1315,581,true,true,2026-11-19
+2026-12-24,113,pvp,horde,10646,Goblin Sapper Charge,Explosive,-,raid,0.6186,0.56,1415,true,true,2026-11-19
+2026-12-24,113,pvp,horde,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.03,0.025,104,true,true,2026-11-19
+2026-12-24,113,pvp,horde,12217,Dragonbreath Chili,Chili,-,raid,0.7779,0.6541,3850,true,true,2026-11-19
+2026-12-24,113,pvp,horde,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.1533,0.135,2699,true,true,2026-11-19
+2026-12-24,113,pvp,horde,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.1648,0.12,1460,true,true,2026-11-19
+2026-12-24,113,pvp,horde,12820,Winterfall Firewater,Elixir,Attack power,raid,1.848,1.4065,1849,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13442,Mighty Rage Potion,Potion,Rage,raid,1.1554,0.939,1409,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13444,Major Mana Potion,Potion,Mana,raid,1.2676,1.0043,2425,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13445,Elixir of Greater Defense,Elixir,Armor,both,0.19,0.1847,899,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13446,Major Healing Potion,Potion,Healing,raid,0.3123,0.2777,2202,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.5846,0.4699,460,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.4662,0.4075,2464,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.4112,1.3509,124,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.1709,1.0894,1356,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.3468,0.31,863,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.8916,0.4,683,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.9792,0.7,2235,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13458,Greater Nature Protection Potion,Potion,Protection,raid,1.604,1.5697,157,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13459,Greater Shadow Protection Potion,Potion,Protection,raid,0.9954,0.99,758,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.8973,0.8399,119,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13506,Flask of Petrification,Flask,-,raid,8.616,6.95,47,true,true,2026-11-20
+2026-12-24,113,pvp,horde,13510,Flask of the Titans,Flask,-,raid,17.4364,16.2999,439,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13511,Flask of Distilled Wisdom,Flask,-,raid,18.4421,16.9995,484,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13512,Flask of Supreme Power,Flask,-,raid,17.5981,15.9999,532,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13513,Flask of Chromatic Resistance,Flask,-,raid,10.8785,10.1099,12,true,true,2026-11-24
+2026-12-24,113,pvp,horde,13928,Grilled Squid,Food,Crit,raid,0.0275,0.0247,6058,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13931,Nightfin Soup,Food,Spell power,raid,0.0248,0.0149,10466,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0565,0.035,5236,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13933,Lobster Stew,Food,Spell power,raid,0.0889,0.0799,7514,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13934,Mightfish Steak,Food,Attack power,raid,0.0949,0.0947,1576,true,true,2026-11-19
+2026-12-24,113,pvp,horde,13935,Baked Salmon,Food,Spell power,raid,0.1237,0.112,7670,true,true,2026-11-19
+2026-12-24,113,pvp,horde,15993,Thorium Grenade,Explosive,-,raid,0.5241,0.3997,1016,true,true,2026-11-19
+2026-12-24,113,pvp,horde,16005,Dark Iron Bomb,Explosive,-,raid,3.286,2.2499,77,true,true,2026-11-19
+2026-12-24,113,pvp,horde,16040,Arcane Bomb,Explosive,-,raid,11.9958,11.9895,82,false,false,2026-12-09
+2026-12-24,113,pvp,horde,17222,Spider Sausage,Food,Stamina,both,0.0469,0.0441,1092,true,true,2026-11-19
+2026-12-24,113,pvp,horde,17708,Elixir of Frost Power,Elixir,Frost,raid,0.6102,0.467,257,false,false,2026-12-15
+2026-12-24,113,pvp,horde,18045,Tender Wolf Steak,Food,Agility,both,0.0405,0.037,996,true,true,2026-11-19
+2026-12-24,113,pvp,horde,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.0149,1.3024,108,true,true,2026-11-19
+2026-12-24,113,pvp,horde,18256,Imbued Vial,Input,Natural flasks,raid,0.8287,0.65,484,true,true,2026-11-19
+2026-12-24,113,pvp,horde,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,4.6913,4.395,564,false,false,2026-12-10
+2026-12-24,113,pvp,horde,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.3253,0.2,868,true,true,2026-11-19
+2026-12-24,113,pvp,horde,18641,Dense Dynamite,Explosive,-,raid,0.5151,0.3488,2198,true,true,2026-11-19
+2026-12-24,113,pvp,horde,20452,Smoked Desert Dumplings,Food,Strength,raid,0.2783,0.2668,2423,true,true,2026-11-19
+2026-12-24,113,pvp,horde,20520,Dark Rune,Rune / regen,Mana,raid,2.8042,2.1246,1150,true,true,2026-11-19
+2026-12-24,113,pvp,horde,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.529,0.2734,870,true,true,2026-11-19
+2026-12-24,113,pvp,horde,20750,Wizard Oil,Oil / stone,Spell power,both,1.9221,1.4,974,true,true,2026-11-19
+2026-12-24,113,pvp,horde,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.632,0.46,2286,true,true,2026-11-19
+2026-12-24,113,pvp,horde,21546,Elixir of Holy Power,Elixir,Fire,raid,0.7218,0.6404,1165,true,true,2026-11-19
+2026-12-24,113,pvp,horde,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.2855,0.2494,1092,true,true,2026-11-19
+2026-12-24,113,pvp,horde,246948,Distilled Firewater,Elixir,Attack power,raid,1.8397,1.6868,1213,true,true,2026-11-19
+2026-12-24,113,pvp,horde,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.2299,0.2097,106,true,true,2026-11-19
+2026-12-24,113,pvp,horde,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0076,0.0067,845,true,true,2026-11-19
+2026-12-24,113,pvp,horde,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0468,0.0077,2285,true,true,2026-11-19
+2026-12-24,113,pvp,horde,248821,Demonsage,Input,"Accuracy, Aggression",raid,2.4833,2.0072,2150,true,true,2026-11-19
+2026-12-24,113,pvp,horde,248822,Death Lotus,Input,Natural flasks,raid,0.634,0.42,1877,true,true,2026-11-19
+2026-12-24,113,pvp,horde,248823,Marefoil,Input,"Precision, Swiftness",raid,2.5309,1.9994,1470,true,true,2026-11-19
+2026-12-24,113,pvp,horde,249869,Sunny Tea,Food,Healing,both,0.222,0.2,227,true,true,2026-11-19
+2026-12-24,113,pvp,horde,249870,Sage's Tea,Food,Healing,raid,0.1376,0.1139,8295,true,true,2026-11-19
+2026-12-24,113,pvp,horde,249875,Spicy Smoothie,Food,Spirit,both,0.8485,0.8481,30,true,true,2026-11-19
+2026-12-24,113,pvp,horde,249876,Wicked Smoothie,Food,Spirit,raid,0.1799,0.1762,4145,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250065,Savory Stag Sliders,Food,Strength,both,0.1101,0.11,886,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250067,Bat Hachee,Food,Intellect,raid,0.1491,0.1483,1363,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250068,Savory Turtle Stew,Food,Stamina,raid,0.1238,0.1184,2875,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250069,Flank au Poivre,Food,Agility,raid,0.2429,0.1344,4796,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250070,Bear Bruscitti,Food,Strength,raid,0.1587,0.1555,1229,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250071,Steaming Stag Steak,Food,Strength,raid,0.1764,0.1417,1749,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250072,Swiftstrike Steak,Food,Agility,raid,0.639,0.4292,1600,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.1402,0.1211,3109,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250076,Raptor Rouladen,Food,Intellect,both,0.3178,0.0736,320,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250081,Clam Linguine,Food,Stamina,raid,0.1111,0.0749,3428,true,true,2026-11-22
+2026-12-24,113,pvp,horde,250327,Potion of Predatory Senses,Potion,Utility,both,0.3473,0.297,258,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250328,Elixir of Cunning,Elixir,Agility,raid,2.6494,1.9495,451,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.6809,0.6097,2015,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.4348,0.3688,2633,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250334,Elixir of Fortitude,Elixir,Max health,both,0.2125,0.2113,394,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.4719,0.369,3119,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,1.2078,1.1173,133,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250337,Elixir of the Owl,Elixir,Crit,raid,1.7366,1.45,697,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250338,Elixir of Sages,Elixir,Crit,raid,2.0896,1.8309,634,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0354,0.02,512,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0957,0.0799,2963,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.8506,0.7525,2532,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.1095,0.1035,1411,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250343,Elixir of Nature Power,Elixir,Nature,raid,0.8132,0.7549,1387,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.5059,0.4992,507,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250348,Elixir of the Whale,Elixir,Crit,raid,1.8255,1.4498,750,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.3354,1.3339,640,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.3693,1.2699,871,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.1068,0.087,71,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.1496,0.1198,247,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.252,0.99,2505,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250943,Major Frenzy Potion,Potion,Attack power,raid,1.0422,0.9849,1780,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250949,Major Mender's Potion,Potion,Healing power,raid,0.9766,0.7994,397,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250950,Potion of Venomous Blood,Potion,AoE damage,raid,1.1911,0.9999,100,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.966,0.852,740,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250953,Dragonfire Potion,Potion,AoE damage,raid,0.5994,0.5877,740,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250954,Potion of Elemental Purging,Potion,Creature,raid,1.0784,1.0597,471,true,true,2026-11-19
+2026-12-24,113,pvp,horde,250955,Potion of Beast Slaying,Potion,Creature,raid,0.8689,0.2499,1848,true,true,2026-11-19
+2026-12-24,113,pvp,horde,260814,SAF-T Clever Dynamite,Explosive,-,raid,1.7037,1.5599,334,true,true,2026-11-19
+2026-12-24,113,pvp,horde,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,7.0763,6.95,87,true,true,2026-11-19
+2026-12-24,113,pvp,horde,260817,EZ-Thro Dark Bomb,Explosive,-,raid,9.282,9.0097,23,true,true,2026-11-21
+2026-12-24,113,pvp,horde,260818,EZ-Thro Mana Bomb,Explosive,-,raid,39.0182,36.5567,3,false,true,2026-11-26
+2026-12-24,113,pvp,horde,274273,Flask of Natural Accuracy,Flask,-,raid,38.0411,30.99,119,false,false,2026-12-10
+2026-12-24,113,pvp,horde,274274,Flask of Natural Aggression,Flask,-,raid,49.5576,45.37,138,false,false,2026-12-10
+2026-12-24,113,pvp,horde,274275,Flask of Natural Precision,Flask,-,raid,38.2197,33.5,85,false,false,2026-12-10
+2026-12-24,113,pvp,horde,274276,Flask of Natural Swiftness,Flask,-,raid,47.2632,43.45,45,false,false,2026-12-10
+2026-12-24,113,pvp,horde,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.235,0.1099,790,true,true,2026-11-19
+2026-12-24,114,normal,horde,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0066,0.0028,2696,true,true,2026-11-19
+2026-12-24,114,normal,horde,2459,Swiftness Potion,Potion,Utility,both,0.0406,0.0275,2711,true,true,2026-11-19
+2026-12-24,114,normal,horde,2633,Jungle Remedy,Potion,Utility,leveling,0.0311,0.0198,264,true,true,2026-11-19
+2026-12-24,114,normal,horde,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.803,0.4039,436,true,true,2026-11-19
+2026-12-24,114,normal,horde,3824,Shadow Oil,Oil / stone,Proc,raid,0.2598,0.2,2011,true,true,2026-11-19
+2026-12-24,114,normal,horde,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.0473,0.0299,373,true,true,2026-11-19
+2026-12-24,114,normal,horde,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0408,0.0364,691,true,true,2026-11-19
+2026-12-24,114,normal,horde,3829,Frost Oil,Oil / stone,Proc,raid,0.4616,0.3237,886,true,true,2026-11-19
+2026-12-24,114,normal,horde,5206,Bogling Root,Elixir,Physical damage,leveling,0.2497,0.2496,36,true,true,2026-11-24
+2026-12-24,114,normal,horde,5633,Great Rage Potion,Potion,Rage,both,0.0233,0.0199,1096,true,true,2026-11-19
+2026-12-24,114,normal,horde,5634,Free Action Potion,Potion,Utility,both,0.0863,0.067,1842,true,true,2026-11-19
+2026-12-24,114,normal,horde,6373,Elixir of Fire Power,Elixir,Fire,both,0.0081,0.0066,952,true,true,2026-11-19
+2026-12-24,114,normal,horde,7676,Thistle Tea,Rune / regen,Energy,raid,0.0243,0.02,4452,true,true,2026-11-19
+2026-12-24,114,normal,horde,9036,Magic Resistance Potion,Potion,Protection,both,0.1517,0.1125,467,true,true,2026-11-19
+2026-12-24,114,normal,horde,9088,Gift of Arthas,Elixir,Damage taken,raid,0.5751,0.4477,927,true,true,2026-11-19
+2026-12-24,114,normal,horde,9144,Wildvine Potion,Potion,Health and mana,both,0.0913,0.07,134,true,true,2026-11-19
+2026-12-24,114,normal,horde,9155,Arcane Elixir,Elixir,Spell power,both,0.4027,0.3589,1089,true,true,2026-11-19
+2026-12-24,114,normal,horde,9172,Invisibility Potion,Potion,Utility,both,0.458,0.345,719,true,true,2026-11-19
+2026-12-24,114,normal,horde,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.4918,0.2399,1102,true,true,2026-11-19
+2026-12-24,114,normal,horde,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1575,0.134,991,true,true,2026-11-19
+2026-12-24,114,normal,horde,9206,Elixir of Greater Strength,Elixir,Strength,both,0.5524,0.5209,1797,true,true,2026-11-19
+2026-12-24,114,normal,horde,9224,Potion of Demon Slaying,Potion,Creature,raid,0.8719,0.4,589,true,true,2026-11-19
+2026-12-24,114,normal,horde,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.6727,0.5899,1500,true,true,2026-11-19
+2026-12-24,114,normal,horde,10309,Scroll of Agility IV,Scroll,Agility,both,0.1471,0.078,422,true,true,2026-11-19
+2026-12-24,114,normal,horde,10646,Goblin Sapper Charge,Explosive,-,raid,0.5701,0.5275,661,true,true,2026-11-19
+2026-12-24,114,normal,horde,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.0255,0.025,425,true,true,2026-11-19
+2026-12-24,114,normal,horde,12217,Dragonbreath Chili,Chili,-,raid,0.3113,0.2997,2497,true,true,2026-11-19
+2026-12-24,114,normal,horde,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.1647,0.0637,3269,true,true,2026-11-19
+2026-12-24,114,normal,horde,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.0944,0.065,1269,true,true,2026-11-19
+2026-12-24,114,normal,horde,12820,Winterfall Firewater,Elixir,Attack power,raid,1.5208,0.95,913,true,true,2026-11-19
+2026-12-24,114,normal,horde,13442,Mighty Rage Potion,Potion,Rage,raid,0.9232,0.8525,1123,true,true,2026-11-19
+2026-12-24,114,normal,horde,13444,Major Mana Potion,Potion,Mana,raid,1.0409,0.88,3017,true,true,2026-11-19
+2026-12-24,114,normal,horde,13445,Elixir of Greater Defense,Elixir,Armor,both,0.2642,0.0919,3073,true,true,2026-11-19
+2026-12-24,114,normal,horde,13446,Major Healing Potion,Potion,Healing,raid,0.2914,0.2147,2844,true,true,2026-11-19
+2026-12-24,114,normal,horde,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.5707,0.4,258,true,true,2026-11-19
+2026-12-24,114,normal,horde,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.3873,0.37,2333,true,true,2026-11-19
+2026-12-24,114,normal,horde,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.2145,0.9998,270,true,true,2026-11-19
+2026-12-24,114,normal,horde,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.0209,0.9497,2266,true,true,2026-11-19
+2026-12-24,114,normal,horde,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.4484,0.3263,1806,true,true,2026-11-19
+2026-12-24,114,normal,horde,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.3882,0.32,349,true,true,2026-11-19
+2026-12-24,114,normal,horde,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.6964,0.55,614,true,true,2026-11-19
+2026-12-24,114,normal,horde,13458,Greater Nature Protection Potion,Potion,Protection,raid,1.0612,0.9999,256,true,true,2026-11-19
+2026-12-24,114,normal,horde,13459,Greater Shadow Protection Potion,Potion,Protection,raid,0.8591,0.7965,444,true,true,2026-11-19
+2026-12-24,114,normal,horde,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.8846,0.6,485,true,true,2026-11-19
+2026-12-24,114,normal,horde,13506,Flask of Petrification,Flask,-,raid,7.8843,6,20,true,true,2026-11-20
+2026-12-24,114,normal,horde,13510,Flask of the Titans,Flask,-,raid,18.4676,17.25,310,true,true,2026-11-19
+2026-12-24,114,normal,horde,13511,Flask of Distilled Wisdom,Flask,-,raid,19.1581,17.5494,328,true,true,2026-11-19
+2026-12-24,114,normal,horde,13512,Flask of Supreme Power,Flask,-,raid,18.8572,16.9,564,true,true,2026-11-19
+2026-12-24,114,normal,horde,13513,Flask of Chromatic Resistance,Flask,-,raid,12.6031,11.597,92,true,true,2026-11-20
+2026-12-24,114,normal,horde,13928,Grilled Squid,Food,Crit,raid,0.0384,0.0189,1995,true,true,2026-11-19
+2026-12-24,114,normal,horde,13931,Nightfin Soup,Food,Spell power,raid,0.0131,0.0104,4563,true,true,2026-11-19
+2026-12-24,114,normal,horde,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0258,0.0198,2143,true,true,2026-11-19
+2026-12-24,114,normal,horde,13933,Lobster Stew,Food,Spell power,raid,0.0707,0.0634,8802,true,true,2026-11-19
+2026-12-24,114,normal,horde,13934,Mightfish Steak,Food,Attack power,raid,0.0848,0.0839,809,true,true,2026-11-19
+2026-12-24,114,normal,horde,13935,Baked Salmon,Food,Spell power,raid,0.0737,0.065,2643,true,true,2026-11-19
+2026-12-24,114,normal,horde,15993,Thorium Grenade,Explosive,-,raid,0.5437,0.4,166,true,true,2026-11-19
+2026-12-24,114,normal,horde,16005,Dark Iron Bomb,Explosive,-,raid,4.9987,4.998,96,true,true,2026-11-19
+2026-12-24,114,normal,horde,16040,Arcane Bomb,Explosive,-,raid,18.6219,18.6218,25,false,false,2026-12-09
+2026-12-24,114,normal,horde,17222,Spider Sausage,Food,Stamina,both,0.0303,0.03,270,true,true,2026-11-19
+2026-12-24,114,normal,horde,17708,Elixir of Frost Power,Elixir,Frost,raid,0.6006,0.47,964,false,false,2026-12-15
+2026-12-24,114,normal,horde,18045,Tender Wolf Steak,Food,Agility,both,0.0341,0.0297,931,true,true,2026-11-19
+2026-12-24,114,normal,horde,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,1.4478,1,87,true,true,2026-11-19
+2026-12-24,114,normal,horde,18256,Imbued Vial,Input,Natural flasks,raid,0.5215,0.45,268,true,true,2026-11-19
+2026-12-24,114,normal,horde,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,3.7282,2.8939,858,false,false,2026-12-10
+2026-12-24,114,normal,horde,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.8691,0.41,1270,true,true,2026-11-19
+2026-12-24,114,normal,horde,18641,Dense Dynamite,Explosive,-,raid,0.2557,0.2,731,true,true,2026-11-19
+2026-12-24,114,normal,horde,20452,Smoked Desert Dumplings,Food,Strength,raid,0.2401,0.22,2724,true,true,2026-11-19
+2026-12-24,114,normal,horde,20520,Dark Rune,Rune / regen,Mana,raid,1.6592,1.3497,1359,true,true,2026-11-19
+2026-12-24,114,normal,horde,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.2684,0.15,808,true,true,2026-11-19
+2026-12-24,114,normal,horde,20750,Wizard Oil,Oil / stone,Spell power,both,1.1913,0.8045,1221,true,true,2026-11-19
+2026-12-24,114,normal,horde,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.3821,0.185,1636,true,true,2026-11-19
+2026-12-24,114,normal,horde,21546,Elixir of Holy Power,Elixir,Fire,raid,0.4163,0.3873,798,true,true,2026-11-19
+2026-12-24,114,normal,horde,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.2483,0.2398,549,true,true,2026-11-19
+2026-12-24,114,normal,horde,246948,Distilled Firewater,Elixir,Attack power,raid,1.5543,1.2,1179,true,true,2026-11-19
+2026-12-24,114,normal,horde,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.244,0.1948,609,true,true,2026-11-19
+2026-12-24,114,normal,horde,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0078,0.0015,1268,true,true,2026-11-19
+2026-12-24,114,normal,horde,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0069,0.0035,1279,true,true,2026-11-19
+2026-12-24,114,normal,horde,248821,Demonsage,Input,"Accuracy, Aggression",raid,1.8677,1.5,3084,true,true,2026-11-19
+2026-12-24,114,normal,horde,248822,Death Lotus,Input,Natural flasks,raid,0.6312,0.3498,1478,true,true,2026-11-19
+2026-12-24,114,normal,horde,248823,Marefoil,Input,"Precision, Swiftness",raid,1.826,1.6198,1855,true,true,2026-11-19
+2026-12-24,114,normal,horde,249869,Sunny Tea,Food,Healing,both,0.2438,0.1998,858,true,true,2026-11-19
+2026-12-24,114,normal,horde,249870,Sage's Tea,Food,Healing,raid,0.1228,0.0999,3987,true,true,2026-11-19
+2026-12-24,114,normal,horde,249875,Spicy Smoothie,Food,Spirit,both,0.4046,0.3855,175,true,true,2026-11-19
+2026-12-24,114,normal,horde,249876,Wicked Smoothie,Food,Spirit,raid,0.1869,0.1775,3051,true,true,2026-11-19
+2026-12-24,114,normal,horde,250065,Savory Stag Sliders,Food,Strength,both,0.0798,0.0798,386,true,true,2026-11-19
+2026-12-24,114,normal,horde,250067,Bat Hachee,Food,Intellect,raid,0.0912,0.087,1460,true,true,2026-11-19
+2026-12-24,114,normal,horde,250068,Savory Turtle Stew,Food,Stamina,raid,0.1247,0.121,2341,true,true,2026-11-19
+2026-12-24,114,normal,horde,250069,Flank au Poivre,Food,Agility,raid,0.1404,0.134,2385,true,true,2026-11-19
+2026-12-24,114,normal,horde,250070,Bear Bruscitti,Food,Strength,raid,0.0999,0.0999,1602,true,true,2026-11-19
+2026-12-24,114,normal,horde,250071,Steaming Stag Steak,Food,Strength,raid,0.1251,0.11,2716,true,true,2026-11-19
+2026-12-24,114,normal,horde,250072,Swiftstrike Steak,Food,Agility,raid,0.2348,0.1999,1632,true,true,2026-11-19
+2026-12-24,114,normal,horde,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.1314,0.1,2788,true,true,2026-11-19
+2026-12-24,114,normal,horde,250076,Raptor Rouladen,Food,Intellect,both,0.1035,0.0799,64,true,true,2026-11-19
+2026-12-24,114,normal,horde,250081,Clam Linguine,Food,Stamina,raid,0.1063,0.0902,3914,true,true,2026-11-22
+2026-12-24,114,normal,horde,250327,Potion of Predatory Senses,Potion,Utility,both,0.2184,0.2178,290,true,true,2026-11-19
+2026-12-24,114,normal,horde,250328,Elixir of Cunning,Elixir,Agility,raid,1.5723,1.4989,172,true,true,2026-11-19
+2026-12-24,114,normal,horde,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.5209,0.4969,1842,true,true,2026-11-19
+2026-12-24,114,normal,horde,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.4585,0.3735,1322,true,true,2026-11-19
+2026-12-24,114,normal,horde,250334,Elixir of Fortitude,Elixir,Max health,both,0.1806,0.1764,1192,true,true,2026-11-19
+2026-12-24,114,normal,horde,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.3615,0.3074,1358,true,true,2026-11-19
+2026-12-24,114,normal,horde,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,0.8854,0.7,860,true,true,2026-11-19
+2026-12-24,114,normal,horde,250337,Elixir of the Owl,Elixir,Crit,raid,1.3819,1.3298,742,true,true,2026-11-19
+2026-12-24,114,normal,horde,250338,Elixir of Sages,Elixir,Crit,raid,1.5757,1.3899,340,true,true,2026-11-19
+2026-12-24,114,normal,horde,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0306,0.0168,1091,true,true,2026-11-19
+2026-12-24,114,normal,horde,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0656,0.05,3544,true,true,2026-11-19
+2026-12-24,114,normal,horde,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.8383,0.655,1860,true,true,2026-11-19
+2026-12-24,114,normal,horde,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.0901,0.0529,2055,true,true,2026-11-19
+2026-12-24,114,normal,horde,250343,Elixir of Nature Power,Elixir,Nature,raid,0.621,0.5797,1159,true,true,2026-11-19
+2026-12-24,114,normal,horde,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.3855,0.3587,512,true,true,2026-11-19
+2026-12-24,114,normal,horde,250348,Elixir of the Whale,Elixir,Crit,raid,1.2824,1.2025,759,true,true,2026-11-19
+2026-12-24,114,normal,horde,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.5091,0.969,414,true,true,2026-11-19
+2026-12-24,114,normal,horde,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.1933,1.02,865,true,true,2026-11-19
+2026-12-24,114,normal,horde,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.0604,0.05,465,true,true,2026-11-19
+2026-12-24,114,normal,horde,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.0847,0.08,486,true,true,2026-11-19
+2026-12-24,114,normal,horde,250937,Major Spellblasting Potion,Potion,Spell damage,raid,0.9772,0.9195,1076,true,true,2026-11-19
+2026-12-24,114,normal,horde,250943,Major Frenzy Potion,Potion,Attack power,raid,0.9018,0.85,2053,true,true,2026-11-19
+2026-12-24,114,normal,horde,250949,Major Mender's Potion,Potion,Healing power,raid,0.6864,0.55,404,true,true,2026-11-19
+2026-12-24,114,normal,horde,250950,Potion of Venomous Blood,Potion,AoE damage,raid,0.9413,0.94,77,true,true,2026-11-19
+2026-12-24,114,normal,horde,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.869,0.8686,380,true,true,2026-11-19
+2026-12-24,114,normal,horde,250953,Dragonfire Potion,Potion,AoE damage,raid,0.3192,0.2999,306,true,true,2026-11-19
+2026-12-24,114,normal,horde,250954,Potion of Elemental Purging,Potion,Creature,raid,0.703,0.6988,225,true,true,2026-11-19
+2026-12-24,114,normal,horde,250955,Potion of Beast Slaying,Potion,Creature,raid,0.1315,0.09,661,true,true,2026-11-19
+2026-12-24,114,normal,horde,260814,SAF-T Clever Dynamite,Explosive,-,raid,1.9999,1.9997,81,true,true,2026-11-19
+2026-12-24,114,normal,horde,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,6.912,3.0409,45,true,true,2026-11-19
+2026-12-24,114,normal,horde,260817,EZ-Thro Dark Bomb,Explosive,-,raid,14.3407,4.9988,5,true,true,2026-11-24
+2026-12-24,114,normal,horde,260818,EZ-Thro Mana Bomb,Explosive,-,raid,25.3846,18,5,false,true,2026-12-08
+2026-12-24,114,normal,horde,274273,Flask of Natural Accuracy,Flask,-,raid,27.7551,27.509,73,false,false,2026-12-10
+2026-12-24,114,normal,horde,274274,Flask of Natural Aggression,Flask,-,raid,38.9372,34.0159,114,false,false,2026-12-10
+2026-12-24,114,normal,horde,274275,Flask of Natural Precision,Flask,-,raid,29.3723,26.855,101,false,false,2026-12-10
+2026-12-24,114,normal,horde,274276,Flask of Natural Swiftness,Flask,-,raid,35.6607,34,17,false,false,2026-12-10
+2026-12-24,114,normal,horde,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.1673,0.058,655,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.1381,0.1351,67,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,2459,Swiftness Potion,Potion,Utility,both,0.1448,0.115,350,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,2633,Jungle Remedy,Potion,Utility,leveling,0.0731,0.0641,131,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.9888,0.9886,60,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,3824,Shadow Oil,Oil / stone,Proc,raid,0.6238,0.4799,194,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.1041,0.0841,26,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.1328,0.119,165,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,3829,Frost Oil,Oil / stone,Proc,raid,0.676,0.4,80,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,5206,Bogling Root,Elixir,Physical damage,leveling,0.366,0.1699,151,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,5633,Great Rage Potion,Potion,Rage,both,0.0699,0.0604,29,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,5634,Free Action Potion,Potion,Utility,both,0.3722,0.3266,44,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,6373,Elixir of Fire Power,Elixir,Fire,both,0.1883,0.1,241,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,7676,Thistle Tea,Rune / regen,Energy,raid,0.1269,0.1075,453,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9036,Magic Resistance Potion,Potion,Protection,both,0.3967,0.3897,92,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9088,Gift of Arthas,Elixir,Damage taken,raid,0.7507,0.7498,56,true,true,2026-11-21
+2026-12-24,116,pvp,blackwater,9144,Wildvine Potion,Potion,Health and mana,both,0.4599,0.1498,12,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9155,Arcane Elixir,Elixir,Spell power,both,0.52,0.3093,161,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9172,Invisibility Potion,Potion,Utility,both,0.8279,0.7999,47,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.5687,0.3599,39,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9187,Elixir of Greater Agility,Elixir,Agility,both,0.2911,0.2399,321,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9206,Elixir of Greater Strength,Elixir,Strength,both,0.8281,0.8042,178,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9224,Potion of Demon Slaying,Potion,Creature,raid,1.2587,1.2586,24,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,9264,Elixir of Shadow Power,Elixir,Shadow,raid,1.5652,0.9946,241,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,10309,Scroll of Agility IV,Scroll,Agility,both,0.5296,0.4879,95,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,10646,Goblin Sapper Charge,Explosive,-,raid,0.9786,0.9786,31,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.032,0.0319,25,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,12217,Dragonbreath Chili,Chili,-,raid,0.9445,0.93,148,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.1726,0.13,198,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.138,0.12,153,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,12820,Winterfall Firewater,Elixir,Attack power,raid,1.5704,1.259,146,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13442,Mighty Rage Potion,Potion,Rage,raid,1.8301,1.0084,28,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13444,Major Mana Potion,Potion,Mana,raid,2.3758,1.359,240,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13445,Elixir of Greater Defense,Elixir,Armor,both,0.4183,0.185,87,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13446,Major Healing Potion,Potion,Healing,raid,0.3787,0.373,269,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,2.8605,1.0496,64,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.6403,0.6318,358,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,2.7479,2.1002,20,false,true,2026-11-20
+2026-12-24,116,pvp,blackwater,13454,Greater Arcane Elixir,Elixir,Spell power,raid,2.7813,1.8994,85,true,true,2026-11-22
+2026-12-24,116,pvp,blackwater,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.7622,0.709,290,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.9789,0.9787,48,false,true,2026-11-21
+2026-12-24,116,pvp,blackwater,13457,Greater Fire Protection Potion,Potion,Protection,raid,1.1657,1.11,30,false,true,2026-11-20
+2026-12-24,116,pvp,blackwater,13458,Greater Nature Protection Potion,Potion,Protection,raid,3.3012,2.5864,36,true,true,2026-11-21
+2026-12-24,116,pvp,blackwater,13459,Greater Shadow Protection Potion,Potion,Protection,raid,1.7483,1.748,55,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13461,Greater Arcane Protection Potion,Potion,Protection,raid,1.0033,0.96,40,true,true,2026-11-26
+2026-12-24,116,pvp,blackwater,13506,Flask of Petrification,Flask,-,raid,10.7891,9.89,6,false,true,2026-11-21
+2026-12-24,116,pvp,blackwater,13510,Flask of the Titans,Flask,-,raid,23.9823,20.9792,21,false,true,2026-12-06
+2026-12-24,116,pvp,blackwater,13511,Flask of Distilled Wisdom,Flask,-,raid,34.2153,19.9998,21,false,true,2026-11-25
+2026-12-24,116,pvp,blackwater,13512,Flask of Supreme Power,Flask,-,raid,20.9014,19.4971,50,false,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13513,Flask of Chromatic Resistance,Flask,-,raid,13.4276,12.9998,16,false,true,2026-11-25
+2026-12-24,116,pvp,blackwater,13928,Grilled Squid,Food,Crit,raid,0.0673,0.065,260,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13931,Nightfin Soup,Food,Spell power,raid,0.0414,0.0304,243,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0649,0.0588,729,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13933,Lobster Stew,Food,Spell power,raid,0.1094,0.1094,198,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13934,Mightfish Steak,Food,Attack power,raid,0.1569,0.1449,494,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,13935,Baked Salmon,Food,Spell power,raid,0.1366,0.125,249,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,15993,Thorium Grenade,Explosive,-,raid,0.8715,0.6597,8,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,16040,Arcane Bomb,Explosive,-,raid,13.1313,13.1313,1,false,false,2026-12-11
+2026-12-24,116,pvp,blackwater,17222,Spider Sausage,Food,Stamina,both,0.4603,0.185,190,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,17708,Elixir of Frost Power,Elixir,Frost,raid,1.2647,1.2099,90,false,false,2026-12-16
+2026-12-24,116,pvp,blackwater,18045,Tender Wolf Steak,Food,Agility,both,0.1124,0.07,169,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,3.99,3.99,14,false,true,2026-11-22
+2026-12-24,116,pvp,blackwater,18256,Imbued Vial,Input,Natural flasks,raid,0.9994,0.9994,15,true,true,2026-11-20
+2026-12-24,116,pvp,blackwater,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,5.6538,5.5,40,false,false,2026-12-11
+2026-12-24,116,pvp,blackwater,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.4049,0.3998,140,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,18641,Dense Dynamite,Explosive,-,raid,0.6129,0.6129,47,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,20452,Smoked Desert Dumplings,Food,Strength,raid,0.4408,0.3189,24,true,true,2026-11-24
+2026-12-24,116,pvp,blackwater,20520,Dark Rune,Rune / regen,Mana,raid,2.5845,2.3,240,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,1.0704,0.6749,16,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,20750,Wizard Oil,Oil / stone,Spell power,both,3.782,1.3683,49,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.589,0.5498,220,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,21546,Elixir of Holy Power,Elixir,Fire,raid,1.0205,0.8367,177,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.3799,0.375,172,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,246948,Distilled Firewater,Elixir,Attack power,raid,1.9783,1.89,3,false,true,2026-11-21
+2026-12-24,116,pvp,blackwater,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.2952,0.2949,3,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0625,0.061,117,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.3245,0.2915,238,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,248821,Demonsage,Input,"Accuracy, Aggression",raid,2.8106,2.2048,101,true,true,2026-11-20
+2026-12-24,116,pvp,blackwater,248822,Death Lotus,Input,Natural flasks,raid,1.9802,1.1389,260,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,248823,Marefoil,Input,"Precision, Swiftness",raid,2.4953,2.2099,82,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,249869,Sunny Tea,Food,Healing,both,0.6264,0.6264,92,false,true,2026-11-30
+2026-12-24,116,pvp,blackwater,249870,Sage's Tea,Food,Healing,raid,0.2101,0.159,365,true,true,2026-11-22
+2026-12-24,116,pvp,blackwater,249875,Spicy Smoothie,Food,Spirit,both,0.85,0.85,3,false,true,2026-11-21
+2026-12-24,116,pvp,blackwater,249876,Wicked Smoothie,Food,Spirit,raid,0.248,0.2444,214,true,true,2026-11-21
+2026-12-24,116,pvp,blackwater,250065,Savory Stag Sliders,Food,Strength,both,0.1862,0.1799,196,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250067,Bat Hachee,Food,Intellect,raid,0.2299,0.2099,499,true,true,2026-11-21
+2026-12-24,116,pvp,blackwater,250068,Savory Turtle Stew,Food,Stamina,raid,0.265,0.22,165,true,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250069,Flank au Poivre,Food,Agility,raid,0.2292,0.19,138,true,true,2026-11-26
+2026-12-24,116,pvp,blackwater,250070,Bear Bruscitti,Food,Strength,raid,0.3014,0.2598,235,true,true,2026-11-27
+2026-12-24,116,pvp,blackwater,250071,Steaming Stag Steak,Food,Strength,raid,0.3471,0.3422,295,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250072,Swiftstrike Steak,Food,Agility,raid,1.0912,0.6596,89,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.2499,0.2099,130,false,true,2026-11-24
+2026-12-24,116,pvp,blackwater,250076,Raptor Rouladen,Food,Intellect,both,0.24,0.24,24,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250081,Clam Linguine,Food,Stamina,raid,0.1532,0.1491,195,true,true,2026-11-24
+2026-12-24,116,pvp,blackwater,250328,Elixir of Cunning,Elixir,Agility,raid,2.6414,2,11,false,true,2026-11-22
+2026-12-24,116,pvp,blackwater,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.909,0.8827,143,false,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.6947,0.6764,240,false,true,2026-11-22
+2026-12-24,116,pvp,blackwater,250334,Elixir of Fortitude,Elixir,Max health,both,0.4711,0.3898,143,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.7125,0.6983,284,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,1.7302,1.4999,14,false,true,2026-11-24
+2026-12-24,116,pvp,blackwater,250337,Elixir of the Owl,Elixir,Crit,raid,2.7978,2.7733,59,false,true,2026-11-22
+2026-12-24,116,pvp,blackwater,250338,Elixir of Sages,Elixir,Crit,raid,2.6001,2.4544,52,false,true,2026-11-24
+2026-12-24,116,pvp,blackwater,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.1846,0.1667,38,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.1591,0.1498,118,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,1.2299,1.2,320,false,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.2634,0.2596,98,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250343,Elixir of Nature Power,Elixir,Nature,raid,1.4321,0.6008,66,false,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.9487,0.9411,42,false,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250348,Elixir of the Whale,Elixir,Crit,raid,2.2966,2.2953,98,false,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,2.1127,2.111,43,false,true,2026-11-23
+2026-12-24,116,pvp,blackwater,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.9883,1.8499,38,true,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.175,0.1467,316,true,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.3193,0.2381,156,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.5852,1.5732,82,false,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250943,Major Frenzy Potion,Potion,Attack power,raid,2.538,1.1997,51,false,true,2026-11-19
+2026-12-24,116,pvp,blackwater,250949,Major Mender's Potion,Potion,Healing power,raid,1.7553,1.7547,130,false,true,2026-12-04
+2026-12-24,116,pvp,blackwater,250950,Potion of Venomous Blood,Potion,AoE damage,raid,1.5099,1.5099,4,false,true,2026-11-24
+2026-12-24,116,pvp,blackwater,250951,Caustic Smog Potion,Potion,AoE damage,raid,1.1922,1.1921,19,false,false,2026-11-22
+2026-12-24,116,pvp,blackwater,250953,Dragonfire Potion,Potion,AoE damage,raid,0.8592,0.8029,6,true,true,2026-11-20
+2026-12-24,116,pvp,blackwater,250954,Potion of Elemental Purging,Potion,Creature,raid,1.8952,1.8942,25,false,false,2026-11-21
+2026-12-24,116,pvp,blackwater,250955,Potion of Beast Slaying,Potion,Creature,raid,0.412,0.309,188,true,true,2026-11-19
+2026-12-24,116,pvp,blackwater,260814,SAF-T Clever Dynamite,Explosive,-,raid,2.885,2.8697,16,false,true,2026-11-24
+2026-12-24,116,pvp,blackwater,274273,Flask of Natural Accuracy,Flask,-,raid,49.0768,47.9999,4,false,false,2026-12-10
+2026-12-24,116,pvp,blackwater,274274,Flask of Natural Aggression,Flask,-,raid,70.0588,69.9998,3,false,false,2026-12-12
+2026-12-24,116,pvp,blackwater,274275,Flask of Natural Precision,Flask,-,raid,53.6923,50,7,false,false,2026-12-12
+2026-12-24,116,pvp,blackwater,274276,Flask of Natural Swiftness,Flask,-,raid,68.6798,59,1,false,false,2026-12-11
+2026-12-24,116,pvp,blackwater,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.1837,0.1489,28,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0299,0.0173,965,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,2459,Swiftness Potion,Potion,Utility,both,0.0921,0.0499,140,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,2633,Jungle Remedy,Potion,Utility,leveling,0.0329,0.03,81,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.8985,0.7425,12,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,3824,Shadow Oil,Oil / stone,Proc,raid,0.3151,0.2967,622,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.1,0.09,103,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0508,0.0489,121,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,3829,Frost Oil,Oil / stone,Proc,raid,0.4574,0.2097,63,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,5206,Bogling Root,Elixir,Physical damage,leveling,0.2693,0.2693,211,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,5633,Great Rage Potion,Potion,Rage,both,0.1093,0.09,142,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,5634,Free Action Potion,Potion,Utility,both,0.1417,0.12,22,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,6373,Elixir of Fire Power,Elixir,Fire,both,0.0502,0.0291,210,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,7676,Thistle Tea,Rune / regen,Energy,raid,0.0463,0.039,295,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9036,Magic Resistance Potion,Potion,Protection,both,0.2191,0.208,129,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9088,Gift of Arthas,Elixir,Damage taken,raid,0.8301,0.829,62,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9144,Wildvine Potion,Potion,Health and mana,both,0.2243,0.1548,62,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9155,Arcane Elixir,Elixir,Spell power,both,0.6814,0.3999,113,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9172,Invisibility Potion,Potion,Utility,both,0.7783,0.7644,151,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.608,0.4,148,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1956,0.1892,141,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9206,Elixir of Greater Strength,Elixir,Strength,both,0.805,0.7668,174,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9224,Potion of Demon Slaying,Potion,Creature,raid,0.9797,0.9759,85,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,9264,Elixir of Shadow Power,Elixir,Shadow,raid,1.0847,1.0682,154,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,10309,Scroll of Agility IV,Scroll,Agility,both,0.3176,0.19,56,false,true,2026-11-19
+2026-12-24,117,normal,blackwater,10646,Goblin Sapper Charge,Explosive,-,raid,0.7602,0.6969,23,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.0584,0.0569,119,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,12217,Dragonbreath Chili,Chili,-,raid,0.4598,0.4563,149,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.0953,0.0777,792,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.1561,0.0884,132,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,12820,Winterfall Firewater,Elixir,Attack power,raid,2.1335,1.09,181,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13442,Mighty Rage Potion,Potion,Rage,raid,0.9793,0.9789,18,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13444,Major Mana Potion,Potion,Mana,raid,1.221,1,165,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13445,Elixir of Greater Defense,Elixir,Armor,both,0.2694,0.09,71,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13446,Major Healing Potion,Potion,Healing,raid,0.3458,0.33,702,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.6838,0.67,21,true,true,2026-11-21
+2026-12-24,117,normal,blackwater,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.7346,0.53,236,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.4583,1.25,7,false,true,2026-11-19
+2026-12-24,117,normal,blackwater,13454,Greater Arcane Elixir,Elixir,Spell power,raid,2.0668,1.7598,69,false,true,2026-11-19
+2026-12-24,117,normal,blackwater,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.9897,0.9,42,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.6761,0.67,50,false,true,2026-11-24
+2026-12-24,117,normal,blackwater,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.9403,0.9,76,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13458,Greater Nature Protection Potion,Potion,Protection,raid,1.5906,1.5899,25,false,true,2026-11-22
+2026-12-24,117,normal,blackwater,13459,Greater Shadow Protection Potion,Potion,Protection,raid,1.3291,1.1799,107,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13461,Greater Arcane Protection Potion,Potion,Protection,raid,1.4352,1.19,22,false,true,2026-11-27
+2026-12-24,117,normal,blackwater,13506,Flask of Petrification,Flask,-,raid,14.9998,14.9998,3,false,true,2026-12-07
+2026-12-24,117,normal,blackwater,13510,Flask of the Titans,Flask,-,raid,24.1536,19,13,false,true,2026-11-27
+2026-12-24,117,normal,blackwater,13511,Flask of Distilled Wisdom,Flask,-,raid,24.4546,24.18,21,false,true,2026-11-28
+2026-12-24,117,normal,blackwater,13512,Flask of Supreme Power,Flask,-,raid,26.1864,20.9999,11,false,true,2026-11-23
+2026-12-24,117,normal,blackwater,13513,Flask of Chromatic Resistance,Flask,-,raid,27.1926,25,4,false,true,2026-11-22
+2026-12-24,117,normal,blackwater,13928,Grilled Squid,Food,Crit,raid,0.034,0.0325,227,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13931,Nightfin Soup,Food,Spell power,raid,0.0586,0.0237,643,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0398,0.0355,345,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13933,Lobster Stew,Food,Spell power,raid,0.0857,0.0828,2343,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13934,Mightfish Steak,Food,Attack power,raid,0.1577,0.149,92,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,13935,Baked Salmon,Food,Spell power,raid,0.0951,0.0939,322,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,15993,Thorium Grenade,Explosive,-,raid,0.6,0.6,64,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,16005,Dark Iron Bomb,Explosive,-,raid,5.3681,4.0632,2,false,true,2026-11-27
+2026-12-24,117,normal,blackwater,17222,Spider Sausage,Food,Stamina,both,0.0489,0.0485,78,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,17708,Elixir of Frost Power,Elixir,Frost,raid,0.6398,0.45,40,false,false,2026-12-15
+2026-12-24,117,normal,blackwater,18045,Tender Wolf Steak,Food,Agility,both,0.0919,0.0622,391,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.9983,2.9899,19,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,18256,Imbued Vial,Input,Natural flasks,raid,0.671,0.64,21,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,3.75,3.75,1,false,false,2026-12-14
+2026-12-24,117,normal,blackwater,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.2237,0.2,127,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,18641,Dense Dynamite,Explosive,-,raid,0.3,0.3,48,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,20452,Smoked Desert Dumplings,Food,Strength,raid,0.3,0.3,51,true,true,2026-11-22
+2026-12-24,117,normal,blackwater,20520,Dark Rune,Rune / regen,Mana,raid,1.4167,1.264,228,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.6292,0.4592,30,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,20750,Wizard Oil,Oil / stone,Spell power,both,1.1874,0.9,21,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.3153,0.01,310,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,21546,Elixir of Holy Power,Elixir,Fire,raid,0.6759,0.5,139,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.5137,0.3,142,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,246948,Distilled Firewater,Elixir,Attack power,raid,2.3853,1.8115,77,false,true,2026-11-20
+2026-12-24,117,normal,blackwater,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.5,0.5,18,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.1053,0.0095,330,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0294,0.0246,208,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,248821,Demonsage,Input,"Accuracy, Aggression",raid,1.9855,1.7567,317,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,248822,Death Lotus,Input,Natural flasks,raid,0.6405,0.22,126,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,248823,Marefoil,Input,"Precision, Swiftness",raid,1.5853,1.5699,198,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,249869,Sunny Tea,Food,Healing,both,0.387,0.31,136,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,249870,Sage's Tea,Food,Healing,raid,0.1728,0.1494,416,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,249876,Wicked Smoothie,Food,Spirit,raid,0.25,0.25,30,true,true,2026-11-26
+2026-12-24,117,normal,blackwater,250065,Savory Stag Sliders,Food,Strength,both,0.1195,0.1025,95,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250067,Bat Hachee,Food,Intellect,raid,0.2429,0.1519,165,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250068,Savory Turtle Stew,Food,Stamina,raid,0.1874,0.1799,175,true,true,2026-11-22
+2026-12-24,117,normal,blackwater,250069,Flank au Poivre,Food,Agility,raid,0.2754,0.22,204,true,true,2026-11-21
+2026-12-24,117,normal,blackwater,250070,Bear Bruscitti,Food,Strength,raid,0.2621,0.2236,182,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250071,Steaming Stag Steak,Food,Strength,raid,0.2824,0.1469,239,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,250072,Swiftstrike Steak,Food,Agility,raid,0.4262,0.2998,386,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.2379,0.1993,65,true,true,2026-11-22
+2026-12-24,117,normal,blackwater,250076,Raptor Rouladen,Food,Intellect,both,0.1491,0.1489,112,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250081,Clam Linguine,Food,Stamina,raid,0.1578,0.1232,166,true,true,2026-11-27
+2026-12-24,117,normal,blackwater,250327,Potion of Predatory Senses,Potion,Utility,both,1.9986,1.99,15,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,250328,Elixir of Cunning,Elixir,Agility,raid,2.3054,2.2989,89,true,true,2026-11-28
+2026-12-24,117,normal,blackwater,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.9085,0.9082,160,true,true,2026-11-22
+2026-12-24,117,normal,blackwater,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.9814,0.7694,146,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,250334,Elixir of Fortitude,Elixir,Max health,both,0.381,0.3501,17,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.6023,0.6021,83,true,true,2026-11-21
+2026-12-24,117,normal,blackwater,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,1.1899,1.1899,15,true,true,2026-11-23
+2026-12-24,117,normal,blackwater,250337,Elixir of the Owl,Elixir,Crit,raid,1.6981,1.6897,77,false,true,2026-11-23
+2026-12-24,117,normal,blackwater,250338,Elixir of Sages,Elixir,Crit,raid,1.8223,1.77,29,false,true,2026-11-24
+2026-12-24,117,normal,blackwater,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0862,0.0669,157,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0783,0.0645,188,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,1.026,1.0199,108,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.1091,0.1,127,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250343,Elixir of Nature Power,Elixir,Nature,raid,1.2828,0.8995,63,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.6998,0.6995,104,true,true,2026-11-22
+2026-12-24,117,normal,blackwater,250348,Elixir of the Whale,Elixir,Crit,raid,1.7967,1.7898,44,true,true,2026-11-27
+2026-12-24,117,normal,blackwater,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.6568,1.6566,35,false,true,2026-11-24
+2026-12-24,117,normal,blackwater,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.39,1.25,30,true,true,2026-11-20
+2026-12-24,117,normal,blackwater,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.0996,0.0995,94,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.174,0.15,24,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.5152,1.39,46,true,true,2026-11-26
+2026-12-24,117,normal,blackwater,250943,Major Frenzy Potion,Potion,Attack power,raid,1.4613,1.3995,71,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,250949,Major Mender's Potion,Potion,Healing power,raid,1.03,0.9799,148,false,true,2026-11-23
+2026-12-24,117,normal,blackwater,250950,Potion of Venomous Blood,Potion,AoE damage,raid,2.2207,2.19,14,true,true,2026-11-30
+2026-12-24,117,normal,blackwater,250951,Caustic Smog Potion,Potion,AoE damage,raid,1.9999,1.9999,29,false,true,2026-12-01
+2026-12-24,117,normal,blackwater,250953,Dragonfire Potion,Potion,AoE damage,raid,0.8424,0.8423,35,true,true,2026-11-27
+2026-12-24,117,normal,blackwater,250954,Potion of Elemental Purging,Potion,Creature,raid,0.9811,0.9594,31,false,true,2026-11-26
+2026-12-24,117,normal,blackwater,250955,Potion of Beast Slaying,Potion,Creature,raid,0.1273,0.085,52,true,true,2026-11-19
+2026-12-24,117,normal,blackwater,260814,SAF-T Clever Dynamite,Explosive,-,raid,2,2,10,false,true,2026-11-22
+2026-12-24,117,normal,blackwater,274273,Flask of Natural Accuracy,Flask,-,raid,35.9999,35.9999,4,false,false,2026-12-10
+2026-12-24,117,normal,blackwater,274274,Flask of Natural Aggression,Flask,-,raid,48,48,2,false,false,2026-12-10
+2026-12-24,117,normal,blackwater,274275,Flask of Natural Precision,Flask,-,raid,40,39.9998,12,false,false,2026-12-10
+2026-12-24,117,normal,blackwater,274276,Flask of Natural Swiftness,Flask,-,raid,39.8331,38.9998,12,false,false,2026-12-11
+2026-12-24,117,normal,blackwater,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.14,0.1398,40,true,true,2026-11-20
+2026-12-24,119,rp,alliance,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0094,0.0048,308,true,true,2026-11-19
+2026-12-24,119,rp,alliance,2459,Swiftness Potion,Potion,Utility,both,0.0675,0.05,1237,true,true,2026-11-19
+2026-12-24,119,rp,alliance,2633,Jungle Remedy,Potion,Utility,leveling,0.0598,0.0498,95,true,true,2026-11-19
+2026-12-24,119,rp,alliance,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.8884,0.87,163,true,true,2026-11-19
+2026-12-24,119,rp,alliance,3824,Shadow Oil,Oil / stone,Proc,raid,0.2788,0.275,466,true,true,2026-11-19
+2026-12-24,119,rp,alliance,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.0869,0.0825,222,true,true,2026-11-19
+2026-12-24,119,rp,alliance,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0811,0.065,183,true,true,2026-11-19
+2026-12-24,119,rp,alliance,3829,Frost Oil,Oil / stone,Proc,raid,0.2094,0.14,37,true,true,2026-11-19
+2026-12-24,119,rp,alliance,5206,Bogling Root,Elixir,Physical damage,leveling,0.0367,0.0341,82,true,true,2026-11-19
+2026-12-24,119,rp,alliance,5633,Great Rage Potion,Potion,Rage,both,0.0309,0.0275,196,true,true,2026-11-19
+2026-12-24,119,rp,alliance,5634,Free Action Potion,Potion,Utility,both,0.1807,0.1215,695,true,true,2026-11-19
+2026-12-24,119,rp,alliance,6373,Elixir of Fire Power,Elixir,Fire,both,0.0104,0.005,591,true,true,2026-11-19
+2026-12-24,119,rp,alliance,7676,Thistle Tea,Rune / regen,Energy,raid,0.1229,0.04,677,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9036,Magic Resistance Potion,Potion,Protection,both,0.3778,0.1999,107,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9088,Gift of Arthas,Elixir,Damage taken,raid,0.528,0.3,477,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9144,Wildvine Potion,Potion,Health and mana,both,0.2249,0.2,83,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9155,Arcane Elixir,Elixir,Spell power,both,0.2881,0.2485,77,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9172,Invisibility Potion,Potion,Utility,both,0.4087,0.4,49,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.5581,0.12,164,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1426,0.1225,203,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9206,Elixir of Greater Strength,Elixir,Strength,both,0.4735,0.4298,243,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9224,Potion of Demon Slaying,Potion,Creature,raid,0.9704,0.8775,109,true,true,2026-11-19
+2026-12-24,119,rp,alliance,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.6555,0.4,251,true,true,2026-11-19
+2026-12-24,119,rp,alliance,10309,Scroll of Agility IV,Scroll,Agility,both,0.2384,0.0898,24,true,true,2026-11-19
+2026-12-24,119,rp,alliance,10646,Goblin Sapper Charge,Explosive,-,raid,0.9628,0.9402,186,true,true,2026-11-19
+2026-12-24,119,rp,alliance,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.0313,0.0313,57,true,true,2026-11-19
+2026-12-24,119,rp,alliance,12217,Dragonbreath Chili,Chili,-,raid,0.1826,0.17,485,true,true,2026-11-19
+2026-12-24,119,rp,alliance,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.0901,0.0643,250,true,true,2026-11-19
+2026-12-24,119,rp,alliance,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.0809,0.07,570,true,true,2026-11-19
+2026-12-24,119,rp,alliance,12820,Winterfall Firewater,Elixir,Attack power,raid,0.979,0.76,91,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13442,Mighty Rage Potion,Potion,Rage,raid,0.7961,0.5099,475,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13444,Major Mana Potion,Potion,Mana,raid,0.9558,0.8,432,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13445,Elixir of Greater Defense,Elixir,Armor,both,0.1852,0.0999,761,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13446,Major Healing Potion,Potion,Healing,raid,0.2795,0.2499,193,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.6038,0.5989,192,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.3818,0.3548,349,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.0375,1.011,44,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.066,1.05,290,true,true,2026-11-22
+2026-12-24,119,rp,alliance,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.3581,0.3321,161,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.5,0.5,93,true,true,2026-11-29
+2026-12-24,119,rp,alliance,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.6406,0.557,448,true,true,2026-11-20
+2026-12-24,119,rp,alliance,13458,Greater Nature Protection Potion,Potion,Protection,raid,0.6736,0.6,143,true,true,2026-11-25
+2026-12-24,119,rp,alliance,13459,Greater Shadow Protection Potion,Potion,Protection,raid,0.8954,0.8,166,true,true,2026-11-22
+2026-12-24,119,rp,alliance,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.835,0.835,68,true,true,2026-11-25
+2026-12-24,119,rp,alliance,13506,Flask of Petrification,Flask,-,raid,9.5,9.5,2,false,true,2026-12-06
+2026-12-24,119,rp,alliance,13510,Flask of the Titans,Flask,-,raid,12.0056,11.0096,88,true,true,2026-11-28
+2026-12-24,119,rp,alliance,13511,Flask of Distilled Wisdom,Flask,-,raid,12.9642,12.964,44,true,true,2026-11-25
+2026-12-24,119,rp,alliance,13512,Flask of Supreme Power,Flask,-,raid,11.7829,11.4894,93,true,true,2026-11-21
+2026-12-24,119,rp,alliance,13513,Flask of Chromatic Resistance,Flask,-,raid,8,8,28,false,true,2026-12-05
+2026-12-24,119,rp,alliance,13928,Grilled Squid,Food,Crit,raid,0.0421,0.04,592,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13931,Nightfin Soup,Food,Spell power,raid,0.1143,0.1,575,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.2018,0.0249,1355,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13933,Lobster Stew,Food,Spell power,raid,0.09,0.08,1868,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13934,Mightfish Steak,Food,Attack power,raid,0.1999,0.1999,156,true,true,2026-11-19
+2026-12-24,119,rp,alliance,13935,Baked Salmon,Food,Spell power,raid,0.0796,0.065,635,true,true,2026-11-19
+2026-12-24,119,rp,alliance,15993,Thorium Grenade,Explosive,-,raid,0.9999,0.9,58,true,true,2026-11-22
+2026-12-24,119,rp,alliance,16005,Dark Iron Bomb,Explosive,-,raid,2.6309,2.19,10,true,true,2026-11-24
+2026-12-24,119,rp,alliance,17222,Spider Sausage,Food,Stamina,both,0.0928,0.0399,183,true,true,2026-11-19
+2026-12-24,119,rp,alliance,17708,Elixir of Frost Power,Elixir,Frost,raid,0.5846,0.34,76,false,false,2026-12-15
+2026-12-24,119,rp,alliance,18045,Tender Wolf Steak,Food,Agility,both,0.0543,0.052,648,true,true,2026-11-19
+2026-12-24,119,rp,alliance,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,1.7272,0.99,7,true,true,2026-11-20
+2026-12-24,119,rp,alliance,18256,Imbued Vial,Input,Natural flasks,raid,0.45,0.23,3,true,true,2026-11-19
+2026-12-24,119,rp,alliance,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,6.6416,6.5,34,false,false,2026-12-23
+2026-12-24,119,rp,alliance,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.1755,0.04,45,true,true,2026-11-19
+2026-12-24,119,rp,alliance,18641,Dense Dynamite,Explosive,-,raid,0.4185,0.1986,60,true,true,2026-11-22
+2026-12-24,119,rp,alliance,20452,Smoked Desert Dumplings,Food,Strength,raid,0.2866,0.04,67,true,true,2026-11-19
+2026-12-24,119,rp,alliance,20520,Dark Rune,Rune / regen,Mana,raid,1.1976,0.7599,131,true,true,2026-11-19
+2026-12-24,119,rp,alliance,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.6861,0.15,180,true,true,2026-11-19
+2026-12-24,119,rp,alliance,20750,Wizard Oil,Oil / stone,Spell power,both,0.6898,0.6,107,true,true,2026-11-19
+2026-12-24,119,rp,alliance,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.0709,0.03,223,true,true,2026-11-19
+2026-12-24,119,rp,alliance,21546,Elixir of Holy Power,Elixir,Fire,raid,0.3834,0.38,288,true,true,2026-11-19
+2026-12-24,119,rp,alliance,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.311,0.255,329,true,true,2026-11-19
+2026-12-24,119,rp,alliance,246948,Distilled Firewater,Elixir,Attack power,raid,1.1061,1.09,221,true,true,2026-11-22
+2026-12-24,119,rp,alliance,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.1723,0.1529,26,true,true,2026-11-19
+2026-12-24,119,rp,alliance,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0061,0.005,456,true,true,2026-11-19
+2026-12-24,119,rp,alliance,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0081,0.0039,302,true,true,2026-11-19
+2026-12-24,119,rp,alliance,248821,Demonsage,Input,"Accuracy, Aggression",raid,2.0645,1.5,319,true,true,2026-11-19
+2026-12-24,119,rp,alliance,248822,Death Lotus,Input,Natural flasks,raid,0.4851,0.2979,280,true,true,2026-11-19
+2026-12-24,119,rp,alliance,248823,Marefoil,Input,"Precision, Swiftness",raid,0.9912,0.95,101,true,true,2026-11-19
+2026-12-24,119,rp,alliance,249869,Sunny Tea,Food,Healing,both,0.2155,0.2,54,true,true,2026-11-19
+2026-12-24,119,rp,alliance,249870,Sage's Tea,Food,Healing,raid,0.2047,0.15,1734,true,true,2026-11-19
+2026-12-24,119,rp,alliance,249875,Spicy Smoothie,Food,Spirit,both,0.2499,0.205,37,true,true,2026-11-21
+2026-12-24,119,rp,alliance,249876,Wicked Smoothie,Food,Spirit,raid,0.1783,0.1781,202,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250065,Savory Stag Sliders,Food,Strength,both,0.2329,0.1498,342,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250067,Bat Hachee,Food,Intellect,raid,0.3283,0.22,188,true,true,2026-11-26
+2026-12-24,119,rp,alliance,250068,Savory Turtle Stew,Food,Stamina,raid,0.1757,0.1595,308,true,true,2026-11-23
+2026-12-24,119,rp,alliance,250069,Flank au Poivre,Food,Agility,raid,0.2598,0.2598,741,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250070,Bear Bruscitti,Food,Strength,raid,0.1156,0.0848,316,true,true,2026-11-26
+2026-12-24,119,rp,alliance,250071,Steaming Stag Steak,Food,Strength,raid,0.29,0.2105,22,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250072,Swiftstrike Steak,Food,Agility,raid,0.2689,0.229,614,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.199,0.199,237,false,true,2026-12-06
+2026-12-24,119,rp,alliance,250076,Raptor Rouladen,Food,Intellect,both,0.2669,0.18,36,false,true,2026-11-19
+2026-12-24,119,rp,alliance,250081,Clam Linguine,Food,Stamina,raid,0.1109,0.1109,197,true,true,2026-11-28
+2026-12-24,119,rp,alliance,250327,Potion of Predatory Senses,Potion,Utility,both,0.1319,0.0804,21,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250328,Elixir of Cunning,Elixir,Agility,raid,1.4776,0.94,27,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.799,0.4352,158,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.4095,0.3942,112,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250334,Elixir of Fortitude,Elixir,Max health,both,0.1632,0.1,306,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.4556,0.4492,407,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,1,0.8999,67,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250337,Elixir of the Owl,Elixir,Crit,raid,1.6997,0.9999,65,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250338,Elixir of Sages,Elixir,Crit,raid,1.1296,1.129,38,true,true,2026-11-28
+2026-12-24,119,rp,alliance,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0261,0.0199,361,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0875,0.0829,666,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.7406,0.5194,219,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.1285,0.1259,924,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250343,Elixir of Nature Power,Elixir,Nature,raid,0.7853,0.78,285,true,true,2026-11-22
+2026-12-24,119,rp,alliance,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,1.0076,0.99,29,true,true,2026-11-22
+2026-12-24,119,rp,alliance,250348,Elixir of the Whale,Elixir,Crit,raid,0.9605,0.8897,77,true,true,2026-11-20
+2026-12-24,119,rp,alliance,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,0.9283,0.8081,31,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.0096,0.9989,337,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.1342,0.1312,94,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.3201,0.3201,95,false,true,2026-11-19
+2026-12-24,119,rp,alliance,250937,Major Spellblasting Potion,Potion,Spell damage,raid,0.9956,0.9948,213,true,true,2026-11-21
+2026-12-24,119,rp,alliance,250943,Major Frenzy Potion,Potion,Attack power,raid,0.7653,0.7415,330,true,true,2026-11-22
+2026-12-24,119,rp,alliance,250949,Major Mender's Potion,Potion,Healing power,raid,0.2776,0.2698,114,false,true,2026-12-05
+2026-12-24,119,rp,alliance,250950,Potion of Venomous Blood,Potion,AoE damage,raid,2.403,1,40,false,true,2026-11-30
+2026-12-24,119,rp,alliance,250951,Caustic Smog Potion,Potion,AoE damage,raid,1.0199,0.9998,124,false,true,2026-11-19
+2026-12-24,119,rp,alliance,250953,Dragonfire Potion,Potion,AoE damage,raid,0.4369,0.35,85,true,true,2026-11-19
+2026-12-24,119,rp,alliance,250954,Potion of Elemental Purging,Potion,Creature,raid,0.6603,0.501,126,true,true,2026-11-21
+2026-12-24,119,rp,alliance,250955,Potion of Beast Slaying,Potion,Creature,raid,0.1217,0.0739,169,true,true,2026-11-19
+2026-12-24,119,rp,alliance,260814,SAF-T Clever Dynamite,Explosive,-,raid,3.7957,3.7957,58,false,true,2026-11-30
+2026-12-24,119,rp,alliance,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,4,4,9,false,true,2026-12-01
+2026-12-24,119,rp,alliance,274273,Flask of Natural Accuracy,Flask,-,raid,26,26,6,false,false,2026-12-10
+2026-12-24,119,rp,alliance,274274,Flask of Natural Aggression,Flask,-,raid,38,38,9,false,false,2026-12-11
+2026-12-24,119,rp,alliance,274275,Flask of Natural Precision,Flask,-,raid,25.8132,25.4,8,false,false,2026-12-11
+2026-12-24,119,rp,alliance,274276,Flask of Natural Swiftness,Flask,-,raid,26.7288,23.9998,1,false,false,2026-12-13
+2026-12-24,119,rp,alliance,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.0681,0.04,24,true,true,2026-11-19
+2026-12-24,120,rp,horde,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0057,0.003,297,true,true,2026-11-19
+2026-12-24,120,rp,horde,2459,Swiftness Potion,Potion,Utility,both,0.0423,0.024,413,true,true,2026-11-19
+2026-12-24,120,rp,horde,2633,Jungle Remedy,Potion,Utility,leveling,0.0319,0.0225,13,true,true,2026-11-19
+2026-12-24,120,rp,horde,3387,Limited Invulnerability Potion,Potion,Utility,raid,1.1583,0.949,223,true,true,2026-11-19
+2026-12-24,120,rp,horde,3824,Shadow Oil,Oil / stone,Proc,raid,0.3129,0.2499,571,true,true,2026-11-19
+2026-12-24,120,rp,horde,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.073,0.069,237,true,true,2026-11-19
+2026-12-24,120,rp,horde,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0768,0.0699,502,true,true,2026-11-19
+2026-12-24,120,rp,horde,3829,Frost Oil,Oil / stone,Proc,raid,0.1721,0.15,170,true,true,2026-11-19
+2026-12-24,120,rp,horde,5633,Great Rage Potion,Potion,Rage,both,0.0511,0.04,128,true,true,2026-11-19
+2026-12-24,120,rp,horde,5634,Free Action Potion,Potion,Utility,both,0.0991,0.09,358,true,true,2026-11-19
+2026-12-24,120,rp,horde,6373,Elixir of Fire Power,Elixir,Fire,both,0.0109,0.0089,371,true,true,2026-11-19
+2026-12-24,120,rp,horde,7676,Thistle Tea,Rune / regen,Energy,raid,0.0524,0.0499,707,true,true,2026-11-19
+2026-12-24,120,rp,horde,9036,Magic Resistance Potion,Potion,Protection,both,0.125,0.0949,51,true,true,2026-11-19
+2026-12-24,120,rp,horde,9088,Gift of Arthas,Elixir,Damage taken,raid,0.518,0.416,154,true,true,2026-11-19
+2026-12-24,120,rp,horde,9144,Wildvine Potion,Potion,Health and mana,both,0.1998,0.1975,231,true,true,2026-11-19
+2026-12-24,120,rp,horde,9155,Arcane Elixir,Elixir,Spell power,both,0.2408,0.2293,451,true,true,2026-11-19
+2026-12-24,120,rp,horde,9172,Invisibility Potion,Potion,Utility,both,0.393,0.28,47,true,true,2026-11-19
+2026-12-24,120,rp,horde,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.1386,0.13,140,true,true,2026-11-19
+2026-12-24,120,rp,horde,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1207,0.1,377,true,true,2026-11-19
+2026-12-24,120,rp,horde,9206,Elixir of Greater Strength,Elixir,Strength,both,0.473,0.45,160,true,true,2026-11-19
+2026-12-24,120,rp,horde,9224,Potion of Demon Slaying,Potion,Creature,raid,1.3999,1.259,59,true,true,2026-11-19
+2026-12-24,120,rp,horde,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.6781,0.5,184,true,true,2026-11-19
+2026-12-24,120,rp,horde,10309,Scroll of Agility IV,Scroll,Agility,both,0.3283,0.2,9,false,true,2026-11-19
+2026-12-24,120,rp,horde,10646,Goblin Sapper Charge,Explosive,-,raid,0.69,0.69,35,true,true,2026-11-19
+2026-12-24,120,rp,horde,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.03,0.0297,20,true,true,2026-11-19
+2026-12-24,120,rp,horde,12217,Dragonbreath Chili,Chili,-,raid,0.1815,0.18,469,true,true,2026-11-19
+2026-12-24,120,rp,horde,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.0919,0.07,392,true,true,2026-11-19
+2026-12-24,120,rp,horde,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.0698,0.0594,157,true,true,2026-11-19
+2026-12-24,120,rp,horde,12820,Winterfall Firewater,Elixir,Attack power,raid,1.0693,0.5699,160,true,true,2026-11-19
+2026-12-24,120,rp,horde,13442,Mighty Rage Potion,Potion,Rage,raid,0.6397,0.6368,146,true,true,2026-11-19
+2026-12-24,120,rp,horde,13444,Major Mana Potion,Potion,Mana,raid,0.794,0.5598,308,true,true,2026-11-19
+2026-12-24,120,rp,horde,13445,Elixir of Greater Defense,Elixir,Armor,both,0.0893,0.08,336,true,true,2026-11-19
+2026-12-24,120,rp,horde,13446,Major Healing Potion,Potion,Healing,raid,0.2649,0.196,625,true,true,2026-11-19
+2026-12-24,120,rp,horde,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.4741,0.2999,121,true,true,2026-11-20
+2026-12-24,120,rp,horde,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.3914,0.3429,161,true,true,2026-11-19
+2026-12-24,120,rp,horde,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,2.2866,1.25,57,true,true,2026-11-24
+2026-12-24,120,rp,horde,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.0892,1.0584,262,true,true,2026-11-21
+2026-12-24,120,rp,horde,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.5705,0.5679,74,true,true,2026-11-19
+2026-12-24,120,rp,horde,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.5268,0.525,138,true,true,2026-11-24
+2026-12-24,120,rp,horde,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.6175,0.6169,82,true,true,2026-11-23
+2026-12-24,120,rp,horde,13458,Greater Nature Protection Potion,Potion,Protection,raid,0.698,0.698,150,true,true,2026-11-22
+2026-12-24,120,rp,horde,13459,Greater Shadow Protection Potion,Potion,Protection,raid,1.9805,0.7198,210,true,true,2026-11-23
+2026-12-24,120,rp,horde,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.733,0.733,53,true,true,2026-12-02
+2026-12-24,120,rp,horde,13506,Flask of Petrification,Flask,-,raid,8,8,6,false,true,2026-12-07
+2026-12-24,120,rp,horde,13510,Flask of the Titans,Flask,-,raid,24.6153,13,45,false,true,2026-11-25
+2026-12-24,120,rp,horde,13511,Flask of Distilled Wisdom,Flask,-,raid,13.5164,13.0049,55,true,true,2026-11-30
+2026-12-24,120,rp,horde,13512,Flask of Supreme Power,Flask,-,raid,13.3371,12.9999,110,true,true,2026-11-23
+2026-12-24,120,rp,horde,13513,Flask of Chromatic Resistance,Flask,-,raid,9.9823,8,34,false,true,2026-11-30
+2026-12-24,120,rp,horde,13928,Grilled Squid,Food,Crit,raid,0.0382,0.0355,1121,true,true,2026-11-26
+2026-12-24,120,rp,horde,13931,Nightfin Soup,Food,Spell power,raid,0.0208,0.0145,154,true,true,2026-11-19
+2026-12-24,120,rp,horde,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0457,0.045,343,true,true,2026-11-26
+2026-12-24,120,rp,horde,13933,Lobster Stew,Food,Spell power,raid,0.1053,0.1026,1131,true,true,2026-11-26
+2026-12-24,120,rp,horde,13934,Mightfish Steak,Food,Attack power,raid,0.1723,0.1692,148,true,true,2026-11-26
+2026-12-24,120,rp,horde,13935,Baked Salmon,Food,Spell power,raid,0.0996,0.0989,1039,true,true,2026-11-26
+2026-12-24,120,rp,horde,15993,Thorium Grenade,Explosive,-,raid,0.8277,0.7599,16,false,true,2026-11-26
+2026-12-24,120,rp,horde,16005,Dark Iron Bomb,Explosive,-,raid,3.6267,3.2499,21,false,true,2026-11-22
+2026-12-24,120,rp,horde,17222,Spider Sausage,Food,Stamina,both,0.0498,0.0498,82,true,true,2026-11-19
+2026-12-24,120,rp,horde,17708,Elixir of Frost Power,Elixir,Frost,raid,0.1892,0.0499,157,false,false,2026-12-16
+2026-12-24,120,rp,horde,18045,Tender Wolf Steak,Food,Agility,both,0.0998,0.05,152,true,true,2026-11-19
+2026-12-24,120,rp,horde,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.1037,2.0996,21,false,true,2026-11-19
+2026-12-24,120,rp,horde,18256,Imbued Vial,Input,Natural flasks,raid,0.23,0.19,26,true,true,2026-11-19
+2026-12-24,120,rp,horde,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,2.9999,2.9999,22,false,false,2026-12-13
+2026-12-24,120,rp,horde,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.2308,0.1,30,true,true,2026-11-19
+2026-12-24,120,rp,horde,18641,Dense Dynamite,Explosive,-,raid,0.295,0.295,49,true,true,2026-11-25
+2026-12-24,120,rp,horde,20452,Smoked Desert Dumplings,Food,Strength,raid,0.4245,0.42,124,true,true,2026-11-26
+2026-12-24,120,rp,horde,20520,Dark Rune,Rune / regen,Mana,raid,0.8716,0.4998,127,true,true,2026-11-19
+2026-12-24,120,rp,horde,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.1653,0.15,52,true,true,2026-11-19
+2026-12-24,120,rp,horde,20750,Wizard Oil,Oil / stone,Spell power,both,0.5722,0.4999,125,true,true,2026-11-19
+2026-12-24,120,rp,horde,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.0578,0.0199,361,true,true,2026-11-19
+2026-12-24,120,rp,horde,21546,Elixir of Holy Power,Elixir,Fire,raid,0.5068,0.35,573,true,true,2026-11-19
+2026-12-24,120,rp,horde,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.1955,0.1852,55,true,true,2026-11-20
+2026-12-24,120,rp,horde,246948,Distilled Firewater,Elixir,Attack power,raid,1.0617,0.88,24,false,true,2026-11-22
+2026-12-24,120,rp,horde,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.3015,0.3001,48,true,true,2026-11-19
+2026-12-24,120,rp,horde,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0081,0.0065,346,true,true,2026-11-19
+2026-12-24,120,rp,horde,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0071,0.0069,315,true,true,2026-11-19
+2026-12-24,120,rp,horde,248821,Demonsage,Input,"Accuracy, Aggression",raid,0.9031,0.8097,134,true,true,2026-11-19
+2026-12-24,120,rp,horde,248822,Death Lotus,Input,Natural flasks,raid,0.965,0.74,137,true,true,2026-11-19
+2026-12-24,120,rp,horde,248823,Marefoil,Input,"Precision, Swiftness",raid,0.598,0.5,107,true,true,2026-11-19
+2026-12-24,120,rp,horde,249869,Sunny Tea,Food,Healing,both,0.119,0.1,85,true,true,2026-11-19
+2026-12-24,120,rp,horde,249870,Sage's Tea,Food,Healing,raid,0.185,0.1844,558,true,true,2026-11-20
+2026-12-24,120,rp,horde,249875,Spicy Smoothie,Food,Spirit,both,0.3,0.3,29,false,true,2026-11-27
+2026-12-24,120,rp,horde,249876,Wicked Smoothie,Food,Spirit,raid,0.2095,0.2,313,true,true,2026-11-23
+2026-12-24,120,rp,horde,250065,Savory Stag Sliders,Food,Strength,both,0.15,0.15,5,true,true,2026-11-19
+2026-12-24,120,rp,horde,250067,Bat Hachee,Food,Intellect,raid,0.1999,0.1999,219,true,true,2026-11-27
+2026-12-24,120,rp,horde,250068,Savory Turtle Stew,Food,Stamina,raid,0.2499,0.2499,174,true,true,2026-11-27
+2026-12-24,120,rp,horde,250069,Flank au Poivre,Food,Agility,raid,0.3003,0.28,516,true,true,2026-11-27
+2026-12-24,120,rp,horde,250070,Bear Bruscitti,Food,Strength,raid,0.2499,0.2499,260,true,true,2026-11-27
+2026-12-24,120,rp,horde,250071,Steaming Stag Steak,Food,Strength,raid,0.2783,0.2783,150,true,true,2026-11-19
+2026-12-24,120,rp,horde,250072,Swiftstrike Steak,Food,Agility,raid,0.27,0.27,396,true,true,2026-11-27
+2026-12-24,120,rp,horde,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.2499,0.2499,51,false,true,2026-12-02
+2026-12-24,120,rp,horde,250076,Raptor Rouladen,Food,Intellect,both,0.1907,0.18,180,true,true,2026-11-19
+2026-12-24,120,rp,horde,250081,Clam Linguine,Food,Stamina,raid,0.2692,0.2,291,true,true,2026-11-30
+2026-12-24,120,rp,horde,250328,Elixir of Cunning,Elixir,Agility,raid,1.79,1.79,82,true,true,2026-11-25
+2026-12-24,120,rp,horde,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.5557,0.5425,183,true,true,2026-11-19
+2026-12-24,120,rp,horde,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.6962,0.42,311,true,true,2026-11-20
+2026-12-24,120,rp,horde,250334,Elixir of Fortitude,Elixir,Max health,both,0.5923,0.5,69,true,true,2026-11-23
+2026-12-24,120,rp,horde,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.8905,0.3699,114,true,true,2026-11-19
+2026-12-24,120,rp,horde,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,0.8376,0.74,62,true,true,2026-11-19
+2026-12-24,120,rp,horde,250337,Elixir of the Owl,Elixir,Crit,raid,1.07,1,59,true,true,2026-11-19
+2026-12-24,120,rp,horde,250338,Elixir of Sages,Elixir,Crit,raid,2.0292,1.88,92,true,true,2026-11-19
+2026-12-24,120,rp,horde,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0335,0.01,11,true,true,2026-11-19
+2026-12-24,120,rp,horde,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0703,0.05,127,true,true,2026-11-19
+2026-12-24,120,rp,horde,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.6483,0.4998,443,true,true,2026-11-19
+2026-12-24,120,rp,horde,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.0874,0.08,437,true,true,2026-11-19
+2026-12-24,120,rp,horde,250343,Elixir of Nature Power,Elixir,Nature,raid,1.0357,0.61,95,true,true,2026-11-24
+2026-12-24,120,rp,horde,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.44,0.4,47,true,true,2026-11-20
+2026-12-24,120,rp,horde,250348,Elixir of the Whale,Elixir,Crit,raid,1.5479,0.98,121,true,true,2026-11-19
+2026-12-24,120,rp,horde,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,2.6495,2.25,107,true,true,2026-11-25
+2026-12-24,120,rp,horde,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,0.5797,0.5775,122,true,true,2026-11-19
+2026-12-24,120,rp,horde,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.1028,0.1028,35,true,true,2026-11-19
+2026-12-24,120,rp,horde,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.1572,0.0994,76,true,true,2026-11-19
+2026-12-24,120,rp,horde,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.1806,0.76,206,true,true,2026-11-19
+2026-12-24,120,rp,horde,250943,Major Frenzy Potion,Potion,Attack power,raid,1.1982,0.45,239,true,true,2026-11-19
+2026-12-24,120,rp,horde,250949,Major Mender's Potion,Potion,Healing power,raid,0.401,0.15,65,false,true,2026-11-25
+2026-12-24,120,rp,horde,250950,Potion of Venomous Blood,Potion,AoE damage,raid,0.9615,0.7,49,false,true,2026-12-06
+2026-12-24,120,rp,horde,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.823,0.75,26,false,true,2026-11-25
+2026-12-24,120,rp,horde,250953,Dragonfire Potion,Potion,AoE damage,raid,1.0092,0.95,220,true,true,2026-11-24
+2026-12-24,120,rp,horde,250954,Potion of Elemental Purging,Potion,Creature,raid,0.55,0.5,94,false,true,2026-12-06
+2026-12-24,120,rp,horde,250955,Potion of Beast Slaying,Potion,Creature,raid,0.1558,0.1492,122,true,true,2026-11-19
+2026-12-24,120,rp,horde,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,4.99,4.99,6,false,true,2026-12-04
+2026-12-24,120,rp,horde,274273,Flask of Natural Accuracy,Flask,-,raid,25,25,7,false,false,2026-12-11
+2026-12-24,120,rp,horde,274274,Flask of Natural Aggression,Flask,-,raid,29.9615,25,40,false,false,2026-12-14
+2026-12-24,120,rp,horde,274275,Flask of Natural Precision,Flask,-,raid,25,25,14,false,false,2026-12-15
+2026-12-24,120,rp,horde,274276,Flask of Natural Swiftness,Flask,-,raid,35.9999,35.9999,1,false,false,2026-12-14
+2026-12-24,120,rp,horde,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.0537,0.05,27,true,true,2026-11-19
+2026-12-24,121,rp,blackwater,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0099,0.0099,12,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,2459,Swiftness Potion,Potion,Utility,both,0.2997,0.2997,13,true,true,2026-11-19
+2026-12-24,121,rp,blackwater,2633,Jungle Remedy,Potion,Utility,leveling,0.06,0.059,14,true,true,2026-11-19
+2026-12-24,121,rp,blackwater,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.2999,0.2999,8,false,true,2026-11-26
+2026-12-24,121,rp,blackwater,5633,Great Rage Potion,Potion,Rage,both,0.0399,0.03,1,true,true,2026-11-22
+2026-12-24,121,rp,blackwater,5634,Free Action Potion,Potion,Utility,both,0.4999,0.1,107,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,6373,Elixir of Fire Power,Elixir,Fire,both,0.0087,0.0087,15,true,true,2026-11-19
+2026-12-24,121,rp,blackwater,9036,Magic Resistance Potion,Potion,Protection,both,1.5177,1.5,5,false,true,2026-11-22
+2026-12-24,121,rp,blackwater,9155,Arcane Elixir,Elixir,Spell power,both,0.2749,0.25,20,false,true,2026-11-23
+2026-12-24,121,rp,blackwater,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1,0.1,48,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.1299,0.1299,20,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.1299,0.1299,40,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,12820,Winterfall Firewater,Elixir,Attack power,raid,0.43,0.01,3,true,true,2026-11-19
+2026-12-24,121,rp,blackwater,13444,Major Mana Potion,Potion,Mana,raid,1.1705,0.75,5,false,true,2026-11-20
+2026-12-24,121,rp,blackwater,13445,Elixir of Greater Defense,Elixir,Armor,both,0.4999,0.4999,5,false,true,2026-11-20
+2026-12-24,121,rp,blackwater,13446,Major Healing Potion,Potion,Healing,raid,0.5479,0.4999,30,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,1.2376,1,18,false,false,2026-11-26
+2026-12-24,121,rp,blackwater,13456,Greater Frost Protection Potion,Potion,Protection,raid,1.29,1,16,false,false,2026-12-10
+2026-12-24,121,rp,blackwater,13459,Greater Shadow Protection Potion,Potion,Protection,raid,2,2,5,false,true,2026-12-03
+2026-12-24,121,rp,blackwater,13511,Flask of Distilled Wisdom,Flask,-,raid,26,26,8,false,false,2026-12-18
+2026-12-24,121,rp,blackwater,13928,Grilled Squid,Food,Crit,raid,0.06,0.06,14,false,false,2026-12-11
+2026-12-24,121,rp,blackwater,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.07,0.07,31,false,true,2026-11-24
+2026-12-24,121,rp,blackwater,13933,Lobster Stew,Food,Spell power,raid,0.2,0.2,61,false,false,2026-12-09
+2026-12-24,121,rp,blackwater,18045,Tender Wolf Steak,Food,Agility,both,0.1299,0.1299,3,true,true,2026-11-20
+2026-12-24,121,rp,blackwater,18256,Imbued Vial,Input,Natural flasks,raid,0.5485,0.5485,13,false,false,2026-11-21
+2026-12-24,121,rp,blackwater,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,2.9999,2.9999,100,false,false,2026-12-14
+2026-12-24,121,rp,blackwater,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.19,0.19,6,false,true,2026-12-08
+2026-12-24,121,rp,blackwater,20520,Dark Rune,Rune / regen,Mana,raid,4,4,22,false,true,2026-11-23
+2026-12-24,121,rp,blackwater,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,1,1,3,false,true,2026-11-27
+2026-12-24,121,rp,blackwater,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.0776,0.069,18,true,true,2026-11-19
+2026-12-24,121,rp,blackwater,246948,Distilled Firewater,Elixir,Attack power,raid,2.0355,2,10,false,false,2026-12-23
+2026-12-24,121,rp,blackwater,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.01,0.01,5,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.01,0.01,50,true,true,2026-11-20
+2026-12-24,121,rp,blackwater,248821,Demonsage,Input,"Accuracy, Aggression",raid,4.04,4.04,5,false,true,2026-11-24
+2026-12-24,121,rp,blackwater,248822,Death Lotus,Input,Natural flasks,raid,3.23,3.23,1,false,false,2026-12-12
+2026-12-24,121,rp,blackwater,250065,Savory Stag Sliders,Food,Strength,both,0.25,0.25,6,false,true,2026-12-07
+2026-12-24,121,rp,blackwater,250067,Bat Hachee,Food,Intellect,raid,0.4,0.4,40,false,false,2026-12-24
+2026-12-24,121,rp,blackwater,250329,Elixir of the Phalanx,Elixir,Max health,raid,1.49,1.49,9,false,false,2026-12-14
+2026-12-24,121,rp,blackwater,250337,Elixir of the Owl,Elixir,Crit,raid,2.22,2.22,7,false,false,2026-12-21
+2026-12-24,121,rp,blackwater,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.2,0.2,10,false,true,2026-11-19
+2026-12-24,121,rp,blackwater,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,2.25,2.25,8,false,false,2026-12-21
+2026-12-24,121,rp,blackwater,250348,Elixir of the Whale,Elixir,Crit,raid,2.8333,2.5,11,false,false,2026-12-23
+2026-12-24,121,rp,blackwater,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,1.49,1.49,14,false,false,2026-12-14
+2026-12-24,121,rp,blackwater,250943,Major Frenzy Potion,Potion,Attack power,raid,2.22,2.22,10,false,false,2026-12-13
+2026-12-24,123,rppvp,alliance,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0077,0.0072,290,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,2459,Swiftness Potion,Potion,Utility,both,0.0898,0.0875,302,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,2633,Jungle Remedy,Potion,Utility,leveling,0.1438,0.1094,152,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,3387,Limited Invulnerability Potion,Potion,Utility,raid,0.7375,0.6596,136,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,3824,Shadow Oil,Oil / stone,Proc,raid,0.3877,0.27,777,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.1675,0.1248,227,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.1036,0.0774,260,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,3829,Frost Oil,Oil / stone,Proc,raid,0.3337,0.25,51,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,5206,Bogling Root,Elixir,Physical damage,leveling,0.6153,0.095,289,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,5633,Great Rage Potion,Potion,Rage,both,0.1104,0.098,443,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,5634,Free Action Potion,Potion,Utility,both,0.2678,0.24,1302,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,6373,Elixir of Fire Power,Elixir,Fire,both,0.022,0.02,191,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,7676,Thistle Tea,Rune / regen,Energy,raid,0.0614,0.0598,1155,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9036,Magic Resistance Potion,Potion,Protection,both,0.16,0.15,86,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9088,Gift of Arthas,Elixir,Damage taken,raid,0.6078,0.4795,119,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9144,Wildvine Potion,Potion,Health and mana,both,0.2839,0.27,115,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9155,Arcane Elixir,Elixir,Spell power,both,0.3353,0.305,209,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9172,Invisibility Potion,Potion,Utility,both,0.5116,0.315,26,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.2848,0.2298,271,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9187,Elixir of Greater Agility,Elixir,Agility,both,0.2285,0.1792,124,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9206,Elixir of Greater Strength,Elixir,Strength,both,0.6442,0.5,328,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9224,Potion of Demon Slaying,Potion,Creature,raid,2.4022,0.9899,117,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.5469,0.4995,492,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,10309,Scroll of Agility IV,Scroll,Agility,both,0.6203,0.4298,90,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,10646,Goblin Sapper Charge,Explosive,-,raid,0.8342,0.75,212,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.0325,0.0325,14,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,12217,Dragonbreath Chili,Chili,-,raid,0.5365,0.5125,516,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.0756,0.067,1758,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.083,0.0799,490,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,12820,Winterfall Firewater,Elixir,Attack power,raid,1.3128,0.9899,529,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13442,Mighty Rage Potion,Potion,Rage,raid,0.8743,0.545,87,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13444,Major Mana Potion,Potion,Mana,raid,1.9505,1,578,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13445,Elixir of Greater Defense,Elixir,Armor,both,0.146,0.115,182,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13446,Major Healing Potion,Potion,Healing,raid,0.3587,0.2849,985,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.741,0.5073,89,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.5752,0.56,617,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.65,1.65,56,true,true,2026-11-23
+2026-12-24,123,rppvp,alliance,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.2276,1.15,435,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.315,0.2999,78,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.4692,0.45,87,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,13457,Greater Fire Protection Potion,Potion,Protection,raid,1.1996,1.195,250,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13458,Greater Nature Protection Potion,Potion,Protection,raid,0.94,0.94,130,true,true,2026-11-25
+2026-12-24,123,rppvp,alliance,13459,Greater Shadow Protection Potion,Potion,Protection,raid,1.0969,1.08,118,true,true,2026-11-26
+2026-12-24,123,rppvp,alliance,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.9099,0.9099,13,true,true,2026-11-25
+2026-12-24,123,rppvp,alliance,13506,Flask of Petrification,Flask,-,raid,10.1676,9.99,12,false,true,2026-11-27
+2026-12-24,123,rppvp,alliance,13510,Flask of the Titans,Flask,-,raid,16.0135,13.0098,87,true,true,2026-11-24
+2026-12-24,123,rppvp,alliance,13511,Flask of Distilled Wisdom,Flask,-,raid,17.8785,15.3499,96,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,13512,Flask of Supreme Power,Flask,-,raid,15.2593,15.0096,109,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13513,Flask of Chromatic Resistance,Flask,-,raid,8.831,7.25,22,false,true,2026-11-28
+2026-12-24,123,rppvp,alliance,13928,Grilled Squid,Food,Crit,raid,0.0381,0.0265,572,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13931,Nightfin Soup,Food,Spell power,raid,0.0284,0.025,573,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.0627,0.06,650,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13933,Lobster Stew,Food,Spell power,raid,0.1419,0.11,1170,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13934,Mightfish Steak,Food,Attack power,raid,0.19,0.19,436,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,13935,Baked Salmon,Food,Spell power,raid,0.1276,0.0949,2346,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,15993,Thorium Grenade,Explosive,-,raid,0.4269,0.35,39,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,16005,Dark Iron Bomb,Explosive,-,raid,1.7495,1.7495,24,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,16040,Arcane Bomb,Explosive,-,raid,11.61,11.61,4,false,false,2026-11-29
+2026-12-24,123,rppvp,alliance,17222,Spider Sausage,Food,Stamina,both,0.0716,0.0675,340,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,17708,Elixir of Frost Power,Elixir,Frost,raid,0.3552,0.1049,47,false,false,2026-12-15
+2026-12-24,123,rppvp,alliance,18045,Tender Wolf Steak,Food,Agility,both,0.1712,0.0749,1060,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,2.0629,1.75,16,false,true,2026-11-19
+2026-12-24,123,rppvp,alliance,18256,Imbued Vial,Input,Natural flasks,raid,0.7019,0.55,85,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,4.1776,3.9899,50,false,false,2026-12-16
+2026-12-24,123,rppvp,alliance,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.215,0.155,42,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,18641,Dense Dynamite,Explosive,-,raid,0.2518,0.2498,87,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,20452,Smoked Desert Dumplings,Food,Strength,raid,0.2875,0.2872,680,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,20520,Dark Rune,Rune / regen,Mana,raid,2.8037,1.33,422,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.3459,0.3,73,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,20750,Wizard Oil,Oil / stone,Spell power,both,1.981,1.5069,181,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.2294,0.1688,549,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,21546,Elixir of Holy Power,Elixir,Fire,raid,0.5312,0.2998,396,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.3038,0.2469,148,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,246948,Distilled Firewater,Elixir,Attack power,raid,1.3537,1.1999,51,true,true,2026-11-24
+2026-12-24,123,rppvp,alliance,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.2076,0.19,228,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0113,0.009,190,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0143,0.01,490,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,248821,Demonsage,Input,"Accuracy, Aggression",raid,1.7674,1.3999,567,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,248822,Death Lotus,Input,Natural flasks,raid,1.2451,0.52,436,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,248823,Marefoil,Input,"Precision, Swiftness",raid,1.2444,0.7997,452,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,249869,Sunny Tea,Food,Healing,both,0.2307,0.22,49,false,true,2026-11-19
+2026-12-24,123,rppvp,alliance,249870,Sage's Tea,Food,Healing,raid,0.183,0.1799,527,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,249875,Spicy Smoothie,Food,Spirit,both,0.9496,0.9495,37,false,true,2026-11-21
+2026-12-24,123,rppvp,alliance,249876,Wicked Smoothie,Food,Spirit,raid,0.1892,0.1892,906,true,true,2026-11-23
+2026-12-24,123,rppvp,alliance,250065,Savory Stag Sliders,Food,Strength,both,0.1574,0.1298,76,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250067,Bat Hachee,Food,Intellect,raid,0.7221,0.2993,105,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,250068,Savory Turtle Stew,Food,Stamina,raid,0.2999,0.299,498,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,250069,Flank au Poivre,Food,Agility,raid,0.1819,0.18,252,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250070,Bear Bruscitti,Food,Strength,raid,0.1808,0.1779,474,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,250071,Steaming Stag Steak,Food,Strength,raid,0.25,0.2499,461,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250072,Swiftstrike Steak,Food,Agility,raid,0.4093,0.4086,497,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.2206,0.2195,723,true,true,2026-11-24
+2026-12-24,123,rppvp,alliance,250076,Raptor Rouladen,Food,Intellect,both,0.1299,0.1299,14,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,250081,Clam Linguine,Food,Stamina,raid,0.1297,0.1296,440,true,true,2026-11-25
+2026-12-24,123,rppvp,alliance,250327,Potion of Predatory Senses,Potion,Utility,both,0.2111,0.2096,33,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250328,Elixir of Cunning,Elixir,Agility,raid,1.2731,1.22,43,true,true,2026-11-22
+2026-12-24,123,rppvp,alliance,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.7219,0.5999,794,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.5472,0.4995,566,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250334,Elixir of Fortitude,Elixir,Max health,both,0.1856,0.1797,49,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.7027,0.3774,501,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,0.7584,0.74,138,true,true,2026-11-25
+2026-12-24,123,rppvp,alliance,250337,Elixir of the Owl,Elixir,Crit,raid,1.6285,1.4998,279,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250338,Elixir of Sages,Elixir,Crit,raid,1.8472,1.8439,231,true,true,2026-11-25
+2026-12-24,123,rppvp,alliance,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0372,0.029,18,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.0886,0.0885,229,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.683,0.5999,602,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.0961,0.09,150,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250343,Elixir of Nature Power,Elixir,Nature,raid,0.8083,0.8078,310,true,true,2026-11-23
+2026-12-24,123,rppvp,alliance,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,1.0166,1.0166,75,false,true,2026-12-06
+2026-12-24,123,rppvp,alliance,250348,Elixir of the Whale,Elixir,Crit,raid,1.243,1,113,true,true,2026-11-20
+2026-12-24,123,rppvp,alliance,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.2691,1.2498,150,true,true,2026-11-24
+2026-12-24,123,rppvp,alliance,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,0.9988,0.9983,430,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.1089,0.1079,62,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.1999,0.1999,24,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.206,1.1999,295,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250943,Major Frenzy Potion,Potion,Attack power,raid,0.8953,0.8698,286,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250949,Major Mender's Potion,Potion,Healing power,raid,0.6238,0.5453,20,true,true,2026-11-27
+2026-12-24,123,rppvp,alliance,250950,Potion of Venomous Blood,Potion,AoE damage,raid,0.8224,0.7994,30,false,false,2026-11-19
+2026-12-24,123,rppvp,alliance,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.9023,0.9,43,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250953,Dragonfire Potion,Potion,AoE damage,raid,0.8558,0.8558,66,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,250954,Potion of Elemental Purging,Potion,Creature,raid,1.3894,1.3894,71,false,true,2026-12-05
+2026-12-24,123,rppvp,alliance,250955,Potion of Beast Slaying,Potion,Creature,raid,0.2018,0.13,168,true,true,2026-11-19
+2026-12-24,123,rppvp,alliance,260814,SAF-T Clever Dynamite,Explosive,-,raid,2.3609,1.99,7,true,true,2026-11-23
+2026-12-24,123,rppvp,alliance,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,4.0756,4.0756,4,true,true,2026-11-25
+2026-12-24,123,rppvp,alliance,274273,Flask of Natural Accuracy,Flask,-,raid,38.31,26.56,4,false,false,2026-12-10
+2026-12-24,123,rppvp,alliance,274274,Flask of Natural Aggression,Flask,-,raid,39.989,39.9886,24,false,false,2026-12-11
+2026-12-24,123,rppvp,alliance,274275,Flask of Natural Precision,Flask,-,raid,30,30,22,false,false,2026-12-13
+2026-12-24,123,rppvp,alliance,274276,Flask of Natural Swiftness,Flask,-,raid,29.6948,29.5592,19,false,false,2026-12-14
+2026-12-24,123,rppvp,alliance,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.3653,0.2,247,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,2458,Elixir of Minor Fortitude,Elixir,Max health,leveling,0.0145,0.004,423,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,2459,Swiftness Potion,Potion,Utility,both,0.1262,0.075,332,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,2633,Jungle Remedy,Potion,Utility,leveling,0.0998,0.05,22,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,3387,Limited Invulnerability Potion,Potion,Utility,raid,1.2045,0.4496,177,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,3824,Shadow Oil,Oil / stone,Proc,raid,0.4762,0.3899,309,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,0.0629,0.062,202,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,3826,Troll's Blood Elixir,Elixir,Health regen,leveling,0.0751,0.0727,565,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,3829,Frost Oil,Oil / stone,Proc,raid,0.3,0.29,208,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,5633,Great Rage Potion,Potion,Rage,both,0.1164,0.0646,216,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,5634,Free Action Potion,Potion,Utility,both,0.1763,0.153,412,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,6373,Elixir of Fire Power,Elixir,Fire,both,0.0243,0.0152,530,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,7676,Thistle Tea,Rune / regen,Energy,raid,0.1196,0.095,2769,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9036,Magic Resistance Potion,Potion,Protection,both,0.3652,0.238,213,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9088,Gift of Arthas,Elixir,Damage taken,raid,0.508,0.3596,126,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9144,Wildvine Potion,Potion,Health and mana,both,0.1841,0.1044,227,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9155,Arcane Elixir,Elixir,Spell power,both,0.3228,0.2582,551,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9172,Invisibility Potion,Potion,Utility,both,1.4341,0.295,97,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.5638,0.1795,419,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9187,Elixir of Greater Agility,Elixir,Agility,both,0.1767,0.15,338,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9206,Elixir of Greater Strength,Elixir,Strength,both,0.5791,0.558,379,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9224,Potion of Demon Slaying,Potion,Creature,raid,0.9671,0.7498,47,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,9264,Elixir of Shadow Power,Elixir,Shadow,raid,0.5508,0.52,334,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,10309,Scroll of Agility IV,Scroll,Agility,both,0.3641,0.27,67,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,10646,Goblin Sapper Charge,Explosive,-,raid,0.7088,0.7007,244,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,12190,Dreamless Sleep Potion,Potion,Health and mana,both,0.1722,0.1469,352,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,12217,Dragonbreath Chili,Chili,-,raid,0.406,0.3968,916,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.0792,0.0775,1366,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,12643,Dense Weightstone,Oil / stone,Blunt damage,raid,0.0721,0.0715,570,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,12820,Winterfall Firewater,Elixir,Attack power,raid,1.5316,1,395,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13442,Mighty Rage Potion,Potion,Rage,raid,0.8805,0.7175,236,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13444,Major Mana Potion,Potion,Mana,raid,1.3163,1,648,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13445,Elixir of Greater Defense,Elixir,Armor,both,0.313,0.0799,333,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13446,Major Healing Potion,Potion,Healing,raid,0.3364,0.3,442,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13447,Elixir of the Sages,Elixir,Intellect / spirit,raid,0.4825,0.43,47,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,0.4987,0.4847,483,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13453,Elixir of Brute Force,Elixir,Strength / stamina,raid,1.1598,0.8098,102,true,true,2026-11-30
+2026-12-24,124,rppvp,horde,13454,Greater Arcane Elixir,Elixir,Spell power,raid,1.9181,1.1978,185,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13455,Greater Stoneshield Potion,Potion,Armor,raid,0.9263,0.3999,190,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13456,Greater Frost Protection Potion,Potion,Protection,raid,0.3497,0.3497,58,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13457,Greater Fire Protection Potion,Potion,Protection,raid,0.5995,0.5594,163,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13458,Greater Nature Protection Potion,Potion,Protection,raid,0.9836,0.89,154,true,true,2026-11-24
+2026-12-24,124,rppvp,horde,13459,Greater Shadow Protection Potion,Potion,Protection,raid,1.4189,1.0971,105,true,true,2026-11-26
+2026-12-24,124,rppvp,horde,13461,Greater Arcane Protection Potion,Potion,Protection,raid,0.7292,0.6089,209,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,13506,Flask of Petrification,Flask,-,raid,10.1722,7.0706,4,false,true,2026-12-02
+2026-12-24,124,rppvp,horde,13510,Flask of the Titans,Flask,-,raid,13.6244,11.9999,50,true,true,2026-11-27
+2026-12-24,124,rppvp,horde,13511,Flask of Distilled Wisdom,Flask,-,raid,18.2152,13.9499,74,true,true,2026-11-24
+2026-12-24,124,rppvp,horde,13512,Flask of Supreme Power,Flask,-,raid,14.3004,13.9999,81,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,13513,Flask of Chromatic Resistance,Flask,-,raid,11.3121,10.5043,56,false,true,2026-12-03
+2026-12-24,124,rppvp,horde,13928,Grilled Squid,Food,Crit,raid,0.0518,0.0449,1426,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13931,Nightfin Soup,Food,Spell power,raid,0.0192,0.0103,1117,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.1053,0.0399,1182,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13933,Lobster Stew,Food,Spell power,raid,0.0807,0.079,1244,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,13934,Mightfish Steak,Food,Attack power,raid,0.3476,0.3399,516,true,true,2026-11-21
+2026-12-24,124,rppvp,horde,13935,Baked Salmon,Food,Spell power,raid,0.1972,0.0742,2733,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,15993,Thorium Grenade,Explosive,-,raid,0.4319,0.23,28,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,16005,Dark Iron Bomb,Explosive,-,raid,1.8158,1.3888,32,true,true,2026-11-24
+2026-12-24,124,rppvp,horde,17222,Spider Sausage,Food,Stamina,both,0.04,0.04,252,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,17708,Elixir of Frost Power,Elixir,Frost,raid,0.3887,0.2999,139,false,false,2026-12-15
+2026-12-24,124,rppvp,horde,18045,Tender Wolf Steak,Food,Agility,both,0.0398,0.0398,352,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,1.8968,1.505,13,false,true,2026-11-19
+2026-12-24,124,rppvp,horde,18256,Imbued Vial,Input,Natural flasks,raid,0.6039,0.15,16,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,18262,Elemental Sharpening Stone,Oil / stone,Crit,raid,6.4997,6.4996,145,false,false,2026-12-20
+2026-12-24,124,rppvp,horde,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.3322,0.1899,136,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,18641,Dense Dynamite,Explosive,-,raid,0.3323,0.2188,188,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,20452,Smoked Desert Dumplings,Food,Strength,raid,0.2399,0.2398,373,true,true,2026-11-21
+2026-12-24,124,rppvp,horde,20520,Dark Rune,Rune / regen,Mana,raid,2.733,1.3899,264,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,20747,Lesser Mana Oil,Oil / stone,Healing / mana,both,0.4047,0.2,111,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,20750,Wizard Oil,Oil / stone,Spell power,both,1.8459,1.6,285,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.3113,0.206,369,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,21546,Elixir of Holy Power,Elixir,Fire,raid,0.6928,0.545,324,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,241650,Major Discolored Healing Potion,Potion,Healing,raid,0.3725,0.305,307,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,246948,Distilled Firewater,Elixir,Attack power,raid,2.2692,1,185,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,247242,Superior Discolored Healing Potion,Potion,Healing,both,0.3798,0.3,60,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,247754,Minor Arcane Elixir,Elixir,Spell power,leveling,0.0136,0.0092,623,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,247755,Elixir of Minor Force,Elixir,Physical damage,leveling,0.0074,0.0061,263,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,248821,Demonsage,Input,"Accuracy, Aggression",raid,1.6375,1.4599,428,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,248822,Death Lotus,Input,Natural flasks,raid,0.662,0.5398,235,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,248823,Marefoil,Input,"Precision, Swiftness",raid,1.1253,0.9998,495,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,249869,Sunny Tea,Food,Healing,both,0.3594,0.325,137,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,249870,Sage's Tea,Food,Healing,raid,0.2965,0.1599,1187,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,249876,Wicked Smoothie,Food,Spirit,raid,0.2495,0.2495,146,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,250065,Savory Stag Sliders,Food,Strength,both,0.1497,0.1497,81,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250067,Bat Hachee,Food,Intellect,raid,0.1501,0.1167,615,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250068,Savory Turtle Stew,Food,Stamina,raid,0.1453,0.13,839,true,true,2026-11-22
+2026-12-24,124,rppvp,horde,250069,Flank au Poivre,Food,Agility,raid,0.1582,0.1468,299,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,250070,Bear Bruscitti,Food,Strength,raid,0.2883,0.2876,1035,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250071,Steaming Stag Steak,Food,Strength,raid,0.2269,0.1969,235,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250072,Swiftstrike Steak,Food,Agility,raid,0.328,0.2755,441,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,250075,Prehistoric Pulled Raptor,Food,Intellect,raid,0.2294,0.2287,338,true,true,2026-11-22
+2026-12-24,124,rppvp,horde,250076,Raptor Rouladen,Food,Intellect,both,0.0846,0.05,88,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250081,Clam Linguine,Food,Stamina,raid,0.1388,0.0799,687,true,true,2026-11-24
+2026-12-24,124,rppvp,horde,250327,Potion of Predatory Senses,Potion,Utility,both,0.323,0.2999,12,false,true,2026-11-19
+2026-12-24,124,rppvp,horde,250328,Elixir of Cunning,Elixir,Agility,raid,1.5691,1.3497,180,true,true,2026-11-27
+2026-12-24,124,rppvp,horde,250329,Elixir of the Phalanx,Elixir,Max health,raid,0.7259,0.7068,539,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250333,Greater Cleric's Elixir,Elixir,Healing,raid,0.9372,0.55,515,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250334,Elixir of Fortitude,Elixir,Max health,both,0.2442,0.21,116,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,0.5006,0.35,188,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,0.8298,0.79,88,true,true,2026-11-21
+2026-12-24,124,rppvp,horde,250337,Elixir of the Owl,Elixir,Crit,raid,1.7582,1.3086,180,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250338,Elixir of Sages,Elixir,Crit,raid,1.7129,1.2911,72,true,true,2026-11-27
+2026-12-24,124,rppvp,horde,250339,Minor Mageblood Elixir,Elixir,Mana regen,leveling,0.0685,0.0569,96,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.048,0.025,717,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,0.5995,0.5992,318,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.0812,0.0749,199,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250343,Elixir of Nature Power,Elixir,Nature,raid,0.7866,0.7492,85,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250347,Elixir of Greater Spirit,Elixir,Spirit,raid,0.5589,0.5087,98,true,true,2026-11-23
+2026-12-24,124,rppvp,horde,250348,Elixir of the Whale,Elixir,Crit,raid,2.1838,1.8,252,true,true,2026-11-22
+2026-12-24,124,rppvp,horde,250350,Elixir of Ferocity,Elixir,Strength / agility,raid,1.1536,1.0998,53,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,250351,Elixir of the Grizzly,Elixir,Strength / crit,raid,0.961,0.8097,137,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.1298,0.1297,184,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250354,Elixir of Intellect,Elixir,Intellect,leveling,0.1899,0.1295,188,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250937,Major Spellblasting Potion,Potion,Spell damage,raid,1.4808,0.9986,264,true,true,2026-11-21
+2026-12-24,124,rppvp,horde,250943,Major Frenzy Potion,Potion,Attack power,raid,0.7155,0.6999,208,true,true,2026-11-20
+2026-12-24,124,rppvp,horde,250949,Major Mender's Potion,Potion,Healing power,raid,0.5028,0.4869,81,true,true,2026-11-21
+2026-12-24,124,rppvp,horde,250950,Potion of Venomous Blood,Potion,AoE damage,raid,0.882,0.882,67,true,true,2026-11-29
+2026-12-24,124,rppvp,horde,250951,Caustic Smog Potion,Potion,AoE damage,raid,0.9493,0.6899,72,true,true,2026-11-26
+2026-12-24,124,rppvp,horde,250953,Dragonfire Potion,Potion,AoE damage,raid,0.4472,0.441,61,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,250954,Potion of Elemental Purging,Potion,Creature,raid,1.0436,1.0268,100,false,true,2026-11-27
+2026-12-24,124,rppvp,horde,250955,Potion of Beast Slaying,Potion,Creature,raid,0.6675,0.4295,290,true,true,2026-11-19
+2026-12-24,124,rppvp,horde,260814,SAF-T Clever Dynamite,Explosive,-,raid,2,2,17,true,true,2026-12-03
+2026-12-24,124,rppvp,horde,260816,EZ-Thro Thorium Grenade,Explosive,-,raid,1.8,1,20,true,true,2026-11-28
+2026-12-24,124,rppvp,horde,274273,Flask of Natural Accuracy,Flask,-,raid,36.9894,32.9846,16,false,false,2026-12-15
+2026-12-24,124,rppvp,horde,274274,Flask of Natural Aggression,Flask,-,raid,36.519,34.8999,40,false,false,2026-12-11
+2026-12-24,124,rppvp,horde,274275,Flask of Natural Precision,Flask,-,raid,30.99,30.99,20,false,false,2026-12-12
+2026-12-24,124,rppvp,horde,274276,Flask of Natural Swiftness,Flask,-,raid,28.6687,25.7589,5,false,false,2026-12-17
+2026-12-24,124,rppvp,horde,277499,Scroll of Greater Cryoblast,Explosive,-,raid,0.65,0.08,90,true,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,2459,Swiftness Potion,Potion,Utility,both,0.69,0.2975,97,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,2633,Jungle Remedy,Potion,Utility,leveling,0.1144,0.0999,17,true,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,3824,Shadow Oil,Oil / stone,Proc,raid,0.5233,0.47,13,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,3825,Elixir of Lesser Fortitude,Elixir,Max health,leveling,1,1,5,false,true,2026-11-23
+2026-12-24,125,rppvp,blackwater,5206,Bogling Root,Elixir,Physical damage,leveling,0.33,0.33,3,false,false,2026-11-29
+2026-12-24,125,rppvp,blackwater,5634,Free Action Potion,Potion,Utility,both,0.7344,0.2498,21,true,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,9088,Gift of Arthas,Elixir,Damage taken,raid,1.5,1.5,16,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,9155,Arcane Elixir,Elixir,Spell power,both,0.531,0.3,5,true,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,9172,Invisibility Potion,Potion,Utility,both,1.08,1.08,1,false,true,2026-11-22
+2026-12-24,125,rppvp,blackwater,9179,Elixir of Greater Intellect,Elixir,Intellect,both,0.75,0.75,47,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,9187,Elixir of Greater Agility,Elixir,Agility,both,0.3857,0.35,3,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,9264,Elixir of Shadow Power,Elixir,Shadow,raid,1.6474,1.6474,20,false,true,2026-11-23
+2026-12-24,125,rppvp,blackwater,10309,Scroll of Agility IV,Scroll,Agility,both,0.35,0.35,1,false,false,2026-12-10
+2026-12-24,125,rppvp,blackwater,12190,Dreamless Sleep Potion,Potion,Health and mana,both,1,1,19,false,true,2026-11-21
+2026-12-24,125,rppvp,blackwater,12217,Dragonbreath Chili,Chili,-,raid,1,1,5,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,12404,Dense Sharpening Stone,Oil / stone,Sharp damage,raid,0.2645,0.186,22,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,12820,Winterfall Firewater,Elixir,Attack power,raid,1.7423,1.7,10,true,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,13444,Major Mana Potion,Potion,Mana,raid,2.5099,2.5099,27,false,true,2026-11-24
+2026-12-24,125,rppvp,blackwater,13446,Major Healing Potion,Potion,Healing,raid,0.4185,0.31,35,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,13452,Elixir of the Mongoose,Elixir,Agility / crit,raid,3.413,3.413,8,false,true,2026-11-22
+2026-12-24,125,rppvp,blackwater,13510,Flask of the Titans,Flask,-,raid,15,15,17,false,false,2026-12-13
+2026-12-24,125,rppvp,blackwater,13931,Nightfin Soup,Food,Spell power,raid,0.2475,0.24,34,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,13932,Poached Sunscale Salmon,Food,Attack power,raid,0.3563,0.3562,40,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,18045,Tender Wolf Steak,Food,Agility,both,0.215,0.215,43,true,true,2026-11-22
+2026-12-24,125,rppvp,blackwater,18253,Major Rejuvenation Potion,Potion,Health and mana,raid,4,4,5,false,true,2026-12-04
+2026-12-24,125,rppvp,blackwater,18256,Imbued Vial,Input,Natural flasks,raid,0.23,0.23,20,false,false,2026-12-24
+2026-12-24,125,rppvp,blackwater,18588,Ez-Thro Dynamite II,Explosive,-,raid,0.18,0.18,19,false,true,2026-11-24
+2026-12-24,125,rppvp,blackwater,20520,Dark Rune,Rune / regen,Mana,raid,1.4137,0.31,4,false,true,2026-11-24
+2026-12-24,125,rppvp,blackwater,21151,Rumsey Rum Black Label,Alcohol,Stamina,raid,0.1498,0.01,7,true,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,21546,Elixir of Holy Power,Elixir,Fire,raid,0.9471,0.9,7,false,true,2026-11-22
+2026-12-24,125,rppvp,blackwater,248821,Demonsage,Input,"Accuracy, Aggression",raid,1.5,1.5,6,false,true,2026-11-28
+2026-12-24,125,rppvp,blackwater,248822,Death Lotus,Input,Natural flasks,raid,0.73,0.73,1,false,true,2026-11-19
+2026-12-24,125,rppvp,blackwater,248823,Marefoil,Input,"Precision, Swiftness",raid,2.0429,1.5048,8,false,true,2026-12-04
+2026-12-24,125,rppvp,blackwater,249876,Wicked Smoothie,Food,Spirit,raid,2.2715,2.01,4,false,false,2026-12-14
+2026-12-24,125,rppvp,blackwater,250065,Savory Stag Sliders,Food,Strength,both,0.25,0.25,38,false,true,2026-11-20
+2026-12-24,125,rppvp,blackwater,250070,Bear Bruscitti,Food,Strength,raid,0.35,0.35,20,false,false,2026-12-17
+2026-12-24,125,rppvp,blackwater,250081,Clam Linguine,Food,Stamina,raid,0.25,0.25,18,false,true,2026-12-06
+2026-12-24,125,rppvp,blackwater,250329,Elixir of the Phalanx,Elixir,Max health,raid,1.7142,1,1,false,false,2026-11-26
+2026-12-24,125,rppvp,blackwater,250333,Greater Cleric's Elixir,Elixir,Healing,raid,1.0155,1.0155,11,false,true,2026-12-07
+2026-12-24,125,rppvp,blackwater,250335,Elixir of Greater Fortitude,Elixir,Max health,raid,3.0368,0.8014,23,false,true,2026-11-25
+2026-12-24,125,rppvp,blackwater,250336,Elixir of Wicked Regeneration,Elixir,Mana / health regen,raid,1,1,1,false,false,2026-12-22
+2026-12-24,125,rppvp,blackwater,250340,Lesser Mageblood Elixir,Elixir,Mana regen,leveling,0.2586,0.255,19,false,true,2026-11-20
+2026-12-24,125,rppvp,blackwater,250341,Greater Mageblood Elixir,Elixir,Mana regen,raid,2.02,2.02,1,false,true,2026-11-23
+2026-12-24,125,rppvp,blackwater,250342,Lesser Arcane Elixir,Elixir,Spell power,leveling,0.45,0.45,10,false,true,2026-11-20
+2026-12-24,125,rppvp,blackwater,250353,Elixir of Lesser Intellect,Elixir,Intellect,leveling,0.15,0.15,2,false,true,2026-11-19

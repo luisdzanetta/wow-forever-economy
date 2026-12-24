@@ -65,7 +65,7 @@ A nossa coleta começou em 11/12, dois dias depois das raides. O histórico diá
 
 - [x] **2.1 Explorar a API de histórico.**
 
-    > Crie scripts/umbral_probe.py. Ele chama https://umbralmarket.com/api/forever/v1/history/13510?region=us&house=111 testando period=7d, 30d, 60d e all, e imprime para cada um: status HTTP, número de pontos, primeira e última data, e os nomes dos campos de um ponto. Use requests com timeout. Não salve nada ainda.
+    > Crie scripts/exploration/umbral_probe.py. Ele chama https://umbralmarket.com/api/forever/v1/history/13510?region=us&house=111 testando period=7d, 30d, 60d e all, e imprime para cada um: status HTTP, número de pontos, primeira e última data, e os nomes dos campos de um ponto. Use requests com timeout. Não salve nada ainda.
 
     Pronto quando: sabemos qual `period` vai mais longe e se a série começa antes de 09/12.
 
@@ -95,7 +95,7 @@ Junta as duas fontes numa tabela só, com uma linha por dia, item e casa. É a b
 
 - [x] **3.0 Perfil de liquidez.**
 
-    > Crie `scripts/liquidity_profile.py`, só com a biblioteca padrão. Use `data/umbral/daily.csv` e a linha de base de 02 a 08/12/2026. Para cada par house_id + item_id, calcule quantos dias-base têm dado e a mediana de qty nesses dias. Mostre cobertura por quantidade de dias, percentis da mediana de qty e os pares que restam em quatro filtros de liquidez. Para o filtro dias >= 6 e qty >= 10, conte os itens distintos restantes por categoria do basket.md. Não salve arquivos.
+    > Crie `scripts/exploration/liquidity_profile.py`, só com a biblioteca padrão. Use `data/umbral/daily.csv` e a linha de base de 02 a 08/12/2026. Para cada par house_id + item_id, calcule quantos dias-base têm dado e a mediana de qty nesses dias. Mostre cobertura por quantidade de dias, percentis da mediana de qty e os pares que restam em quatro filtros de liquidez. Para o filtro dias >= 6 e qty >= 10, conte os itens distintos restantes por categoria do basket.md. Não salve arquivos.
 
     Pronto quando: a saída mostra os percentis e os tamanhos dos filtros antes da decisão de quais casas e itens entram na Fase 3.
 
@@ -165,15 +165,13 @@ Pronto quando: o dashboard abre por link público, sem login.
 
 Transforma o projeto em algo que alguém da Blizzard lê em 2 minutos. Todo texto final em inglês.
 
-- [ ] **6.1 Relatório de uma página (Claude).** (rascunho pronto, em revisão) Escrevemos juntos: a pergunta, a abordagem, as 2 ou 3 descobertas com um número cada, as limitações (cobertura, buracos, mapa de casas não confirmado) e o que você recomendaria ao time de live ops. Você revisa com as suas palavras.
+- [x] **6.1 Relatório de uma página (Claude).** (relatório final em `REPORT.md`) Escrevemos juntos: a pergunta, a abordagem, as 2 ou 3 descobertas com um número cada, as limitações (cobertura, buracos, mapa de casas não confirmado) e o que você recomendaria ao time de live ops. Você revisa com as suas palavras.
 
-- [ ] **6.2 README de portfólio.**
+- [x] **6.2 README de portfólio.**
 
     > Reescreva o README.md como página de portfólio em inglês, nesta ordem: título e uma frase sobre o projeto; a pergunta; principais descobertas (vou colar o texto); link do dashboard; como os dados foram coletados (API da Blizzard, Umbral Market com o link "Data by Umbral Market"); estrutura do repositório; como rodar. Mantenha a seção de status no final. Me mostre o texto antes de salvar.
 
-- [ ] **6.3 Limpeza do repositório.**
-
-    > Mova os scripts de exploração (check_*.py, item_names.py, list_realms.py, save_snapshot.py, investigate.py, umbral_probe.py) para scripts/exploration/ e atualize os caminhos citados no README e no copilot-instructions.md. Não mude a lógica de nenhum script.
+- [x] **6.3 Limpeza do repositório.** Scripts de exploração movidos para `scripts/exploration/`; caminhos atualizados no README, PLAN, copilot-instructions e workflow. A lógica dos scripts não foi alterada.
 
 - [ ] **6.4 Publicar (Claude).** Revisamos juntos o post do LinkedIn com o link do dashboard e do GitHub, e a mensagem de acompanhamento para quem já aceitou o seu convite.
 
