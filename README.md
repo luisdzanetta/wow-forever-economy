@@ -55,4 +55,4 @@ Hourly and daily collection are still running. Next: a Looker Studio dashboard w
 
 ## About
 
-Built by Luis Zanetta, senior data analyst in Brazil (product analytics, A/B testing, consumer behavior) and WoW player since 2006. [LinkedIn](COLE-AQUI-O-LINK-DO-SEU-LINKEDIN)
+Built by Luis Zanetta, senior data analyst in Brazil (product analytics, A/B testing, consumer behavior) and WoW player since 2006. [LinkedIn](https://www.linkedin.com/in/luisdzanetta/)
