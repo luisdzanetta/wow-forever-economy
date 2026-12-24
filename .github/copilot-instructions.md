@@ -99,10 +99,10 @@ One row per snapshot × house × source × item (basket items only).
 
 ## Findings so far
 
-- On Dec 11 the auction house was dominated by enchanting goods (Wizard Oil, Lesser Mana Oil, wands, rods). Wizard and mana oils are raid consumables for casters and healers.
-- Natural flasks were already listed on Dec 11 (3–6 houses, up to ~400 units, ~30–75 gold), so their recipes were found within two days of the raids opening. Death Lotus (their herb) ~6–10 gold.
-- Not listed anywhere on Dec 11: Brilliant Wizard Oil, Brilliant Mana Oil, Mageblood Elixir, Elixir of Frost Power, Major Troll's Blood Elixir, Demonic Rune and others (22 active basket items). Absence is data: not in the game yet, or not worth listing.
-- With only one snapshot per day (Dec 11–13), early and not conclusive: classic flasks fell about 30% from Dec 11 to Dec 12 (Flask of the Titans 43 → 30 gold), Major Mana Potion 2.61 → 1.88; Natural Aggression flat at ~40; Fire and Frost Protection moved together.
+- Main series: Umbral Market `med`, Nov 19 onward (validated vs. our hourly data: 11,971 pairs, median diff ~0%). Our collector is for validation and hourly detail.
+- Baseline: Dec 2–8. Liquidity filter: pair listed on >= 6 of 7 baseline days with median qty >= 10 (1,144 of 1,496 pairs).
+- Findings: prices rose 2–3 days before raids opened (Dec 9, 23:00 UTC) and peaked Dec 10; Dec 11 hotfix (reagent cuts) = -17% for 25 affected items vs. control (item CI -24% to -9%); Dec 17 herb hotfix = -29% herb-based vs. non-herb consumables (CI -35% to -23%); 6 items first listed only after the raids (4 Natural Flasks, Elemental Sharpening Stone, Elixir of Frost Power).
+- Events and sources: data/events.csv. Treated items: data/dec11_treated_items.csv.
 
 ## Next steps
 

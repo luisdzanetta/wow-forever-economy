@@ -123,15 +123,15 @@ Responde a pergunta com números e gráficos. Cada tarefa gera uma figura em `fi
 
     > Use apenas linhas com `liquid = true` de `data/processed/daily_prices.csv`. Para cada par casa-item, calcule o índice diário usando a média de preço de 02 a 08/12/2026 como linha de base; agregue pela mediana diária de cada categoria, agrupando Alcohol, Chili, Scroll e Rune / regen como Other. Salve `data/processed/index_by_category.csv` com date, category, index e n_pairs, e o gráfico `figures/index_by_category.png`. Repita com as casas 110, 111, 113 e 114 para `index_by_category_big4.csv` e `figures/index_by_category_big4.png`.
 
-- [ ] **4.2 Antes e depois.**
+- [ ] **4.2 Antes e depois.** (substituída por 4.5/4.6)
 
     > Crie scripts/before_after.py. Para cada categoria, compare o índice médio da linha de base com o dos primeiros 7 dias depois de 09/12 e o das semanas seguintes. Mostre uma tabela com a variação em % e salve em data/processed/before_after.csv.
 
-- [ ] **4.3 Cauda longa.**
+- [ ] **4.3 Cauda longa.** (substituída por 4.5/4.6)
 
     > Crie scripts/tail.py. Para cada categoria, encontre o pico do índice depois de 09/12 e conte quantos dias levou para voltar a menos de 10% acima da linha de base (ou mostre que ainda não voltou). Salve a tabela e um gráfico em figures/tail.png.
 
-- [ ] **4.4 Comparações entre itens.**
+- [ ] **4.4 Comparações entre itens.** (substituída por 4.5/4.6)
 
     > Crie scripts/comparisons.py com três gráficos de índice ao longo do tempo: (a) Greater Fire Protection contra as outras poções de proteção; (b) frascos clássicos contra Natural Flasks; (c) frascos contra poções e elixires. Salve em figures/ com nomes claros.
 
@@ -165,7 +165,7 @@ Pronto quando: o dashboard abre por link público, sem login.
 
 Transforma o projeto em algo que alguém da Blizzard lê em 2 minutos. Todo texto final em inglês.
 
-- [ ] **6.1 Relatório de uma página (Claude).** Escrevemos juntos: a pergunta, a abordagem, as 2 ou 3 descobertas com um número cada, as limitações (cobertura, buracos, mapa de casas não confirmado) e o que você recomendaria ao time de live ops. Você revisa com as suas palavras.
+- [ ] **6.1 Relatório de uma página (Claude).** (rascunho pronto, em revisão) Escrevemos juntos: a pergunta, a abordagem, as 2 ou 3 descobertas com um número cada, as limitações (cobertura, buracos, mapa de casas não confirmado) e o que você recomendaria ao time de live ops. Você revisa com as suas palavras.
 
 - [ ] **6.2 README de portfólio.**
 
